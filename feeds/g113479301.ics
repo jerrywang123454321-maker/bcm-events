@@ -1035,8 +1035,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-347@local
-DTSTAMP:20261129T131128Z
-LAST-MODIFIED:20261129T131128Z
+DTSTAMP:20261129T231503Z
+LAST-MODIFIED:20261129T231503Z
 DTSTART:20261130T180000Z
 DTEND:20261130T190000Z
 SUMMARY:BSAC: An Introduction to Radiation Oncology with Dr. Alexander Hana
@@ -1048,8 +1048,9 @@ DESCRIPTION:Dr. Alexander Hanania\, Clinical Director of Radiation Oncology
  le in cancer treatment\, interesting cases from practice\, and what a care
  er in radiation oncology looks like. Part of BSAC's Organ Block Cancer Ser
  ies\; lunch provided.\nHost: Baylor Students Against Cancer (BSAC)\nRSVP r
- equested\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/e
- vent/347.html
+ equested: https://docs.google.com/forms/d/e/1FAIpQLScwK5bqqmqBnBZBcEh-YG5J
+ 9ZxztwN89KepdRyVrm76VDnikA/viewform?usp=header\nDetails: https://jerrywang
+ 123454321-maker.github.io/bcm-events/event/347.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/347.html
 CATEGORIES:Student org
 END:VEVENT
