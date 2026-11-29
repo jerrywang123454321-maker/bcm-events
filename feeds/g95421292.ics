@@ -74,4 +74,19 @@ DESCRIPTION:Weekly Monday evening volleyball session with the BCM volleybal
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/363.html
 CATEGORIES:Wellness
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-387@local
+DTSTAMP:20261129T170019Z
+LAST-MODIFIED:20261129T170019Z
+DTSTART:20261201T000000Z
+DTEND:20261201T010000Z
+SUMMARY:BCM Volleyball: Indoor Pickup Game
+STATUS:CONFIRMED
+DESCRIPTION:Weekly Monday indoor pickup volleyball with BCM classmates. Org
+ anizer asks people to 'like' the announcement message in the group chat if
+  they plan to come.\nHost: BCM Volleyball\nRSVP requested\nDetails: https:
+ //jerrywang123454321-maker.github.io/bcm-events/event/387.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/387.html
+CATEGORIES:Wellness
+END:VEVENT
 END:VCALENDAR
