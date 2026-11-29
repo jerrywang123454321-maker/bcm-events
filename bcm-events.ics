@@ -2285,6 +2285,25 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/381.html
 CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-386@local
+DTSTAMP:20261129T150032Z
+LAST-MODIFIED:20261129T150032Z
+DTSTART:20261202T003000Z
+DTEND:20261202T013000Z
+SUMMARY:Anesthesia Resident Panel
+STATUS:CONFIRMED
+LOCATION:Virtual (Microsoft Teams)
+DESCRIPTION:Virtual Q&A panel with anesthesia residents from each year of t
+ raining (PGY 1-4): Dr. Karagoli\, Dr. Sorrels\, Dr. Sheth\, and Dr. Lim. T
+ opics include daily life as a resident\, the residency application process
+ \, subspecialties\, and general advice. Questions can be submitted in adva
+ nce through a Google Form shared in the chat.\nHost: Anesthesia Interest G
+ roup\nOnline option: link in the group chat.\nDetails: https://jerrywang12
+ 3454321-maker.github.io/bcm-events/event/386.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/386.html
+CATEGORIES:Interest group
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-194@local
 DTSTAMP:20261129T131128Z
 LAST-MODIFIED:20261129T131128Z
