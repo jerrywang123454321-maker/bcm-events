@@ -1073,8 +1073,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-381@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
+DTSTAMP:20261130T210119Z
+LAST-MODIFIED:20261130T210119Z
 DTSTART:20261202T000000Z
 DTEND:20261202T010000Z
 SUMMARY:Curing Kids' Cancer: Survivors to Providers Virtual Panel
@@ -1144,6 +1144,26 @@ DESCRIPTION:Virtual lecture with Dr. Evan Dalton on pediatric agitation and
  up chat.\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/e
  vent/385.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/385.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-396@local
+DTSTAMP:20261130T210121Z
+LAST-MODIFIED:20261130T210121Z
+DTSTART:20261202T233000Z
+DTEND:20261203T003000Z
+SUMMARY:Medical Student Research Series (MSRS): Internal Medicine Session
+STATUS:CONFIRMED
+LOCATION:Alkek M323
+DESCRIPTION:Specialty-specific SOAR session with medical student research p
+ resentations\, faculty perspectives on research and specialty preparation\
+ , and 20-25 minutes of networking with faculty and peers. Presenters inclu
+ de MS2s Ashita Jain and Aubrey Cui\, with faculty panelists from Internal 
+ Medicine. For students interested in Internal Medicine who want more resea
+ rch exposure.\nHost: SOAR Office and Medical Student Research Ambassadors\
+ nRSVP requested: https://form.jotform.com/260263686131152\nDetails: https:
+ //jerrywang123454321-maker.github.io/bcm-events/event/396.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/396.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT

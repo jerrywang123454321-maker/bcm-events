@@ -2209,8 +2209,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-381@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
+DTSTAMP:20261130T210119Z
+LAST-MODIFIED:20261130T210119Z
 DTSTART:20261202T000000Z
 DTEND:20261202T010000Z
 SUMMARY:Curing Kids' Cancer: Survivors to Providers Virtual Panel
@@ -2263,25 +2263,6 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/194.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
-UID:eventscan-19@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:SOAR Research Grand Rounds: From Data to Manuscript
-STATUS:CONFIRMED
-DESCRIPTION:Fourth session of the SOAR Research Grand Rounds faculty lectur
- e series for medical students with little or no research experience\; topi
- c is From Data to Manuscript. The series flyer lists the date\; time and f
- ormat for this session have not been announced. The date comes from the se
- ries flyer\; the October session moved from Oct 7 to Oct 12\, so confirm c
- loser to the date.\nTime not announced yet.\nHost: SOAR Office\, Baylor Co
- llege of Medicine\nDetails: https://jerrywang123454321-maker.github.io/bcm
- -events/event/19.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/19.html
-CATEGORIES:Research
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-390@local
 DTSTAMP:20261130T130101Z
 LAST-MODIFIED:20261130T130101Z
@@ -2302,6 +2283,27 @@ DESCRIPTION:Live\, student-driven Q&A on the Get Psyched podcast with a Yal
  html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/390.html
 CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-19@local
+DTSTAMP:20261130T210121Z
+LAST-MODIFIED:20261130T210121Z
+DTSTART:20261202T180000Z
+DTEND:20261202T190000Z
+SUMMARY:SOAR Research Grand Rounds: From Data to Manuscript
+STATUS:CONFIRMED
+LOCATION:N304 (Alkek Building)\, BCM — or virtual via Teams
+DESCRIPTION:Fourth session of SOAR's Research Grand Rounds series. Dr. Bria
+ n Rissmiller\, BCM Pediatrics Residency Program Director\, covers planning
+  research dissemination\, writing effective abstracts\, and presenting fin
+ dings through figures and tables. Hybrid: in person or on Teams\; lunch pr
+ ovided for in-person attendees. Remaining series: Presenting Your Research
+  (Jan 2027)\, AI in Research (Feb 2027).\nHost: SOAR (Student Opportunitie
+ s for Advancement in Research)\nRSVP requested: https://form.jotform.com/2
+ 50436917167159\nDetails: https://jerrywang123454321-maker.github.io/bcm-ev
+ ents/event/19.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/19.html
+CATEGORIES:Research
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-380@local
@@ -2355,6 +2357,26 @@ DESCRIPTION:Virtual lecture with Dr. Evan Dalton on pediatric agitation and
  up chat.\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/e
  vent/385.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/385.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-396@local
+DTSTAMP:20261130T210121Z
+LAST-MODIFIED:20261130T210121Z
+DTSTART:20261202T233000Z
+DTEND:20261203T003000Z
+SUMMARY:Medical Student Research Series (MSRS): Internal Medicine Session
+STATUS:CONFIRMED
+LOCATION:Alkek M323
+DESCRIPTION:Specialty-specific SOAR session with medical student research p
+ resentations\, faculty perspectives on research and specialty preparation\
+ , and 20-25 minutes of networking with faculty and peers. Presenters inclu
+ de MS2s Ashita Jain and Aubrey Cui\, with faculty panelists from Internal 
+ Medicine. For students interested in Internal Medicine who want more resea
+ rch exposure.\nHost: SOAR Office and Medical Student Research Ambassadors\
+ nRSVP requested: https://form.jotform.com/260263686131152\nDetails: https:
+ //jerrywang123454321-maker.github.io/bcm-events/event/396.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/396.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
