@@ -9,4 +9,20 @@ X-WR-CALDESC:Unofficial\, student-run list of announced events. Confirm det
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
+BEGIN:VEVENT
+UID:eventscan-388@local
+DTSTAMP:20261130T020016Z
+LAST-MODIFIED:20261130T020016Z
+DTSTART:20261214T000000Z
+DTEND:20261214T010000Z
+SUMMARY:CMDA: Faculty Dinner at the Chang Family Home
+STATUS:CONFIRMED
+LOCATION:A member's home (address in the group chat)
+DESCRIPTION:CMDA faculty dinner for encouragement\, fellowship\, and mentor
+ ship before the final stretch of the year. Hosted at a faculty family's ho
+ me\; more details to come.\nHost: CMDA @ BCM\nDetails: https://jerrywang12
+ 3454321-maker.github.io/bcm-events/event/388.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/388.html
+CATEGORIES:Student org
+END:VEVENT
 END:VCALENDAR
