@@ -10,24 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-216@local
-DTSTAMP:20261030T121048Z
-LAST-MODIFIED:20261030T121048Z
-DTSTART:20261030T170000Z
-DTEND:20261030T180000Z
-SUMMARY:NMDP Stem Cell Donor Registry Drive: Tabling (Day 3)
-STATUS:CONFIRMED
-LOCATION:Squad Rooms\, BCM campus
-DESCRIPTION:Final day of the registry drive with Baylor Students Against Ca
- ncer and the National Marrow Donor Program\; learn about joining the stem 
- cell donor registry.\nHost: Baylor Students Against Cancer (BSAC) with NMD
- P\nRSVP requested: https://docs.google.com/spreadsheets/d/1lU3cZBx3Inkx-Op
- bjqnxpYtRFgNirDZwz99kP1Adn8w/edit?usp=sharing\nDetails: https://jerrywang1
- 23454321-maker.github.io/bcm-events/event/216.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/216.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-238@local
 DTSTAMP:20261119T130107Z
 LAST-MODIFIED:20261119T130107Z

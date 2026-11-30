@@ -10,42 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-113@local
-DTSTAMP:20261030T121048Z
-LAST-MODIFIED:20261030T121048Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:NRMP Medical Student Director Nomination Deadline
-STATUS:CONFIRMED
-DESCRIPTION:The National Resident Matching Program is accepting nominations
-  for a Medical Student Director with a term beginning July 1\, 2027. Nomin
- ee packets must include the application form from the NRMP website\, a CV 
- or resume\, and a letter of support from the nominee's dean of student aff
- airs or academic affairs\, submitted directly to NRMP's administrative inb
- ox. Additional details are in the document attached in the chat.\nHost: AM
- A-MSS\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/even
- t/113.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/113.html
-CATEGORIES:Deadline
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-248@local
-DTSTAMP:20261030T121048Z
-LAST-MODIFIED:20261030T121048Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:AMA-MSS I-26: Virtual Extraction Form Submission Deadline
-STATUS:CONFIRMED
-DESCRIPTION:Submit extractions for the I-26 MSS Assembly through the Virtua
- l Extraction Form by end of day Friday. Even if an item has already been e
- xtracted by someone else\, submit your own extraction if you may want to d
- ebate it so concerns can be coordinated ahead of Assembly. Details are in 
- this week's Section Delegate newsletter.\nHost: AMA-MSS\nDetails: https://
- jerrywang123454321-maker.github.io/bcm-events/event/248.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/248.html
-CATEGORIES:Deadline
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-205@local
 DTSTAMP:20261104T131923Z
 LAST-MODIFIED:20261104T131923Z
@@ -240,8 +204,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-194@local
-DTSTAMP:20261129T131128Z
-LAST-MODIFIED:20261129T131128Z
+DTSTAMP:20261130T130100Z
+LAST-MODIFIED:20261130T130100Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:AMA Spring 2027 Internship Program: Preferred Application Deadline
@@ -257,9 +221,31 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/194.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-390@local
+DTSTAMP:20261130T130101Z
+LAST-MODIFIED:20261130T130101Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:PsychSIGN Get Psyched Podcast OFF SCRIPT: Virtual Q&A with Dr. Eric
+  Arzubi
+STATUS:CONFIRMED
+DESCRIPTION:Live\, student-driven Q&A on the Get Psyched podcast with a Yal
+ e-trained psychiatrist who left Wall Street for medical school at 34\, fou
+ nded Montana's first psychiatry residency\, and built a telepsychiatry net
+ work. Bring questions about matching into psychiatry\, nontraditional path
+ s\, residency leadership\, or mental health entrepreneurship. Held on a Ri
+ verside webinar\; the link will be shared closer to the event.\nTime not a
+ nnounced yet.\nHost: PsychSIGN\nRSVP requested: https://docs.google.com/fo
+ rms/d/e/1FAIpQLSdwIpqLr6GD7YvtkDlk8AOm9zl7Ig1hhqlhnzIE5q3l3m4l0g/viewform\
+ nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/390.
+ html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/390.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-354@local
-DTSTAMP:20261129T131128Z
-LAST-MODIFIED:20261129T131128Z
+DTSTAMP:20261130T130100Z
+LAST-MODIFIED:20261130T130100Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:AMA-MSS Internal Operating Procedures Task Force: Feedback Comment 
@@ -277,8 +263,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-359@local
-DTSTAMP:20261129T131128Z
-LAST-MODIFIED:20261129T131128Z
+DTSTAMP:20261130T130100Z
+LAST-MODIFIED:20261130T130100Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:AMA-MSS Standing Committee Applications: Application Deadline
