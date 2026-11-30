@@ -278,4 +278,20 @@ DESCRIPTION:Applications for AMA Medical Student Section standing committee
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/359.html
 CATEGORIES:Deadline
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-392@local
+DTSTAMP:20261130T190158Z
+LAST-MODIFIED:20261130T190158Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:AMA-MSS Vice Chair Application Deadline
+STATUS:CONFIRMED
+DESCRIPTION:The MSS Governing Council is soliciting applications to fill th
+ e vacancy for MSS Vice Chair. Applications require a signature from your d
+ ean\, so start early. Reach out to the Chair-Elect with questions about th
+ e role.\nHost: AMA-MSS\nDetails: https://jerrywang123454321-maker.github.i
+ o/bcm-events/event/392.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/392.html
+CATEGORIES:Deadline
+END:VEVENT
 END:VCALENDAR

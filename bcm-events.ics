@@ -2122,8 +2122,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-377@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
+DTSTAMP:20261130T190114Z
+LAST-MODIFIED:20261130T190114Z
 DTSTART:20261130T233000Z
 DTEND:20261201T001500Z
 SUMMARY:IMIG: Why Choose a Career in Infectious Diseases with Dr. Prathit K
@@ -2156,26 +2156,26 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/387.html
 CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
-UID:eventscan-379@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
-DTSTART:20261201T160000Z
-DTEND:20261201T170000Z
-SUMMARY:APAMSA × MMLC: ESL Health Workshop
+UID:eventscan-395@local
+DTSTAMP:20261130T190159Z
+LAST-MODIFIED:20261130T190159Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Dream Outside the Box: Tuesday Volunteering Sign-Up
 STATUS:CONFIRMED
-LOCATION:Chinese Community Center\, 9800 Town Park Dr.\, Houston\, TX 77036
-DESCRIPTION:Volunteer workshop helping Chinese ESL students practice naviga
- ting English-language healthcare scenarios\, and a chance to practice your
-  Chinese. Lesson materials are provided. Worth +1 SLP point.\nHost: APAMSA
-  × MMLC\nRSVP requested: https://forms.gle/9AoD6UpphKwRyAbV6\nDetails: ht
- tps://jerrywang123454321-maker.github.io/bcm-events/event/379.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/379.html
-CATEGORIES:Student org
+DESCRIPTION:Weekly volunteering session with Dream Outside the Box (past Tu
+ esday sessions have run 3:15-4:15 PM at MacGregor). Sign up via the Google
+  Form\; details about the activity will be shared shortly before the sessi
+ on.\nTime not announced yet.\nHost: Dream Outside the Box\nRSVP requested 
+ by Tue Dec 1\, 5:00 PM: https://forms.gle/xduh5kdqX3hEZWMK8\nDetails: http
+ s://jerrywang123454321-maker.github.io/bcm-events/event/395.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/395.html
+CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-367@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
+DTSTAMP:20261130T190133Z
+LAST-MODIFIED:20261130T190133Z
 DTSTART:20261201T223000Z
 DTEND:20261201T233000Z
 SUMMARY:BCM Pride World AIDS Day Lecture: Behind the Green Frog Mask with D
@@ -2465,6 +2465,24 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/365.html
 CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-394@local
+DTSTAMP:20261130T190159Z
+LAST-MODIFIED:20261130T190159Z
+DTSTART:20261204T230000Z
+DTEND:20261205T010000Z
+SUMMARY:BCM COAG Climb Night
+STATUS:CONFIRMED
+LOCATION:Momentum Indoor Climbing\, 1401 Silver St\, Houston\, TX 77007
+DESCRIPTION:All levels welcome. Free climbing for the first 20 people who s
+ ign up\; others can purchase a day pass. Momentum members should sign up i
+ n the right-hand column of the sign-up sheet.\nHost: BCM COAG\nRSVP reques
+ ted: https://docs.google.com/spreadsheets/d/1zhYmL_fhEeGPYQGBCot_fbAQjUUrx
+ vUluttgWABSBkE/edit?usp=drivesdk\nDetails: https://jerrywang123454321-make
+ r.github.io/bcm-events/event/394.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/394.html
+CATEGORIES:Social
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-102@local
 DTSTAMP:20261130T130100Z
 LAST-MODIFIED:20261130T130100Z
@@ -2480,6 +2498,20 @@ DESCRIPTION:Baylor is offering a Dean's Distinction in High Value Care for
   Fri Dec 4\, 11:59 PM: https://forms.cloud.microsoft/r/hn7NekY19F\nDetails
  : https://jerrywang123454321-maker.github.io/bcm-events/event/102.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/102.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-393@local
+DTSTAMP:20261130T190158Z
+LAST-MODIFIED:20261130T190158Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:POM Healer Case Submission Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Another Healer case assignment for the Practice of Medicine (PO
+ M) course is due this week.\nDetails: https://jerrywang123454321-maker.git
+ hub.io/bcm-events/event/393.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/393.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
@@ -2597,6 +2629,24 @@ DESCRIPTION:Final 2026 monthly free health clinic run by Boat People SOS fo
  hub.io/bcm-events/event/57.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/57.html
 CATEGORIES:Service / volunteering
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-379@local
+DTSTAMP:20261130T190157Z
+LAST-MODIFIED:20261130T190157Z
+DTSTART:20261208T160000Z
+DTEND:20261208T170000Z
+SUMMARY:APAMSA × MMLC: ESL Health Workshop
+STATUS:CONFIRMED
+LOCATION:Chinese Community Center\, 9800 Town Park Dr.\, Houston\, TX 77036
+DESCRIPTION:Rescheduled from Tuesday\, Dec 1 because of a non-recorded lect
+ ure. Volunteers help Chinese ESL students practice navigating English heal
+ thcare scenarios\; a chance to practice Chinese. Worth +1 SLP point. Sign-
+ up requested.\nHost: APAMSA × MMLC\nRSVP requested: https://forms.gle/9Ao
+ D6UpphKwRyAbV6\nDetails: https://jerrywang123454321-maker.github.io/bcm-ev
+ ents/event/379.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/379.html
+CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-289@local
@@ -3027,5 +3077,21 @@ DESCRIPTION:Second announced clinic day of BCM's new free\, student-run wee
  .github.io/bcm-events/event/375.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/375.html
 CATEGORIES:Clinical / skills
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-392@local
+DTSTAMP:20261130T190158Z
+LAST-MODIFIED:20261130T190158Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:AMA-MSS Vice Chair Application Deadline
+STATUS:CONFIRMED
+DESCRIPTION:The MSS Governing Council is soliciting applications to fill th
+ e vacancy for MSS Vice Chair. Applications require a signature from your d
+ ean\, so start early. Reach out to the Chair-Elect with questions about th
+ e role.\nHost: AMA-MSS\nDetails: https://jerrywang123454321-maker.github.i
+ o/bcm-events/event/392.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/392.html
+CATEGORIES:Deadline
 END:VEVENT
 END:VCALENDAR

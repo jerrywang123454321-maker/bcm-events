@@ -59,4 +59,22 @@ DESCRIPTION:Informal climbing meetup organized in the class climbing chat\;
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/350.html
 CATEGORIES:Wellness
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-394@local
+DTSTAMP:20261130T190159Z
+LAST-MODIFIED:20261130T190159Z
+DTSTART:20261204T230000Z
+DTEND:20261205T010000Z
+SUMMARY:BCM COAG Climb Night
+STATUS:CONFIRMED
+LOCATION:Momentum Indoor Climbing\, 1401 Silver St\, Houston\, TX 77007
+DESCRIPTION:All levels welcome. Free climbing for the first 20 people who s
+ ign up\; others can purchase a day pass. Momentum members should sign up i
+ n the right-hand column of the sign-up sheet.\nHost: BCM COAG\nRSVP reques
+ ted: https://docs.google.com/spreadsheets/d/1zhYmL_fhEeGPYQGBCot_fbAQjUUrx
+ vUluttgWABSBkE/edit?usp=drivesdk\nDetails: https://jerrywang123454321-make
+ r.github.io/bcm-events/event/394.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/394.html
+CATEGORIES:Social
+END:VEVENT
 END:VCALENDAR

@@ -135,8 +135,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-377@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
+DTSTAMP:20261130T190114Z
+LAST-MODIFIED:20261130T190114Z
 DTSTART:20261130T233000Z
 DTEND:20261201T001500Z
 SUMMARY:IMIG: Why Choose a Career in Infectious Diseases with Dr. Prathit K
@@ -171,6 +171,20 @@ DESCRIPTION:Fourth session of the SOAR Research Grand Rounds faculty lectur
  -events/event/19.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/19.html
 CATEGORIES:Research
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-393@local
+DTSTAMP:20261130T190158Z
+LAST-MODIFIED:20261130T190158Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:POM Healer Case Submission Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Another Healer case assignment for the Practice of Medicine (PO
+ M) course is due this week.\nDetails: https://jerrywang123454321-maker.git
+ hub.io/bcm-events/event/393.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/393.html
+CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-256@local

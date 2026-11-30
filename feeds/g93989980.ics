@@ -187,23 +187,6 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/332.html
 CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
-UID:eventscan-379@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
-DTSTART:20261201T160000Z
-DTEND:20261201T170000Z
-SUMMARY:APAMSA × MMLC: ESL Health Workshop
-STATUS:CONFIRMED
-LOCATION:Chinese Community Center\, 9800 Town Park Dr.\, Houston\, TX 77036
-DESCRIPTION:Volunteer workshop helping Chinese ESL students practice naviga
- ting English-language healthcare scenarios\, and a chance to practice your
-  Chinese. Lesson materials are provided. Worth +1 SLP point.\nHost: APAMSA
-  × MMLC\nRSVP requested: https://forms.gle/9AoD6UpphKwRyAbV6\nDetails: ht
- tps://jerrywang123454321-maker.github.io/bcm-events/event/379.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/379.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-368@local
 DTSTAMP:20261130T130100Z
 LAST-MODIFIED:20261130T130100Z
@@ -238,6 +221,24 @@ DESCRIPTION:Final 2026 monthly free health clinic run by Boat People SOS fo
  hub.io/bcm-events/event/57.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/57.html
 CATEGORIES:Service / volunteering
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-379@local
+DTSTAMP:20261130T190157Z
+LAST-MODIFIED:20261130T190157Z
+DTSTART:20261208T160000Z
+DTEND:20261208T170000Z
+SUMMARY:APAMSA × MMLC: ESL Health Workshop
+STATUS:CONFIRMED
+LOCATION:Chinese Community Center\, 9800 Town Park Dr.\, Houston\, TX 77036
+DESCRIPTION:Rescheduled from Tuesday\, Dec 1 because of a non-recorded lect
+ ure. Volunteers help Chinese ESL students practice navigating English heal
+ thcare scenarios\; a chance to practice Chinese. Worth +1 SLP point. Sign-
+ up requested.\nHost: APAMSA × MMLC\nRSVP requested: https://forms.gle/9Ao
+ D6UpphKwRyAbV6\nDetails: https://jerrywang123454321-maker.github.io/bcm-ev
+ ents/event/379.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/379.html
+CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-308@local
