@@ -135,21 +135,20 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-377@local
-DTSTAMP:20261130T190114Z
-LAST-MODIFIED:20261130T190114Z
+DTSTAMP:20261201T002020Z
+LAST-MODIFIED:20261201T002020Z
 DTSTART:20261130T233000Z
 DTEND:20261201T001500Z
 SUMMARY:IMIG: Why Choose a Career in Infectious Diseases with Dr. Prathit K
  ulkarni
 STATUS:CONFIRMED
-LOCATION:M321\, DeBakey Center\, Baylor College of Medicine
-DESCRIPTION:Informal discussion with Dr. Prathit Kulkarni\, Infectious Dise
- ases Fellowship Program Director\, about choosing a career in infectious d
- iseases. Dinner provided to those who RSVP via the Google Form.\nHost: IMI
- G (Internal Medicine Interest Group)\nRSVP requested: https://docs.google.
- com/forms/d/e/1FAIpQLScVNkMUlmZcVT1TS9SQa_j0SVNJhoXpjnQfnxl0P31hshUKVA/vie
- wform\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/even
- t/377.html
+LOCATION:M423 (upstairs)
+DESCRIPTION:Room change: the infectious disease career info session has mov
+ ed upstairs to M423 (previously M321). Informal discussion with Dr. Kulkar
+ ni about choosing a career in infectious diseases.\nHost: IMIG (Internal M
+ edicine Interest Group)\nRSVP requested: https://docs.google.com/forms/d/e
+ /1FAIpQLScVNkMUlmZcVT1TS9SQa_j0SVNJhoXpjnQfnxl0P31hshUKVA/viewform\nDetail
+ s: https://jerrywang123454321-maker.github.io/bcm-events/event/377.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/377.html
 CATEGORIES:Interest group
 END:VEVENT

@@ -64,6 +64,26 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/339.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-401@local
+DTSTAMP:20261201T002021Z
+LAST-MODIFIED:20261201T002021Z
+DTSTART:20261203T000000Z
+DTEND:20261203T010000Z
+SUMMARY:Texas ACC: Cardiology Fellows Panel
+STATUS:CONFIRMED
+LOCATION:Virtual (Microsoft Teams)
+DESCRIPTION:Texas cardiology fellows discuss what fellowship is really like
+ : a typical day/week\, highlights and challenges of training\, choosing ca
+ rdiology over other IM subspecialties\, and fellowship application advice 
+ beyond research. Time for live questions\, and questions can be submitted 
+ in advance via the QR code shared in the chat. Open to all medical student
+ s.\nHost: Texas Chapter of the American College of Cardiology (ACC)\nOnlin
+ e option: link in the group chat.\nDetails: https://jerrywang123454321-mak
+ er.github.io/bcm-events/event/401.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/401.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-357@local
 DTSTAMP:20261130T130100Z
 LAST-MODIFIED:20261130T130100Z

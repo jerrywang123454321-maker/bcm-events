@@ -1128,6 +1128,24 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/380.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-397@local
+DTSTAMP:20261201T002020Z
+LAST-MODIFIED:20261201T002020Z
+DTSTART:20261202T220000Z
+DTEND:20261203T020000Z
+SUMMARY:PRN Chipotle Profit Share
+STATUS:CONFIRMED
+LOCATION:Chipotle\, 6600 Fannin St Spc A\, Houston\, TX 77030
+DESCRIPTION:Squad/PRN fundraiser where 25% of event sales are donated to Ba
+ ylor College of Medicine. Right after POM\; show the flyer in the restaura
+ nt (or use the pickup order code on the flyer) for proceeds to count. Deli
+ very orders and gift cards do not qualify\; you buy your own food.\nHost: 
+ PRN (Squads)\nDetails: https://jerrywang123454321-maker.github.io/bcm-even
+ ts/event/397.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/397.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-385@local
 DTSTAMP:20261130T130100Z
 LAST-MODIFIED:20261130T130100Z
@@ -1419,6 +1437,24 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/373.html
 CATEGORIES:Clinical / skills
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-398@local
+DTSTAMP:20261201T002020Z
+LAST-MODIFIED:20261201T002020Z
+DTSTART:20261214T231500Z
+DTEND:20261215T001500Z
+SUMMARY:BCM x Shepherd School of Music: Classical Christmas Winter Concert
+STATUS:CONFIRMED
+LOCATION:Rayzor Lounge
+DESCRIPTION:Winter concert of holiday tunes and classical works performed b
+ y a BCM student pianist and a Shepherd School violinist. Program includes 
+ O Come\, O Come Emmanuel\, Mozart's Violin Sonata No. 21\, Silent Night\, 
+ Beethoven's Violin Sonata No. 7\, Kreisler's Midnight Bells\, and The Chri
+ stmas Song.\nHost: BCM x Shepherd School of Music\nDetails: https://jerryw
+ ang123454321-maker.github.io/bcm-events/event/398.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/398.html
+CATEGORIES:Social
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-234@local
 DTSTAMP:20261130T130100Z
 LAST-MODIFIED:20261130T130100Z
@@ -1566,6 +1602,24 @@ DESCRIPTION:Baylor's student journal is accepting original research\, revie
  ent Review\nDetails: https://jerrywang123454321-maker.github.io/bcm-events
  /event/270.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/270.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-399@local
+DTSTAMP:20261201T002020Z
+LAST-MODIFIED:20261201T002020Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Association of Women Surgeons Southwest Regional Conference: Abstra
+ ct Submission Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Abstract submission window for the AWS Southwest Regional Confe
+ rence runs November 30\, 2026 – January 7\, 2027. Accepted abstracts get
+  an opportunity to present\, network with medical students and surgeons\, 
+ and receive feedback\; research does not have to be surgery-related.\nHost
+ : Association of Women Surgeons (AWS)\nDetails: https://jerrywang123454321
+ -maker.github.io/bcm-events/event/399.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/399.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
