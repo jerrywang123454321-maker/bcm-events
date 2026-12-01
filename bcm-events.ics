@@ -2562,12 +2562,13 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-402@local
-DTSTAMP:20261201T130059Z
-LAST-MODIFIED:20261201T130059Z
+DTSTAMP:20261201T190024Z
+LAST-MODIFIED:20261201T190024Z
 DTSTART:20261207T000000Z
 DTEND:20261207T010000Z
 SUMMARY:APAMSA: Holiday Potluck
 STATUS:CONFIRMED
+LOCATION:A member's home (address in the group chat)
 DESCRIPTION:APAMSA holiday potluck with catered food\, a hot cocoa bar\, an
  d mahjong on the side. It's a potluck\, so bring a dish\, drink\, or desse
  rt to share and sign up on the shared spreadsheet.\nHost: APAMSA\nRSVP req
