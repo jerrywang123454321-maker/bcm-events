@@ -2142,17 +2142,33 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-264@local
-DTSTAMP:20261201T130059Z
-LAST-MODIFIED:20261201T130059Z
+DTSTAMP:20261201T210705Z
+LAST-MODIFIED:20261201T210705Z
 DTSTART:20261201T230000Z
 DTEND:20261202T000000Z
-SUMMARY:BCM Run Club
-STATUS:CONFIRMED
+SUMMARY:Cancelled: BCM Run Club
+STATUS:CANCELLED
 LOCATION:Hermann Park (near Hermann Park Golf Course)
 DESCRIPTION:Weekly Tuesday group run at Hermann Park. Start time moved up t
  o 5pm after the end of daylight saving time.\nHost: BCM Running Club\nDeta
  ils: https://jerrywang123454321-maker.github.io/bcm-events/event/264.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/264.html
+CATEGORIES:Wellness
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-406@local
+DTSTAMP:20261201T210706Z
+LAST-MODIFIED:20261201T210706Z
+DTSTART:20261201T230000Z
+DTEND:20261202T000000Z
+SUMMARY:McGovern Run Club Run
+STATUS:CONFIRMED
+LOCATION:Hermann Park
+DESCRIPTION:Open run with McGovern's running group at their usual 5pm Herma
+ nn Park meetup\, suggested as an alternative since BCM run club is cancell
+ ed this week.\nHost: McGovern Medical School Run Club\nDetails: https://je
+ rrywang123454321-maker.github.io/bcm-events/event/406.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/406.html
 CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
@@ -2705,6 +2721,24 @@ DESCRIPTION:Weekly Tuesday group run at Hermann Park. Start time moved up t
  ils: https://jerrywang123454321-maker.github.io/bcm-events/event/289.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/289.html
 CATEGORIES:Wellness
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-405@local
+DTSTAMP:20261201T210706Z
+LAST-MODIFIED:20261201T210706Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:2027 Matthew Carter Service Day Committee: Reopened Application Dea
+ dline
+STATUS:CONFIRMED
+DESCRIPTION:Applications have reopened for the 2027 Matthew Carter Service 
+ Day (MCSD) Committee\, with 5 positions still available. Committee members
+  help plan this BCM service tradition and must be available to meet throug
+ hout the Spring 2027 semester.\nHost: Matthew Carter Service Day Committee
+ \nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/405
+ .html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/405.html
+CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-280@local
