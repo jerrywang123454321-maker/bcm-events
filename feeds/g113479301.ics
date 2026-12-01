@@ -1073,8 +1073,8 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-386@local
-DTSTAMP:20261201T130059Z
-LAST-MODIFIED:20261201T130059Z
+DTSTAMP:20261201T170109Z
+LAST-MODIFIED:20261201T170109Z
 DTSTART:20261202T003000Z
 DTEND:20261202T013000Z
 SUMMARY:Anesthesia Resident Panel
@@ -1255,6 +1255,22 @@ DESCRIPTION:Write comfort and holiday cards for terminally ill patients wit
  ://jerrywang123454321-maker.github.io/bcm-events/event/365.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/365.html
 CATEGORIES:Service / volunteering
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-404@local
+DTSTAMP:20261201T170113Z
+LAST-MODIFIED:20261201T170113Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:End of Semester Party: Early Bird Ticket Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Last chance for early bird pricing on tickets to the MS1 & MS2 
+ Student Senate × APAMSA end-of-semester party on Dec 11. General admissio
+ n $12\, drink ticket $17 with open bar included.\nHost: MS1 & MS2 Student 
+ Senate × APAMSA\nDetails: https://jerrywang123454321-maker.github.io/bcm-
+ events/event/404.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/404.html
+CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-102@local

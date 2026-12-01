@@ -222,13 +222,14 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-390@local
-DTSTAMP:20261201T130059Z
-LAST-MODIFIED:20261201T130059Z
+DTSTAMP:20261201T170112Z
+LAST-MODIFIED:20261201T170112Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:PsychSIGN Get Psyched Podcast OFF SCRIPT: Virtual Q&A with Dr. Eric
   Arzubi
 STATUS:CONFIRMED
+LOCATION:Virtual (webinar)
 DESCRIPTION:Live\, student-driven Q&A on the Get Psyched podcast with a Yal
  e-trained psychiatrist who left Wall Street for medical school at 34\, fou
  nded Montana's first psychiatry residency\, and built a telepsychiatry net
