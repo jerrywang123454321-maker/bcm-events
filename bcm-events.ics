@@ -2290,8 +2290,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-385@local
-DTSTAMP:20261202T130105Z
-LAST-MODIFIED:20261202T130105Z
+DTSTAMP:20261202T150029Z
+LAST-MODIFIED:20261202T150029Z
 DTSTART:20261202T233000Z
 DTEND:20261203T003000Z
 SUMMARY:Child Adolescent Behavioral Health Initiative: Agitation & Aggressi
@@ -2633,6 +2633,24 @@ DESCRIPTION:Applications for AMA Medical Student Section standing committee
  MA-MSS\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/eve
  nt/359.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/359.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-409@local
+DTSTAMP:20261202T150030Z
+LAST-MODIFIED:20261202T150030Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:SOAR Student Research Kit: Feedback Survey Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Brief\, voluntary survey giving feedback on the new BCM Student
+  Research Kit\, a guide for medical students navigating research. Open to 
+ Houston and Temple campuses\; students who complete the evaluation may opt
+  to be listed as Student Evaluators on the SOAR website\, which can be add
+ ed to a CV. The kit is available to all students regardless of participati
+ on.\nHost: SOAR (BCM Office of Student Research)\nDetails: https://jerrywa
+ ng123454321-maker.github.io/bcm-events/event/409.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/409.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
@@ -3007,6 +3025,22 @@ DESCRIPTION:Optional fundraising challenge for the LMIG/CHEF community dinn
  althy Eating Fresh (CHEF)\nDetails: https://jerrywang123454321-maker.githu
  b.io/bcm-events/event/370.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/370.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-410@local
+DTSTAMP:20261202T150030Z
+LAST-MODIFIED:20261202T150030Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Anatomy Buddies MS1 Representative Application Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Applications are open for MS1 representatives for Anatomy Buddi
+ es\, the anatomy dissection education group. The role offers leadership ex
+ perience in event hosting\, launching initiatives\, and improving student 
+ engagement. Apply via the Google Form.\nDetails: https://jerrywang12345432
+ 1-maker.github.io/bcm-events/event/410.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/410.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
