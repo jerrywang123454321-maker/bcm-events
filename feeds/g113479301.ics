@@ -1092,8 +1092,8 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-380@local
-DTSTAMP:20261202T130105Z
-LAST-MODIFIED:20261202T130105Z
+DTSTAMP:20261202T170038Z
+LAST-MODIFIED:20261202T170038Z
 DTSTART:20261202T180000Z
 DTEND:20261202T190000Z
 SUMMARY:SAMSA × HPAIV: Understanding Domestic Violence in South Asian Comm
@@ -1168,8 +1168,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-382@local
-DTSTAMP:20261202T130105Z
-LAST-MODIFIED:20261202T130105Z
+DTSTAMP:20261202T170038Z
+LAST-MODIFIED:20261202T170038Z
 DTSTART:20261203T000000Z
 DTEND:20261203T020000Z
 SUMMARY:AWS × MSRA Surgical Interest Group: Cookie Decorating with Surgica
@@ -1257,6 +1257,22 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/365.html
 CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-411@local
+DTSTAMP:20261202T170039Z
+LAST-MODIFIED:20261202T170039Z
+DTSTART:20261204T180000Z
+DTEND:20261204T190000Z
+SUMMARY:Baylor Literary Society: Book Club Meeting #3
+STATUS:CONFIRMED
+LOCATION:Squad Rooms
+DESCRIPTION:Third book club meeting of the semester. Reading assignments: A
+ nxious People chapters 26-55 and The Left Hand of Darkness chapters 8-15. 
+ Sweet treats provided.\nHost: Baylor Literary Society (BLS)\nDetails: http
+ s://jerrywang123454321-maker.github.io/bcm-events/event/411.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/411.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-404@local
 DTSTAMP:20261202T130105Z
 LAST-MODIFIED:20261202T130105Z
@@ -1309,6 +1325,26 @@ DESCRIPTION:Musical community dinner cooking and serving meals to unhoused
  \nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/369
  .html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/369.html
+CATEGORIES:Interest group
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-412@local
+DTSTAMP:20261202T170039Z
+LAST-MODIFIED:20261202T170039Z
+DTSTART:20261206T203000Z
+DTEND:20261206T220000Z
+SUMMARY:Physicians for Human Rights: Coffee Chat at Menil Park
+STATUS:CONFIRMED
+LOCATION:Menil Park
+DESCRIPTION:Casual conversation about PHR's work with the Baylor Asylum Cli
+ nic and migrant populations in Houston\, plus research\, volunteer\, and a
+ dvocacy opportunities. Snacks and small bites provided\; drop by anytime b
+ etween 2:30 and 4 PM. Exec applications open in January.\nHost: Physicians
+  for Human Rights (PHR) Student Interest Group\nRSVP requested: https://do
+ cs.google.com/forms/d/e/1FAIpQLSf-SWSZxw0XmVwGOiXBoN9BO6ynwcoX8EHOfLhfzFkl
+ YthwOA/viewform\nDetails: https://jerrywang123454321-maker.github.io/bcm-e
+ vents/event/412.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/412.html
 CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
