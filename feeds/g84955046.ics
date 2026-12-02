@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-272@local
-DTSTAMP:20261102T020031Z
-LAST-MODIFIED:20261102T020031Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:TX Med School Run Club Mileage Challenge: Sign-Up Deadline
-STATUS:CONFIRMED
-DESCRIPTION:Last day to sign up for the inter-med-school mileage challenge 
- (UTMB\, UTSW\, TCOM\, BCM\, McGovern\, TCU). Entry requires a $10 donation
- \; sign up via the Google Form linked on the flyer QR code and in the chat
- 's Google Doc.\nHost: BCM Running Club\nDetails: https://jerrywang12345432
- 1-maker.github.io/bcm-events/event/272.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/272.html
-CATEGORIES:Deadline
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-299@local
 DTSTAMP:20261108T130038Z
 LAST-MODIFIED:20261108T130038Z
