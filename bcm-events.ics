@@ -2268,8 +2268,8 @@ CATEGORIES:Social
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-397@local
-DTSTAMP:20261202T130105Z
-LAST-MODIFIED:20261202T130105Z
+DTSTAMP:20261202T230031Z
+LAST-MODIFIED:20261202T230031Z
 DTSTART:20261202T220000Z
 DTEND:20261203T020000Z
 SUMMARY:PRN Chipotle Profit Share
@@ -2813,6 +2813,26 @@ DESCRIPTION:Annual talk with Baylor's Interventional Radiology Program Dire
  454321-maker.github.io/bcm-events/event/366.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/366.html
 CATEGORIES:Interest group
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-413@local
+DTSTAMP:20261202T230032Z
+LAST-MODIFIED:20261202T230032Z
+DTSTART:20261210T000000Z
+DTEND:20261210T010000Z
+SUMMARY:AMC: How to Prepare for a Teaching Session Chalk Talk
+STATUS:CONFIRMED
+LOCATION:Alkek M323
+DESCRIPTION:Interactive chalk talk led by Dr. Réginald Sévère\, MD/MEd\,
+  Emergency Medicine Assistant Professor\, on how physicians prepare teachi
+ ng sessions: structuring content\, engaging learners\, and creating a mean
+ ingful educational experience. Good for students interested in medical edu
+ cation.\nHost: Academic Medicine Collaborative (AMC)\nRSVP requested: http
+ s://docs.google.com/forms/d/e/1FAIpQLScolmFc0MkI6-9fDGa7jFjaOTSjHe71Kezpy3
+ -5jyDWFV5-7w/viewform\nDetails: https://jerrywang123454321-maker.github.io
+ /bcm-events/event/413.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/413.html
+CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-317@local
