@@ -139,24 +139,20 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-19@local
-DTSTAMP:20261202T130105Z
-LAST-MODIFIED:20261202T130105Z
+DTSTAMP:20261202T190357Z
+LAST-MODIFIED:20261202T190357Z
 DTSTART:20261202T180000Z
 DTEND:20261202T190000Z
 SUMMARY:SOAR Research Grand Rounds: From Data to Manuscript
 STATUS:CONFIRMED
-LOCATION:N304 (Alkek Building)\, BCM — or virtual via Teams
-DESCRIPTION:Fourth session of SOAR's Research Grand Rounds series. Dr. Bria
- n Rissmiller\, BCM Pediatrics Residency Program Director\, covers planning
-  research dissemination\, writing effective abstracts\, and presenting fin
- dings through figures and tables. Hybrid: in person or on Teams\; lunch pr
- ovided for in-person attendees. Remaining series: Presenting Your Research
-  (Jan 2027)\, AI in Research (Feb 2027).\nHost: SOAR (Student Opportunitie
- s for Advancement in Research)\nRSVP requested: https://form.jotform.com/2
- 50436917167159\nDetails: https://jerrywang123454321-maker.github.io/bcm-ev
- ents/event/19.html
+LOCATION:N202\, BCM
+DESCRIPTION:Fourth session of SOAR's Research Grand Rounds series\, coverin
+ g how to go from data to manuscript. Chick-fil-A is provided. Room moved t
+ o N202 (previously listed as N304\, Alkek Building).\nHost: SOAR\nRSVP req
+ uested: https://form.jotform.com/250436917167159\nDetails: https://jerrywa
+ ng123454321-maker.github.io/bcm-events/event/19.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/19.html
-CATEGORIES:Research
+CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-393@local

@@ -45,17 +45,17 @@ CATEGORIES:Social
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-384@local
-DTSTAMP:20261202T130105Z
-LAST-MODIFIED:20261202T130105Z
+DTSTAMP:20261202T190430Z
+LAST-MODIFIED:20261202T190430Z
 DTSTART:20261202T180000Z
 DTEND:20261202T190000Z
 SUMMARY:Cookies and Conversations with LC Advisors
 STATUS:CONFIRMED
-LOCATION:LC Common Area
-DESCRIPTION:Drop-in holiday cookies and informal conversation with the Lear
- ning Community advisors. No agenda — stop by\, grab a cookie\, and say h
- ello.\nHost: Learning Community (LC) Advisors\nDetails: https://jerrywang1
- 23454321-maker.github.io/bcm-events/event/384.html
+LOCATION:Squad Rooms
+DESCRIPTION:Informal cookies-and-chat event with deans/LC advisors\, happen
+ ing now. Doubling as a classmate's birthday celebration. Cookies provided.
+ \nHost: Learning Communities (LC) Advisors\nDetails: https://jerrywang1234
+ 54321-maker.github.io/bcm-events/event/384.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/384.html
 CATEGORIES:Social
 END:VEVENT
