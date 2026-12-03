@@ -1238,8 +1238,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-404@local
-DTSTAMP:20261203T130144Z
-LAST-MODIFIED:20261203T130144Z
+DTSTAMP:20261203T230040Z
+LAST-MODIFIED:20261203T230040Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:End of Semester Party: Early Bird Ticket Deadline
@@ -1272,8 +1272,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-369@local
-DTSTAMP:20261203T130144Z
-LAST-MODIFIED:20261203T130144Z
+DTSTAMP:20261203T230040Z
+LAST-MODIFIED:20261203T230040Z
 DTSTART:20261205T210000Z
 DTEND:20261206T000000Z
 SUMMARY:LMIG × CHEF: Feed Houston's Unhoused Families Community Dinner
@@ -1400,6 +1400,26 @@ DESCRIPTION:First journal club of the IPV as a Social Determinant of Health
  3454321-maker.github.io/bcm-events/event/418.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/418.html
 CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-421@local
+DTSTAMP:20261203T230047Z
+LAST-MODIFIED:20261203T230047Z
+DTSTART:20261209T000000Z
+DTEND:20261209T010000Z
+SUMMARY:DIG × Block the Blaze: Dermatology Among Refugee and Immigrant Pat
+ ients
+STATUS:CONFIRMED
+LOCATION:Room M112
+DESCRIPTION:Dermatology Interest Group and Block the Blaze (with the John W
+ ayne Cancer Foundation) host a talk on dermatologic care for refugee and i
+ mmigrant patient populations. 1 SLP education point awarded for attendance
+  and free dinner provided.\nHost: Dermatology Interest Group × Block the 
+ Blaze\nRSVP requested: https://docs.google.com/forms/d/e/1FAIpQLSdwX6llcdi
+ tGYsb2XxyqbcZd9eH_QWJMxnuBjD_-nV40sBrqA/viewform\nDetails: https://jerrywa
+ ng123454321-maker.github.io/bcm-events/event/421.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/421.html
+CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-405@local
