@@ -52,4 +52,24 @@ DESCRIPTION:The ASA Medical Student Component Membership Crew's Second Annu
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/305.html
 CATEGORIES:Interest group
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-417@local
+DTSTAMP:20261203T010117Z
+LAST-MODIFIED:20261203T010117Z
+DTSTART:20261208T000000Z
+DTEND:20261208T010000Z
+SUMMARY:V-ARISE 2027 Final Virtual Open House
+STATUS:CONFIRMED
+LOCATION:Virtual
+DESCRIPTION:Final virtual open house for the Vanderbilt Anesthesiology Rese
+ arch & Immersive Summer Experience (V-ARISE) 2027\, an eight-week summer p
+ rogram (June 1 – July 23\, 2027) in Nashville\, TN offering research\, m
+ entorship\, clinical exposure\, and physician-scientist career guidance\, 
+ with a stipend provided. The session covers the program and the applicatio
+ n process\; applications are currently open. Info forwarded from Dr. Jacks
+ on.\nHost: Vanderbilt Department of Anesthesiology\nRSVP requested\nDetail
+ s: https://jerrywang123454321-maker.github.io/bcm-events/event/417.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/417.html
+CATEGORIES:Interest group
+END:VEVENT
 END:VCALENDAR

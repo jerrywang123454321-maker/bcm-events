@@ -1242,8 +1242,8 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-365@local
-DTSTAMP:20261202T130105Z
-LAST-MODIFIED:20261202T130105Z
+DTSTAMP:20261203T010056Z
+LAST-MODIFIED:20261203T010056Z
 DTSTART:20261204T003000Z
 DTEND:20261204T013000Z
 SUMMARY:No One Dies Alone: Comfort Letter Writing
@@ -1274,8 +1274,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-404@local
-DTSTAMP:20261202T130105Z
-LAST-MODIFIED:20261202T130105Z
+DTSTAMP:20261203T010044Z
+LAST-MODIFIED:20261203T010044Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:End of Semester Party: Early Bird Ticket Deadline
@@ -1382,6 +1382,25 @@ DESCRIPTION:Brief\, voluntary survey giving feedback on the new BCM Student
  ng123454321-maker.github.io/bcm-events/event/409.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/409.html
 CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-414@local
+DTSTAMP:20261203T010116Z
+LAST-MODIFIED:20261203T010116Z
+DTSTART:20261208T140000Z
+DTEND:20261208T180000Z
+SUMMARY:Science Fair Judging: Stafford STEM Magnet Academy
+STATUS:CONFIRMED
+LOCATION:Stafford STEM Magnet Academy\, 200 Stafford Pride\, Stafford\, TX 
+ 77477
+DESCRIPTION:Judge middle school science fair presentations using a scoring 
+ form from the school (about 6 projects per hour\, 1 hour minimum commitmen
+ t). Open to anyone with hands-on research experience\; the school sends a 
+ time slot sign-up closer to the date.\nHost: BCM Center for Educational Ou
+ treach\nRSVP requested: https://form.jotform.com/263065713996064\nDetails:
+  https://jerrywang123454321-maker.github.io/bcm-events/event/414.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/414.html
+CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-289@local
@@ -1634,6 +1653,24 @@ DESCRIPTION:Drop-in line dancing with free lessons starting at 9:30 pm. Ope
  s/event/335.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/335.html
 CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-415@local
+DTSTAMP:20261203T010116Z
+LAST-MODIFIED:20261203T010116Z
+DTSTART:20261217T150000Z
+DTEND:20261217T170000Z
+SUMMARY:Science Fair Judging: BCMBA at Rusk
+STATUS:CONFIRMED
+LOCATION:BCMBA at Rusk\, 2805 Garrow St\, Houston\, TX 77003
+DESCRIPTION:Judge middle school science fair presentations using a scoring 
+ form from the school (about 6 projects per hour\, 1 hour minimum commitmen
+ t). Judges are especially needed at this site\; open to anyone with hands-
+ on research experience.\nHost: BCM Center for Educational Outreach\nRSVP r
+ equested: https://form.jotform.com/263065713996064\nDetails: https://jerry
+ wang123454321-maker.github.io/bcm-events/event/415.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/415.html
+CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-370@local
