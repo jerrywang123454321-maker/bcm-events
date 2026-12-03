@@ -1418,6 +1418,26 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/289.html
 CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-418@local
+DTSTAMP:20261203T020028Z
+LAST-MODIFIED:20261203T020028Z
+DTSTART:20261209T000000Z
+DTEND:20261209T010000Z
+SUMMARY:HPAIV: IPV as an SDOH Journal Club — Impacts on CV\, Respiratory\
+ , and Renal Health
+STATUS:CONFIRMED
+LOCATION:Room N317
+DESCRIPTION:First journal club of the IPV as a Social Determinant of Health
+  series\, reading current literature and discussing cases on how intimate 
+ partner violence affects cardiovascular\, respiratory\, and renal health. 
+ Timed for after MS1s complete CRR. Free food and +1 SLP education point.\n
+ Host: HPAIV (Health Professionals Against Interpersonal Violence)\nRSVP re
+ quested: https://forms.gle/VUsApZb3oo6A3GZg9\nDetails: https://jerrywang12
+ 3454321-maker.github.io/bcm-events/event/418.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/418.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-405@local
 DTSTAMP:20261202T130105Z
 LAST-MODIFIED:20261202T130105Z
@@ -1434,6 +1454,23 @@ DESCRIPTION:Applications have reopened for the 2027 Matthew Carter Service
  .html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/405.html
 CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-419@local
+DTSTAMP:20261203T020029Z
+LAST-MODIFIED:20261203T020029Z
+DTSTART:20261209T230000Z
+DTEND:20261210T000000Z
+SUMMARY:BCM AIMS: Economics and Ethics in AI Discussion
+STATUS:CONFIRMED
+LOCATION:M323
+DESCRIPTION:Open discussion on the economic and ethical challenges facing A
+ I right now\, including market effects and recent data breaches/hacks. Ban
+ h mi provided for those who RSVP.\nHost: BCM AIMS\nRSVP requested by Tue D
+ ec 8\, 11:59 PM\nDetails: https://jerrywang123454321-maker.github.io/bcm-e
+ vents/event/419.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/419.html
+CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-407@local
