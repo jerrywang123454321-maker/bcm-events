@@ -1294,6 +1294,24 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/414.html
 CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-423@local
+DTSTAMP:20261204T170049Z
+LAST-MODIFIED:20261204T170049Z
+DTSTART:20261208T203000Z
+DTEND:20261209T000000Z
+SUMMARY:BCM Pride: Co-Work & Study Event
+STATUS:CONFIRMED
+LOCATION:Room M319
+DESCRIPTION:A quiet space to study with friends before exams. Food and coff
+ ee provided. Students\, faculty\, and staff (including allies) are welcome
+ . BCM Pride is also recruiting 2027-2028 officers via a Microsoft Forms in
+ terest form shared in the chat (no stated deadline).\nHost: BCM Pride\nRSV
+ P requested\nDetails: https://jerrywang123454321-maker.github.io/bcm-event
+ s/event/423.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/423.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-289@local
 DTSTAMP:20261204T130138Z
 LAST-MODIFIED:20261204T130138Z

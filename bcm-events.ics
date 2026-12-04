@@ -2251,8 +2251,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-422@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261204T170046Z
+LAST-MODIFIED:20261204T170046Z
 DTSTART:20261204T160000Z
 DTEND:20261204T180000Z
 SUMMARY:Green Squad Celebration: Hot Cocoa & Holiday Treats
@@ -2596,6 +2596,24 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/379.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-423@local
+DTSTAMP:20261204T170049Z
+LAST-MODIFIED:20261204T170049Z
+DTSTART:20261208T203000Z
+DTEND:20261209T000000Z
+SUMMARY:BCM Pride: Co-Work & Study Event
+STATUS:CONFIRMED
+LOCATION:Room M319
+DESCRIPTION:A quiet space to study with friends before exams. Food and coff
+ ee provided. Students\, faculty\, and staff (including allies) are welcome
+ . BCM Pride is also recruiting 2027-2028 officers via a Microsoft Forms in
+ terest form shared in the chat (no stated deadline).\nHost: BCM Pride\nRSV
+ P requested\nDetails: https://jerrywang123454321-maker.github.io/bcm-event
+ s/event/423.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/423.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-289@local
 DTSTAMP:20261204T130138Z
 LAST-MODIFIED:20261204T130138Z
@@ -2852,17 +2870,18 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-388@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261204T170048Z
+LAST-MODIFIED:20261204T170048Z
 DTSTART:20261214T000000Z
 DTEND:20261214T010000Z
 SUMMARY:CMDA: Faculty Dinner at the Chang Family Home
 STATUS:CONFIRMED
 LOCATION:A member's home (address in the group chat)
-DESCRIPTION:CMDA faculty dinner for encouragement\, fellowship\, and mentor
- ship before the final stretch of the year. Hosted at a faculty family's ho
- me\; more details to come.\nHost: CMDA @ BCM\nDetails: https://jerrywang12
- 3454321-maker.github.io/bcm-events/event/388.html
+DESCRIPTION:The host family has a conflict on 12/13\, so the date and locat
+ ion of the CMDA student/faculty dinner may change. A poll was posted in th
+ e group chat to pick a new night and place\; watch for the confirmed detai
+ ls.\nHost: CMDA @ BCM\nRSVP requested\nDetails: https://jerrywang123454321
+ -maker.github.io/bcm-events/event/388.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/388.html
 CATEGORIES:Student org
 END:VEVENT
