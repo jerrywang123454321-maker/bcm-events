@@ -59,4 +59,20 @@ DESCRIPTION:Informal cookies-and-chat event with deans/LC advisors\, happen
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/384.html
 CATEGORIES:Social
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-422@local
+DTSTAMP:20261204T010054Z
+LAST-MODIFIED:20261204T010054Z
+DTSTART:20261204T160000Z
+DTEND:20261204T180000Z
+SUMMARY:Green Squad Celebration: Hot Cocoa & Holiday Treats
+STATUS:CONFIRMED
+LOCATION:2nd Floor General Student Lounge
+DESCRIPTION:Drop-in celebration for MS2s marking the last clinical day of t
+ heir first rotation\, with holiday-themed snacks and hot chocolate.\nHost:
+  Green Squad\nDetails: https://jerrywang123454321-maker.github.io/bcm-even
+ ts/event/422.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/422.html
+CATEGORIES:Social
+END:VEVENT
 END:VCALENDAR

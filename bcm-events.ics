@@ -2333,8 +2333,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-368@local
-DTSTAMP:20261203T230046Z
-LAST-MODIFIED:20261203T230046Z
+DTSTAMP:20261204T010039Z
+LAST-MODIFIED:20261204T010039Z
 DTSTART:20261204T000000Z
 DTEND:20261204T010000Z
 SUMMARY:APAMSA: Hepatitis Education Talk with Dr. Howard Lee
@@ -2381,6 +2381,22 @@ DESCRIPTION:Write comfort and holiday cards for terminally ill patients wit
  ://jerrywang123454321-maker.github.io/bcm-events/event/365.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/365.html
 CATEGORIES:Service / volunteering
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-422@local
+DTSTAMP:20261204T010054Z
+LAST-MODIFIED:20261204T010054Z
+DTSTART:20261204T160000Z
+DTEND:20261204T180000Z
+SUMMARY:Green Squad Celebration: Hot Cocoa & Holiday Treats
+STATUS:CONFIRMED
+LOCATION:2nd Floor General Student Lounge
+DESCRIPTION:Drop-in celebration for MS2s marking the last clinical day of t
+ heir first rotation\, with holiday-themed snacks and hot chocolate.\nHost:
+  Green Squad\nDetails: https://jerrywang123454321-maker.github.io/bcm-even
+ ts/event/422.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/422.html
+CATEGORIES:Social
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-411@local
