@@ -10,23 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-49@local
-DTSTAMP:20261103T133221Z
-LAST-MODIFIED:20261103T133221Z
-DTSTART:20261103T190000Z
-DTEND:20261103T213000Z
-SUMMARY:Joint Squad Volunteering: Packing Lunches at Kids' Meals
-STATUS:CONFIRMED
-LOCATION:Kids' Meals\, 8790 Hammerly Boulevard\, Houston\, TX
-DESCRIPTION:Joint squad volunteering event packing lunches\, which also ear
- ns SLP volunteering points. It's a bit of a drive\, so carpooling is encou
- raged.\nHost: Green Squad\nRSVP requested: https://kidsmealsinc.volunteerh
- ub.com/vv2/\nDetails: https://jerrywang123454321-maker.github.io/bcm-event
- s/event/49.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/49.html
-CATEGORIES:Service / volunteering
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-362@local
 DTSTAMP:20261120T170914Z
 LAST-MODIFIED:20261120T170914Z
@@ -61,8 +44,8 @@ CATEGORIES:Social
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-422@local
-DTSTAMP:20261204T010054Z
-LAST-MODIFIED:20261204T010054Z
+DTSTAMP:20261204T130138Z
+LAST-MODIFIED:20261204T130138Z
 DTSTART:20261204T160000Z
 DTEND:20261204T180000Z
 SUMMARY:Green Squad Celebration: Hot Cocoa & Holiday Treats
