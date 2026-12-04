@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
 UID:eventscan-295@local
-DTSTAMP:20261110T210031Z
-LAST-MODIFIED:20261110T210031Z
+DTSTAMP:20261204T214419Z
+LAST-MODIFIED:20261204T214419Z
 DTSTART:20261110T211500Z
 DTEND:20261110T221500Z
 SUMMARY:Dream Outside the Box: Fingerprint Detectives Volunteering at MacGr
@@ -36,8 +36,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-327@local
-DTSTAMP:20261117T130105Z
-LAST-MODIFIED:20261117T130105Z
+DTSTAMP:20261204T214419Z
+LAST-MODIFIED:20261204T214419Z
 DTSTART:20261117T211500Z
 DTEND:20261117T221500Z
 SUMMARY:Dream Outside the Box: Volunteering at MacGregor
@@ -54,27 +54,27 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-395@local
-DTSTAMP:20261201T130059Z
-LAST-MODIFIED:20261201T130059Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Dream Outside the Box: Tuesday Volunteering Sign-Up
+DTSTAMP:20261204T214419Z
+LAST-MODIFIED:20261204T214419Z
+DTSTART:20261201T211500Z
+DTEND:20261201T221500Z
+SUMMARY:Dream Outside the Box: Tuesday Volunteering Session
 STATUS:CONFIRMED
 DESCRIPTION:Weekly volunteering session with Dream Outside the Box (past Tu
  esday sessions have run 3:15-4:15 PM at MacGregor). Sign up via the Google
   Form\; details about the activity will be shared shortly before the sessi
- on.\nTime not announced yet.\nHost: Dream Outside the Box\nRSVP requested 
- by Tue Dec 1\, 5:00 PM: https://forms.gle/xduh5kdqX3hEZWMK8\nDetails: http
- s://jerrywang123454321-maker.github.io/bcm-events/event/395.html
+ on.\nHost: Dream Outside the Box\nRSVP requested by Tue Dec 1\, 5:00 PM: h
+ ttps://forms.gle/xduh5kdqX3hEZWMK8\nDetails: https://jerrywang123454321-ma
+ ker.github.io/bcm-events/event/395.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/395.html
 CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-425@local
-DTSTAMP:20261204T190056Z
-LAST-MODIFIED:20261204T190056Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTAMP:20261204T230030Z
+LAST-MODIFIED:20261204T230030Z
+DTSTART:20261208T211500Z
+DTEND:20261208T221500Z
 SUMMARY:Dream Outside the Box: Tuesday Volunteering at MacGregor
 STATUS:CONFIRMED
 LOCATION:MacGregor Elementary
@@ -82,11 +82,29 @@ DESCRIPTION:Weekly after-school STEM volunteering session with Dream Outsid
  e the Box. Sign up via the Google Form by Sunday night\; activity details 
  are usually shared in the chat a day or two before. Time and location are 
  the group's usual Tuesday slot (3:15-4:15 PM at MacGregor) and were not re
- stated in this message.\nTime not announced yet.\nHost: Dream Outside the 
- Box\nRSVP requested by Sun Dec 6\, 11:59 PM: https://forms.gle/h1cVHLFBJGx
- KP9RX7\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/eve
- nt/425.html
+ stated in this message.\nHost: Dream Outside the Box\nRSVP requested by Su
+ n Dec 6\, 11:59 PM: https://forms.gle/h1cVHLFBJGxKP9RX7\nDetails: https://
+ jerrywang123454321-maker.github.io/bcm-events/event/425.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/425.html
+CATEGORIES:Service / volunteering
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-426@local
+DTSTAMP:20261204T230030Z
+LAST-MODIFIED:20261204T230030Z
+DTSTART:20261215T211500Z
+DTEND:20261215T221500Z
+SUMMARY:Dream Outside the Box: Tuesday Volunteering at MacGregor
+STATUS:CONFIRMED
+LOCATION:MacGregor Elementary
+DESCRIPTION:Weekly after-school STEM volunteering session with Dream Outsid
+ e the Box. Sign up via the Google Form by Sunday night\; activity details 
+ are usually shared in the chat a day or two before. Time and location are 
+ the group's usual Tuesday slot (3:15-4:15 PM at MacGregor) and were not re
+ stated in this message.\nHost: Dream Outside the Box\nRSVP requested: http
+ s://forms.gle/h1cVHLFBJGxKP9RX7\nDetails: https://jerrywang123454321-maker
+ .github.io/bcm-events/event/426.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/426.html
 CATEGORIES:Service / volunteering
 END:VEVENT
 END:VCALENDAR
