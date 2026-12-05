@@ -2333,8 +2333,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-369@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T050136Z
+LAST-MODIFIED:20261205T050136Z
 DTSTART:20261205T210000Z
 DTEND:20261206T000000Z
 SUMMARY:LMIG × CHEF: Feed Houston's Unhoused Families Community Dinner
@@ -2408,6 +2408,23 @@ DESCRIPTION:APAMSA holiday potluck with catered food\, a hot cocoa bar\, an
  ker.github.io/bcm-events/event/402.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/402.html
 CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-431@local
+DTSTAMP:20261205T050137Z
+LAST-MODIFIED:20261205T050137Z
+DTSTART:20261207T230000Z
+DTEND:20261208T000000Z
+SUMMARY:GOBIG: Held in Memory — Letters for Perinatal Loss
+STATUS:CONFIRMED
+LOCATION:BCM Squad Rooms
+DESCRIPTION:GOBIG service partnership with Ben Taub Hospital: write letters
+  for families suffering perinatal/infant loss and support access to mental
+  health resources. All materials and note templates provided\; worth 1 SLP
+  volunteer point.\nHost: GOBIG\nDetails: https://jerrywang123454321-maker.
+ github.io/bcm-events/event/431.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/431.html
+CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-348@local
@@ -2960,8 +2977,8 @@ CATEGORIES:Social
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-403@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T050136Z
+LAST-MODIFIED:20261205T050136Z
 DTSTART:20261214T233000Z
 DTEND:20261215T003000Z
 SUMMARY:Dermatology Interest Group: Dermatology Among Patients with Disabil

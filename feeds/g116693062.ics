@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eventscan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BCM Events · SLP 2026-2027
+X-WR-CALDESC:Unofficial\, student-run list of announced events. Confirm det
+ ails with the organizer.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT2H
+X-PUBLISHED-TTL:PT2H
+BEGIN:VEVENT
+UID:eventscan-431@local
+DTSTAMP:20261205T050137Z
+LAST-MODIFIED:20261205T050137Z
+DTSTART:20261207T230000Z
+DTEND:20261208T000000Z
+SUMMARY:GOBIG: Held in Memory — Letters for Perinatal Loss
+STATUS:CONFIRMED
+LOCATION:BCM Squad Rooms
+DESCRIPTION:GOBIG service partnership with Ben Taub Hospital: write letters
+  for families suffering perinatal/infant loss and support access to mental
+  health resources. All materials and note templates provided\; worth 1 SLP
+  volunteer point.\nHost: GOBIG\nDetails: https://jerrywang123454321-maker.
+ github.io/bcm-events/event/431.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/431.html
+CATEGORIES:Interest group
+END:VEVENT
+END:VCALENDAR
