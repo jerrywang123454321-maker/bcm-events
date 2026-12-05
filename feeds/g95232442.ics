@@ -11,18 +11,20 @@ REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
 UID:eventscan-388@local
-DTSTAMP:20261205T130129Z
-LAST-MODIFIED:20261205T130129Z
-DTSTART:20261214T000000Z
-DTEND:20261214T010000Z
+DTSTAMP:20261205T170027Z
+LAST-MODIFIED:20261205T170027Z
+DTSTART:20261207T000000Z
+DTEND:20261207T020000Z
 SUMMARY:CMDA: Faculty Dinner at the Chang Family Home
 STATUS:CONFIRMED
 LOCATION:A member's home (address in the group chat)
-DESCRIPTION:The host family has a conflict on 12/13\, so the date and locat
- ion of the CMDA student/faculty dinner may change. A poll was posted in th
- e group chat to pick a new night and place\; watch for the confirmed detai
- ls.\nHost: CMDA @ BCM\nRSVP requested\nDetails: https://jerrywang123454321
- -maker.github.io/bcm-events/event/388.html
+DESCRIPTION:Rescheduled from 12/13 after a conflict came up. Informal dinne
+ r with faculty for encouragement\, fellowship\, and mentorship before the 
+ final stretch of the year\; last one ran until about 8pm and it's fine to 
+ come for only part of it. CMDA's last event of the semester. RSVP via the 
+ Google Form.\nHost: CMDA @ BCM\nRSVP requested: https://forms.gle/AtYXRQcH
+ 1h5gQRdXA\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/
+ event/388.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/388.html
 CATEGORIES:Student org
 END:VEVENT
