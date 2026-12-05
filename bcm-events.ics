@@ -2300,25 +2300,9 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/394.html
 CATEGORIES:Social
 END:VEVENT
 BEGIN:VEVENT
-UID:eventscan-404@local
-DTSTAMP:20261204T230027Z
-LAST-MODIFIED:20261204T230027Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:End of Semester Party: Early Bird Ticket Deadline
-STATUS:CONFIRMED
-DESCRIPTION:Last chance for early bird pricing on tickets to the MS1 & MS2 
- Student Senate × APAMSA end-of-semester party on Dec 11. General admissio
- n $12\, drink ticket $17 with open bar included.\nHost: MS1 & MS2 Student 
- Senate × APAMSA\nDetails: https://jerrywang123454321-maker.github.io/bcm-
- events/event/404.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/404.html
-CATEGORIES:Deadline
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-102@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T010044Z
+LAST-MODIFIED:20261205T010044Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Dean's Distinction in High Value Care: MS1 Sign-Up Deadline
@@ -2818,6 +2802,23 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/317.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-404@local
+DTSTAMP:20261205T010048Z
+LAST-MODIFIED:20261205T010048Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:End of Semester Party: Early Bird Ticket Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Early bird ticket prices for the end of semester party have bee
+ n extended to next Wednesday after discussion with senate (previously Frid
+ ay 12/4 at 5 PM). Students planning to drink are asked to also buy a drink
+  ticket\, which helps fund the open bar. Tickets are purchased through the
+  Google Form.\nHost: Class of 2030 / Student Senate\nDetails: https://jerr
+ ywang123454321-maker.github.io/bcm-events/event/404.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/404.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-391@local
 DTSTAMP:20261204T130138Z
 LAST-MODIFIED:20261204T130138Z
@@ -2902,6 +2903,24 @@ DESCRIPTION:The host family has a conflict on 12/13\, so the date and locat
  ls.\nHost: CMDA @ BCM\nRSVP requested\nDetails: https://jerrywang123454321
  -maker.github.io/bcm-events/event/388.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/388.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-429@local
+DTSTAMP:20261205T010048Z
+LAST-MODIFIED:20261205T010048Z
+DTSTART:20261214T000000Z
+DTEND:20261214T040000Z
+SUMMARY:VAMA Houston Christmas Party at Kim Son
+STATUS:CONFIRMED
+LOCATION:Kim Son on Bellaire\, 10603 Bellaire Blvd\, Houston\, TX 77072
+DESCRIPTION:The Vietnamese American Medical Association of Greater Houston 
+ invites BCM students to its festive Christmas party. Free food\, a chance 
+ to dress up\, and an opportunity to meet potential mentors and connect wit
+ h Vietnamese physicians and their families. Fully covered by VAMA Houston.
+ \nHost: APAMSA @ BCM / VAMA Houston\nRSVP requested\nDetails: https://jerr
+ ywang123454321-maker.github.io/bcm-events/event/429.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/429.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT

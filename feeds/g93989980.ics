@@ -258,6 +258,24 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/308.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-429@local
+DTSTAMP:20261205T010048Z
+LAST-MODIFIED:20261205T010048Z
+DTSTART:20261214T000000Z
+DTEND:20261214T040000Z
+SUMMARY:VAMA Houston Christmas Party at Kim Son
+STATUS:CONFIRMED
+LOCATION:Kim Son on Bellaire\, 10603 Bellaire Blvd\, Houston\, TX 77072
+DESCRIPTION:The Vietnamese American Medical Association of Greater Houston 
+ invites BCM students to its festive Christmas party. Free food\, a chance 
+ to dress up\, and an opportunity to meet potential mentors and connect wit
+ h Vietnamese physicians and their families. Fully covered by VAMA Houston.
+ \nHost: APAMSA @ BCM / VAMA Houston\nRSVP requested\nDetails: https://jerr
+ ywang123454321-maker.github.io/bcm-events/event/429.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/429.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-290@local
 DTSTAMP:20261204T130138Z
 LAST-MODIFIED:20261204T130138Z
