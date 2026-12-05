@@ -10,29 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-134@local
-DTSTAMP:20261104T131923Z
-LAST-MODIFIED:20261104T131923Z
-DTSTART:20261104T190000Z
-DTEND:20261104T230000Z
-SUMMARY:AIG: POCUS Workshop Ultrasound Model Volunteers (ISCCCP at MD Ander
- son)
-STATUS:CONFIRMED
-LOCATION:MD Anderson Cancer Center\, Pickens Tower\, 1400 Pressler St.\, Ho
- uston\, TX 77030 (Rooms FCT3.4141–FCT3.4144)
-DESCRIPTION:Volunteer as an ultrasound model for the Point of Care Ultrasou
- nd workshop at the 2026 International Symposium of Critical Care in Cancer
-  Patients\, directed by MD Anderson anesthesiologists Dr. Dilip Thakar\, D
- r. Jagtar Singh Heir\, and Dr. Olakunle Idowu. Volunteers arrive 1:00 PM\;
-  workshop runs 2:00–5:00 PM. Unpaid\; 7–8 male medical student volunte
- ers needed. Good exposure to POCUS and networking with MD Anderson anesthe
- siologists.\nHost: Anesthesia Interest Group (AIG)\nRSVP requested by Fri 
- Sep 18\, 11:59 PM\nDetails: https://jerrywang123454321-maker.github.io/bcm
- -events/event/134.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/134.html
-CATEGORIES:Interest group
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-305@local
 DTSTAMP:20261121T130751Z
 LAST-MODIFIED:20261121T130751Z
@@ -54,8 +31,8 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-417@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T130129Z
+LAST-MODIFIED:20261205T130129Z
 DTSTART:20261208T000000Z
 DTEND:20261208T010000Z
 SUMMARY:V-ARISE 2027 Final Virtual Open House

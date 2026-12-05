@@ -10,26 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-18@local
-DTSTAMP:20261104T190022Z
-LAST-MODIFIED:20261104T190022Z
-DTSTART:20261104T180000Z
-DTEND:20261104T190000Z
-SUMMARY:SOAR Research Grand Rounds: Data Sources and Analysis
-STATUS:CONFIRMED
-LOCATION:Alkek Building\, Room N202 (or Microsoft Teams)
-DESCRIPTION:In-person room changed to N202. Part of SOAR's lecture series o
- n the research process from start to finish\; this session on data sources
-  and analysis is presented by Dr. Heba Mesbah\, MD. Food provided\; RSVP r
- equested (QR code on flyer). Series continues with From Data to Manuscript
-  (Dec 2)\, Presenting Your Research (Jan 2027)\, and AI in Research (Feb 2
- 027).\nHost: SOAR (Student Opportunities for Advancement in Research)\nRSV
- P requested\nDetails: https://jerrywang123454321-maker.github.io/bcm-event
- s/event/18.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/18.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-250@local
 DTSTAMP:20261109T130128Z
 LAST-MODIFIED:20261109T130128Z
@@ -152,8 +132,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-256@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T130129Z
+LAST-MODIFIED:20261205T130129Z
 DTSTART:20261208T000000Z
 DTEND:20261208T010000Z
 SUMMARY:RMSD Program: Optional Orientation
@@ -174,8 +154,8 @@ CATEGORIES:Research
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-232@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T130129Z
+LAST-MODIFIED:20261205T130129Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Placebo Press Poetry Journal: Issue 4 Submission Deadline

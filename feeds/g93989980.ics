@@ -10,24 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-11@local
-DTSTAMP:20261104T131924Z
-LAST-MODIFIED:20261104T131924Z
-DTSTART:20261104T230000Z
-DTEND:20261105T000000Z
-SUMMARY:McGovern APAMSA: Medical Vietnamese Session
-STATUS:CONFIRMED
-LOCATION:MSB B.100\, McGovern Medical School Building
-DESCRIPTION:Session 4 of McGovern APAMSA's Medical Vietnamese series\, held
-  at the McGovern Medical School building and open to BCM students\; RSVP s
- o they can plan food. This is the final session of the fall semester\, wit
- h a spring session to be announced.\nHost: McGovern APAMSA\nRSVP requested
- : https://forms.gle/ykdCfMvpoSuYYB9f7\nDetails: https://jerrywang123454321
- -maker.github.io/bcm-events/event/11.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/11.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-56@local
 DTSTAMP:20261110T130115Z
 LAST-MODIFIED:20261110T130115Z
@@ -186,8 +168,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-402@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T130129Z
+LAST-MODIFIED:20261205T130129Z
 DTSTART:20261207T000000Z
 DTEND:20261207T010000Z
 SUMMARY:APAMSA: Holiday Potluck
@@ -204,8 +186,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-57@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T130129Z
+LAST-MODIFIED:20261205T130129Z
 DTSTART:20261208T160000Z
 DTEND:20261208T180000Z
 SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
@@ -223,8 +205,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-379@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T130129Z
+LAST-MODIFIED:20261205T130129Z
 DTSTART:20261208T160000Z
 DTEND:20261208T170000Z
 SUMMARY:APAMSA × MMLC: ESL Health Workshop
@@ -241,8 +223,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-308@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T130133Z
+LAST-MODIFIED:20261205T130133Z
 DTSTART:20261212T023000Z
 DTEND:20261212T033000Z
 SUMMARY:MS1 & MS2 Student Senate × APAMSA: End of Semester Party
@@ -251,34 +233,35 @@ LOCATION:4800 West 34th Street\, Houston
 DESCRIPTION:End-of-semester party at a rented venue with music by DJ Mo Mon
  ey. Tickets are $12 general admission or $17 for a drink ticket that inclu
  des open bar.\nHost: MS1 & MS2 Student Senate and APAMSA\nRSVP requested b
- y Fri Dec 4\, 5:00 PM: https://docs.google.com/forms/d/1ozVbNz6gGsuxEEbQTf
- 1bsvG21WbxU6IYLdfRTR53l2M/edit\nDetails: https://jerrywang123454321-maker.
- github.io/bcm-events/event/308.html
+ y Wed Dec 9\, 11:59 PM: https://docs.google.com/forms/d/1ozVbNz6gGsuxEEbQT
+ f1bsvG21WbxU6IYLdfRTR53l2M/edit\nDetails: https://jerrywang123454321-maker
+ .github.io/bcm-events/event/308.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/308.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-429@local
-DTSTAMP:20261205T010048Z
-LAST-MODIFIED:20261205T010048Z
+DTSTAMP:20261205T130138Z
+LAST-MODIFIED:20261205T130138Z
 DTSTART:20261214T000000Z
 DTEND:20261214T040000Z
 SUMMARY:VAMA Houston Christmas Party at Kim Son
 STATUS:CONFIRMED
 LOCATION:Kim Son on Bellaire\, 10603 Bellaire Blvd\, Houston\, TX 77072
-DESCRIPTION:The Vietnamese American Medical Association of Greater Houston 
- invites BCM students to its festive Christmas party. Free food\, a chance 
- to dress up\, and an opportunity to meet potential mentors and connect wit
- h Vietnamese physicians and their families. Fully covered by VAMA Houston.
- \nHost: APAMSA @ BCM / VAMA Houston\nRSVP requested\nDetails: https://jerr
- ywang123454321-maker.github.io/bcm-events/event/429.html
+DESCRIPTION:Vietnamese American Medical Association of Greater Houston holi
+ day party with a chance to dress up and meet potential mentors. The 9 free
+  spots for BCM students are now filled\; tickets are about $25 for med stu
+ dents\, arranged through the APAMSA organizer in the group chat.\nHost: Vi
+ etnamese American Medical Association of Greater Houston (via APAMSA)\nRSV
+ P requested\nDetails: https://jerrywang123454321-maker.github.io/bcm-event
+ s/event/429.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/429.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-290@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T130129Z
+LAST-MODIFIED:20261205T130129Z
 DTSTART:20270112T160000Z
 DTEND:20270112T180000Z
 SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
@@ -298,8 +281,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-182@local
-DTSTAMP:20261204T130138Z
-LAST-MODIFIED:20261204T130138Z
+DTSTAMP:20261205T130129Z
+LAST-MODIFIED:20261205T130129Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:CADAH Scholarship Application Deadline

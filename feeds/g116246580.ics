@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-278@local
-DTSTAMP:20261104T131923Z
-LAST-MODIFIED:20261104T131923Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:BCM Ambassadors Open House (11/14): Sign-Up Deadline
-STATUS:CONFIRMED
-DESCRIPTION:Deadline to add your name (as volunteer or backup) to the BCM A
- mbassadors open house sign-up sheet for the November 14 Houston campus ope
- n house\, or to remove your name if you can no longer attend. Those alread
- y signed up should add dietary restrictions.\nHost: BCM Ambassadors\nDetai
- ls: https://jerrywang123454321-maker.github.io/bcm-events/event/278.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/278.html
-CATEGORIES:Deadline
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-293@local
 DTSTAMP:20261113T010033Z
 LAST-MODIFIED:20261113T010033Z
