@@ -2279,6 +2279,23 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/348.html
 CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-433@local
+DTSTAMP:20261206T170047Z
+LAST-MODIFIED:20261206T170047Z
+DTSTART:20261207T233000Z
+DTEND:20261208T003000Z
+SUMMARY:BCM Indoor Volleyball (Monday Pickup)
+STATUS:CONFIRMED
+DESCRIPTION:Weekly Monday indoor volleyball pickup game with the BCM Volley
+ ball group. Organizer asks people to like the announcement message if they
+  plan to come. Location is not stated in the message\; past weeks have met
+  at the usual indoor court.\nHost: BCM Volleyball (Monday group)\nRSVP req
+ uested\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/eve
+ nt/433.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/433.html
+CATEGORIES:Wellness
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-256@local
 DTSTAMP:20261206T130114Z
 LAST-MODIFIED:20261206T130114Z
@@ -2577,8 +2594,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-419@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
+DTSTAMP:20261206T170047Z
+LAST-MODIFIED:20261206T170047Z
 DTSTART:20261209T230000Z
 DTEND:20261210T000000Z
 SUMMARY:BCM AIMS: Economics and Ethics in AI Discussion
@@ -2594,8 +2611,8 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-280@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
+DTSTAMP:20261206T170024Z
+LAST-MODIFIED:20261206T170024Z
 DTSTART:20261210T000000Z
 DTEND:20261210T010000Z
 SUMMARY:BOSS: Reflecting on a Career in Orthopedics with Dr. Melvyn Harring
