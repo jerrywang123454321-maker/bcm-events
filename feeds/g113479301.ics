@@ -1335,6 +1335,25 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/405.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-407@local
+DTSTAMP:20261206T010043Z
+LAST-MODIFIED:20261206T010043Z
+DTSTART:20261209T223000Z
+DTEND:20261209T233000Z
+SUMMARY:SCSS: Hematology Review with Dr. Pei
+STATUS:CONFIRMED
+LOCATION:Virtual (Microsoft Teams)
+DESCRIPTION:Student Clinical Skills Society faculty-led heme exam review wi
+ th Dr. Pei. Topics: histology\, anemia\, leukemia/lymphoma\, monoclonal ga
+ mmopathy/multiple myeloma. Teams link will be provided\; RSVP form lets yo
+ u submit topics/questions. Time changed to 4:30-5:30 PM.\nHost: Student Cl
+ inical Skills Society (SCSS)\nRSVP requested: https://forms.gle/TU1GvBvNPg
+ eZ1jJp6\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/ev
+ ent/407.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/407.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-419@local
 DTSTAMP:20261205T130129Z
 LAST-MODIFIED:20261205T130129Z
@@ -1350,26 +1369,6 @@ DESCRIPTION:Open discussion on the economic and ethical challenges facing A
  vents/event/419.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/419.html
 CATEGORIES:Interest group
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-407@local
-DTSTAMP:20261205T130129Z
-LAST-MODIFIED:20261205T130129Z
-DTSTART:20261209T233000Z
-DTEND:20261210T003000Z
-SUMMARY:SCSS: Hematology Review with Dr. Pei
-STATUS:CONFIRMED
-LOCATION:Virtual (Microsoft Teams)
-DESCRIPTION:Student Clinical Skills Society hosts a faculty-led heme exam r
- eview with Dr. Pei covering histology\, anemia\, leukemia/lymphoma\, and m
- onoclonal gammopathy/multiple myeloma. Teams link will be provided\; RSVP 
- form also collects topic requests and questions\, and organizers may adjus
- t the date/time if there is a major conflict.\nHost: Student Clinical Skil
- ls Society (SCSS)\nRSVP requested: https://forms.gle/TU1GvBvNPgeZ1jJp6\nDe
- tails: https://jerrywang123454321-maker.github.io/bcm-events/event/407.htm
- l
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/407.html
-CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-280@local
