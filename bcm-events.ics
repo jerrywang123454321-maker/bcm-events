@@ -2539,6 +2539,22 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/289.html
 CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-432@local
+DTSTAMP:20261206T030051Z
+LAST-MODIFIED:20261206T030051Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:BCM Patagonia Name Personalization Add-On: Order Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Optional $10 name personalization add-on for already-purchased 
+ BCM Patagonia items\, done in white lettering for uniformity. Orders must 
+ be placed through the Brand Outfitters shop link by 5 PM. Patagonias thems
+ elves are projected to ship late next week.\nHost: BCM Class of 2030\nDeta
+ ils: https://jerrywang123454321-maker.github.io/bcm-events/event/432.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/432.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-418@local
 DTSTAMP:20261205T130129Z
 LAST-MODIFIED:20261205T130129Z
@@ -2560,8 +2576,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-421@local
-DTSTAMP:20261205T130129Z
-LAST-MODIFIED:20261205T130129Z
+DTSTAMP:20261206T030050Z
+LAST-MODIFIED:20261206T030050Z
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
 SUMMARY:DIG × Block the Blaze: Dermatology Among Refugee and Immigrant Pat
