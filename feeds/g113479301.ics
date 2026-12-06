@@ -1333,6 +1333,25 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/419.html
 CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-434@local
+DTSTAMP:20261206T230100Z
+LAST-MODIFIED:20261206T230100Z
+DTSTART:20261209T230000Z
+DTEND:20261210T000000Z
+SUMMARY:MMLC Workshop #5: Past Medical History — Conditions with Dr. Wen 
+ Bu
+STATUS:CONFIRMED
+LOCATION:Room M112
+DESCRIPTION:Fifth Medical Mandarin Language Club workshop\, covering how to
+  take a past medical history (conditions) in Mandarin\, joined by Dr. Wen 
+ Bu. Worth 1 SLP education point. Food provided if you RSVP via the Google 
+ Form.\nHost: MMLC (Medical Mandarin Language Club)\nRSVP requested: https:
+ //forms.gle/ssk6vkSVuGMzrsid9\nDetails: https://jerrywang123454321-maker.g
+ ithub.io/bcm-events/event/434.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/434.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-280@local
 DTSTAMP:20261206T170024Z
 LAST-MODIFIED:20261206T170024Z
@@ -1441,6 +1460,25 @@ DESCRIPTION:A chalk talk led by a PGY-4 General Surgery resident and a PGY-
  ils: https://jerrywang123454321-maker.github.io/bcm-events/event/391.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/391.html
 CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-435@local
+DTSTAMP:20261206T230102Z
+LAST-MODIFIED:20261206T230102Z
+DTSTART:20261211T000000Z
+DTEND:20261211T010000Z
+SUMMARY:Club de Churrasco × Anesthesia Interest Group: BBQ
+STATUS:CONFIRMED
+LOCATION:A member's home (address in the group chat)
+DESCRIPTION:Second joint meeting of Club de Churrasco and the Anesthesia In
+ terest Group — a casual BBQ with residents coming to mingle. Food is fre
+ e thanks to club funding expiring at the end of the semester\; menu TBD.\n
+ Host: Club de Churrasco & Anesthesia Interest Group\nRSVP requested: https
+ ://docs.google.com/forms/d/e/1FAIpQLSdUWYC5lDcKYGvYYG6shboFkeA9OZ9bZFb2dwI
+ wLm-lHhIRCw/viewform\nDetails: https://jerrywang123454321-maker.github.io/
+ bcm-events/event/435.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/435.html
+CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-373@local
