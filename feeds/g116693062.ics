@@ -11,18 +11,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
 UID:eventscan-431@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
-DTSTART:20261207T230000Z
-DTEND:20261208T000000Z
+DTSTAMP:20261206T210045Z
+LAST-MODIFIED:20261206T210045Z
+DTSTART:20261207T233000Z
+DTEND:20261208T003000Z
 SUMMARY:GOBIG: Held in Memory — Letters for Perinatal Loss
 STATUS:CONFIRMED
 LOCATION:BCM Squad Rooms
-DESCRIPTION:GOBIG service partnership with Ben Taub Hospital: write letters
-  for families suffering perinatal/infant loss and support access to mental
-  health resources. All materials and note templates provided\; worth 1 SLP
-  volunteer point.\nHost: GOBIG\nDetails: https://jerrywang123454321-maker.
- github.io/bcm-events/event/431.html
+DESCRIPTION:GOBIG service partnership with Ben Taub Hospital writing letter
+ s to families suffering infant loss and supporting access to mental health
+  resources. All materials and note templates provided\; 1 SLP volunteer po
+ int. Start time moved from 5:00 to 5:30 PM.\nHost: GOBIG\nDetails: https:/
+ /jerrywang123454321-maker.github.io/bcm-events/event/431.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/431.html
 CATEGORIES:Interest group
 END:VEVENT

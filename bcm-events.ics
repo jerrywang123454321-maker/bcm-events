@@ -2227,8 +2227,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-402@local
-DTSTAMP:20261206T130118Z
-LAST-MODIFIED:20261206T130118Z
+DTSTAMP:20261206T210023Z
+LAST-MODIFIED:20261206T210023Z
 DTSTART:20261207T000000Z
 DTEND:20261207T010000Z
 SUMMARY:APAMSA: Holiday Potluck
@@ -2242,23 +2242,6 @@ DESCRIPTION:APAMSA holiday potluck with catered food\, a hot cocoa bar\, an
  ker.github.io/bcm-events/event/402.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/402.html
 CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-431@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
-DTSTART:20261207T230000Z
-DTEND:20261208T000000Z
-SUMMARY:GOBIG: Held in Memory — Letters for Perinatal Loss
-STATUS:CONFIRMED
-LOCATION:BCM Squad Rooms
-DESCRIPTION:GOBIG service partnership with Ben Taub Hospital: write letters
-  for families suffering perinatal/infant loss and support access to mental
-  health resources. All materials and note templates provided\; worth 1 SLP
-  volunteer point.\nHost: GOBIG\nDetails: https://jerrywang123454321-maker.
- github.io/bcm-events/event/431.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/431.html
-CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-348@local
@@ -2276,6 +2259,23 @@ DESCRIPTION:Introduction to the Space Medicine Pathway at BCM\, upcoming el
  ttps://forms.gle/kynUQtD97mjKUeHb9\nDetails: https://jerrywang123454321-ma
  ker.github.io/bcm-events/event/348.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/348.html
+CATEGORIES:Interest group
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-431@local
+DTSTAMP:20261206T210045Z
+LAST-MODIFIED:20261206T210045Z
+DTSTART:20261207T233000Z
+DTEND:20261208T003000Z
+SUMMARY:GOBIG: Held in Memory — Letters for Perinatal Loss
+STATUS:CONFIRMED
+LOCATION:BCM Squad Rooms
+DESCRIPTION:GOBIG service partnership with Ben Taub Hospital writing letter
+ s to families suffering infant loss and supporting access to mental health
+  resources. All materials and note templates provided\; 1 SLP volunteer po
+ int. Start time moved from 5:00 to 5:30 PM.\nHost: GOBIG\nDetails: https:/
+ /jerrywang123454321-maker.github.io/bcm-events/event/431.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/431.html
 CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
@@ -2467,8 +2467,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-425@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
+DTSTAMP:20261206T210031Z
+LAST-MODIFIED:20261206T210031Z
 DTSTART:20261208T211500Z
 DTEND:20261208T221500Z
 SUMMARY:Dream Outside the Box: Tuesday Volunteering at MacGregor
