@@ -132,8 +132,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-256@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
+DTSTAMP:20261207T130720Z
+LAST-MODIFIED:20261207T130720Z
 DTSTART:20261208T000000Z
 DTEND:20261208T010000Z
 SUMMARY:RMSD Program: Optional Orientation
@@ -154,24 +154,26 @@ CATEGORIES:Research
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-432@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
+DTSTAMP:20261207T130723Z
+LAST-MODIFIED:20261207T130723Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:BCM Patagonia Name Personalization Add-On: Order Deadline
 STATUS:CONFIRMED
 DESCRIPTION:Optional $10 name personalization add-on for already-purchased 
  BCM Patagonia items\, done in white lettering for uniformity. Orders must 
- be placed through the Brand Outfitters shop link by 5 PM. Patagonias thems
- elves are projected to ship late next week.\nHost: BCM Class of 2030\nDeta
- ils: https://jerrywang123454321-maker.github.io/bcm-events/event/432.html
+ be placed through the Brand Outfitters shop link by 5 PM. Patagonias are p
+ rojected to ship late next week\, and all orders will be picked up at BCM 
+ as scheduled (no shipping address needed at checkout).\nHost: BCM Class of
+  2030\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/even
+ t/432.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/432.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-232@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
+DTSTAMP:20261207T130720Z
+LAST-MODIFIED:20261207T130720Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Placebo Press Poetry Journal: Issue 4 Submission Deadline

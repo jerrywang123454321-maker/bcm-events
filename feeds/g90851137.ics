@@ -10,44 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-288@local
-DTSTAMP:20261106T131632Z
-LAST-MODIFIED:20261106T131632Z
-DTSTART:20261106T173000Z
-DTEND:20261106T183000Z
-SUMMARY:AMA-MSS x UMAS: Cross-Sectional Speed Mentorship Program at I-26
-STATUS:CONFIRMED
-LOCATION:Swan 7/8\, Walt Disney World Swan and Dolphin Resort\, 1500 Epcot 
- Resorts Blvd.\, Lake Buena Vista\, FL 32830
-DESCRIPTION:Speed-mentorship session at the AMA I-26 Interim Meeting hosted
-  by the AMA Medical Student Section with the Underrepresented in Medicine 
- Advocacy Section (UMAS)\, pairing students with physician leaders for conv
- ersations on advocacy\, health equity\, and inclusive leadership. Geared t
- oward students who identify as underrepresented in medicine\; all attendee
- s must be able to attend in person. Scheduled 12:30-1:30 PM Eastern (11:30
-  AM-12:30 PM Central).\nHost: AMA-MSS (with UMAS)\nRSVP requested: https:/
- /forms.gle/ZmHvy73vTVT99LS59\nDetails: https://jerrywang123454321-maker.gi
- thub.io/bcm-events/event/288.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/288.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-283@local
-DTSTAMP:20261106T131632Z
-LAST-MODIFIED:20261106T131632Z
-DTSTART:20261106T183000Z
-DTEND:20261106T210000Z
-SUMMARY:AMA-MSS I-26 Poster Showcase: Volunteers Needed
-STATUS:CONFIRMED
-DESCRIPTION:Volunteer spots for the I-26 poster showcase are now full\; no 
- further sign-ups are being taken. Volunteers were offered two official NBM
- E USMLE Step 1 or 2 practice exam vouchers.\nHost: AMA-MSS\nRSVP requested
- \nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/283
- .html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/283.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-282@local
 DTSTAMP:20261107T150021Z
 LAST-MODIFIED:20261107T150021Z
@@ -228,8 +190,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-354@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
+DTSTAMP:20261207T130720Z
+LAST-MODIFIED:20261207T130720Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:AMA-MSS Internal Operating Procedures Task Force: Feedback Comment 
@@ -247,8 +209,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-359@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
+DTSTAMP:20261207T130720Z
+LAST-MODIFIED:20261207T130720Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:AMA-MSS Standing Committee Applications: Application Deadline
@@ -264,8 +226,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-392@local
-DTSTAMP:20261206T130114Z
-LAST-MODIFIED:20261206T130114Z
+DTSTAMP:20261207T130720Z
+LAST-MODIFIED:20261207T130720Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:AMA-MSS Vice Chair Application Deadline
