@@ -73,4 +73,20 @@ DESCRIPTION:Casual pickup soccer with the Baylor Soccer group at the usual
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/389.html
 CATEGORIES:Wellness
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-436@local
+DTSTAMP:20261207T010029Z
+LAST-MODIFIED:20261207T010029Z
+DTSTART:20261207T223000Z
+DTEND:20261207T233000Z
+SUMMARY:Baylor Soccer: Weekly Pickup Game
+STATUS:CONFIRMED
+LOCATION:Helix Park (same field as usual)
+DESCRIPTION:Casual weekly pickup soccer with the Baylor Soccer group\, kick
+ ing off at 4:30 PM at the usual Helix Park field. Open to anyone who wants
+  to drop in\; bring athletic gear.\nHost: Baylor Soccer\nDetails: https://
+ jerrywang123454321-maker.github.io/bcm-events/event/436.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/436.html
+CATEGORIES:Wellness
+END:VEVENT
 END:VCALENDAR
