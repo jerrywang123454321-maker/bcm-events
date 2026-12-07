@@ -28,4 +28,21 @@ DESCRIPTION:Rescheduled from 12/13 after a conflict came up. Informal dinne
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/388.html
 CATEGORIES:Student org
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-438@local
+DTSTAMP:20261207T150034Z
+LAST-MODIFIED:20261207T150034Z
+DTSTART:20261208T010000Z
+DTEND:20261208T023000Z
+SUMMARY:Houston CMDA: Cookies & Worship Christmas Cookie Party
+STATUS:CONFIRMED
+LOCATION:A member's home (address in the group chat)
+DESCRIPTION:Christmas cookie party and worship night for medical and dental
+  students from CMDA chapters across Houston. Bring a cookie to share\; all
+  are welcome and friends can be invited. A gate code was given in the chat
+ .\nHost: Houston CMDA\nDetails: https://jerrywang123454321-maker.github.io
+ /bcm-events/event/438.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/438.html
+CATEGORIES:Student org
+END:VEVENT
 END:VCALENDAR
