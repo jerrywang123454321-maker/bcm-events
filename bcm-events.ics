@@ -2461,8 +2461,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-418@local
-DTSTAMP:20261207T130720Z
-LAST-MODIFIED:20261207T130720Z
+DTSTAMP:20261207T190040Z
+LAST-MODIFIED:20261207T190040Z
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
 SUMMARY:HPAIV: IPV as an SDOH Journal Club — Impacts on CV\, Respiratory\
@@ -2515,6 +2515,22 @@ DESCRIPTION:Applications have reopened for the 2027 Matthew Carter Service
  \nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/405
  .html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/405.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-439@local
+DTSTAMP:20261207T190044Z
+LAST-MODIFIED:20261207T190044Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Event Ticket Price Increase (Buy Tickets Before Wednesday)
+STATUS:CONFIRMED
+DESCRIPTION:Ticket prices for an upcoming social event go up on Wednesday\,
+  Dec 9. Anyone planning to drink is asked to also purchase a drink ticket\
+ , since drink ticket sales fund the open bar. Tickets are bought through t
+ he linked Google Form.\nDetails: https://jerrywang123454321-maker.github.i
+ o/bcm-events/event/439.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/439.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
@@ -2613,8 +2629,8 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-413@local
-DTSTAMP:20261207T130720Z
-LAST-MODIFIED:20261207T130720Z
+DTSTAMP:20261207T190043Z
+LAST-MODIFIED:20261207T190043Z
 DTSTART:20261210T000000Z
 DTEND:20261210T010000Z
 SUMMARY:AMC: How to Prepare for a Teaching Session Chalk Talk
