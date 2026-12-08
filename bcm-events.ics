@@ -2405,8 +2405,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-289@local
-DTSTAMP:20261208T130111Z
-LAST-MODIFIED:20261208T130111Z
+DTSTAMP:20261208T210039Z
+LAST-MODIFIED:20261208T210039Z
 DTSTART:20261208T230000Z
 DTEND:20261209T000000Z
 SUMMARY:BCM Run Club
@@ -2567,6 +2567,22 @@ DESCRIPTION:Fifth Medical Mandarin Language Club workshop\, covering how to
  ithub.io/bcm-events/event/434.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/434.html
 CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-444@local
+DTSTAMP:20261208T210042Z
+LAST-MODIFIED:20261208T210042Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Ticket Price Increase Deadline (Class Event with Open Bar)
+STATUS:CONFIRMED
+DESCRIPTION:Last chance to buy tickets at the current price before they go 
+ up\; tickets are sold through a Google Form linked in the chat. Anyone pla
+ nning to drink is asked to also buy a drink ticket\, since drink ticket sa
+ les fund the open bar.\nDetails: https://jerrywang123454321-maker.github.i
+ o/bcm-events/event/444.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/444.html
+CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-280@local
