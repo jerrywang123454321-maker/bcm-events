@@ -1172,8 +1172,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-423@local
-DTSTAMP:20261208T130108Z
-LAST-MODIFIED:20261208T130108Z
+DTSTAMP:20261208T190116Z
+LAST-MODIFIED:20261208T190116Z
 DTSTART:20261208T203000Z
 DTEND:20261209T000000Z
 SUMMARY:BCM Pride: Co-Work & Study Event
@@ -1301,8 +1301,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-419@local
-DTSTAMP:20261208T170039Z
-LAST-MODIFIED:20261208T170039Z
+DTSTAMP:20261208T190054Z
+LAST-MODIFIED:20261208T190054Z
 DTSTART:20261209T230000Z
 DTEND:20261210T000000Z
 SUMMARY:BCM AIMS: Economics and Ethics in AI Discussion
@@ -1572,6 +1572,27 @@ DESCRIPTION:Weekly Tuesday group run at Hermann Park. Start time moved up t
  ils: https://jerrywang123454321-maker.github.io/bcm-events/event/318.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/318.html
 CATEGORIES:Wellness
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-443@local
+DTSTAMP:20261208T190116Z
+LAST-MODIFIED:20261208T190116Z
+DTSTART:20261216T180000Z
+DTEND:20261216T190000Z
+SUMMARY:GHIG: Global Surgery Residency Track Lunch Talk with Dr. Rachel Dav
+ is
+STATUS:CONFIRMED
+LOCATION:Room N311\, Baylor College of Medicine
+DESCRIPTION:Dr. Rachel Davis\, founder of the nation's only Global Surgery 
+ Residency Track\, and current Global Surgery residents discuss the program
+ \, international training in resource-limited settings\, and their experie
+ nces. Good fit for anyone interested in surgery or operating abroad. Lunch
+  provided.\nHost: Global Health Interest Group (GHIG)\nRSVP requested: htt
+ ps://docs.google.com/forms/d/e/1FAIpQLSc64zgGBWuDxygaf0TgwsFFlB97qUdJ-huUJ
+ Gco2nWY2r6LQg/viewform?usp=header\nDetails: https://jerrywang123454321-mak
+ er.github.io/bcm-events/event/443.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/443.html
+CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-440@local
