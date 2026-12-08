@@ -2350,8 +2350,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-379@local
-DTSTAMP:20261208T130108Z
-LAST-MODIFIED:20261208T130108Z
+DTSTAMP:20261208T170021Z
+LAST-MODIFIED:20261208T170021Z
 DTSTART:20261208T160000Z
 DTEND:20261208T170000Z
 SUMMARY:APAMSA × MMLC: ESL Health Workshop
@@ -2477,6 +2477,25 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/421.html
 CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-442@local
+DTSTAMP:20261208T170042Z
+LAST-MODIFIED:20261208T170042Z
+DTSTART:20261209T000000Z
+DTEND:20261209T010000Z
+SUMMARY:IMIG: Why Cardiology? with Dr. Wilson Lam
+STATUS:CONFIRMED
+LOCATION:Room M321/323
+DESCRIPTION:Internal Medicine Interest Group speaker event with Dr. Wilson 
+ Lam\, Associate Professor of Adult-Pediatric Cardiology and Cardiac Electr
+ ophysiology at Texas Children's Hospital\, on the field of cardiology\, it
+ s subspecialties\, and a cardiologist's day-to-day. RSVP for food via the 
+ link or QR code.\nHost: BCM Internal Medicine Interest Group (IMIG)\nRSVP 
+ requested: https://tinyurl.com/imigcardiology\nDetails: https://jerrywang1
+ 23454321-maker.github.io/bcm-events/event/442.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/442.html
+CATEGORIES:Interest group
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-405@local
 DTSTAMP:20261208T130108Z
 LAST-MODIFIED:20261208T130108Z
@@ -2515,8 +2534,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-419@local
-DTSTAMP:20261208T130113Z
-LAST-MODIFIED:20261208T130113Z
+DTSTAMP:20261208T170039Z
+LAST-MODIFIED:20261208T170039Z
 DTSTART:20261209T230000Z
 DTEND:20261210T000000Z
 SUMMARY:BCM AIMS: Economics and Ethics in AI Discussion
