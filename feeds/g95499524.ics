@@ -9,4 +9,23 @@ X-WR-CALDESC:Unofficial\, student-run list of announced events. Confirm det
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
+BEGIN:VEVENT
+UID:eventscan-441@local
+DTSTAMP:20261208T010113Z
+LAST-MODIFIED:20261208T010113Z
+DTSTART:20261215T233000Z
+DTEND:20261216T003000Z
+SUMMARY:MPIG × BPSA × IMIG: Clinical Case in Adolescent Infectious Diseas
+ e with Dr. Weatherhead
+STATUS:CONFIRMED
+LOCATION:M321
+DESCRIPTION:Med/Peds\, Pediatrics (BPSA)\, and Internal Medicine interest g
+ roups co-host a clinical case discussion in adolescent infectious disease 
+ led by Dr. Weatherhead. Food will be provided\; RSVP via the Google Form.\
+ nHost: MPIG\, BPSA\, and IMIG\nRSVP requested: https://forms.gle/yTEsJuVy7
+ AatGqyV7\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/e
+ vent/441.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/441.html
+CATEGORIES:Interest group
+END:VEVENT
 END:VCALENDAR

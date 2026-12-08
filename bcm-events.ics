@@ -2154,8 +2154,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-436@local
-DTSTAMP:20261207T130720Z
-LAST-MODIFIED:20261207T130720Z
+DTSTAMP:20261208T010025Z
+LAST-MODIFIED:20261208T010025Z
 DTSTART:20261207T223000Z
 DTEND:20261207T233000Z
 SUMMARY:Baylor Soccer: Weekly Pickup Game
@@ -2373,8 +2373,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-379@local
-DTSTAMP:20261207T130720Z
-LAST-MODIFIED:20261207T130720Z
+DTSTAMP:20261208T010040Z
+LAST-MODIFIED:20261208T010040Z
 DTSTART:20261208T160000Z
 DTEND:20261208T170000Z
 SUMMARY:APAMSA × MMLC: ESL Health Workshop
@@ -2937,6 +2937,46 @@ DESCRIPTION:Weekly Tuesday group run at Hermann Park. Start time moved up t
  ils: https://jerrywang123454321-maker.github.io/bcm-events/event/318.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/318.html
 CATEGORIES:Wellness
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-441@local
+DTSTAMP:20261208T010113Z
+LAST-MODIFIED:20261208T010113Z
+DTSTART:20261215T233000Z
+DTEND:20261216T003000Z
+SUMMARY:MPIG × BPSA × IMIG: Clinical Case in Adolescent Infectious Diseas
+ e with Dr. Weatherhead
+STATUS:CONFIRMED
+LOCATION:M321
+DESCRIPTION:Med/Peds\, Pediatrics (BPSA)\, and Internal Medicine interest g
+ roups co-host a clinical case discussion in adolescent infectious disease 
+ led by Dr. Weatherhead. Food will be provided\; RSVP via the Google Form.\
+ nHost: MPIG\, BPSA\, and IMIG\nRSVP requested: https://forms.gle/yTEsJuVy7
+ AatGqyV7\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/e
+ vent/441.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/441.html
+CATEGORIES:Interest group
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-440@local
+DTSTAMP:20261208T010113Z
+LAST-MODIFIED:20261208T010113Z
+DTSTART:20261216T233000Z
+DTEND:20261217T003000Z
+SUMMARY:IMIG: Difficult Conversations Workshop
+STATUS:CONFIRMED
+LOCATION:Room M321
+DESCRIPTION:Annual IMIG workshop on navigating difficult conversations with
+  patients who have cancer or other life-limiting illnesses\, featuring Dr.
+  Charu Agrawal (Palliative Care) and Dr. Akiva Diamond (Heme/Onc). Include
+ s time to practice these conversations with expert feedback\; ties in with
+  HEME content.\nHost: IMIG (Internal Medicine Interest Group)\nRSVP reques
+ ted by Mon Dec 14\, 11:59 PM: https://docs.google.com/forms/d/e/1FAIpQLSeB
+ MQKasLKBZpEhF2a6Zu8n-P4W5xZRkkfzAiK9nkkfgkrnng/viewform?usp=publish-editor
+ \nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/440
+ .html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/440.html
+CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-430@local
