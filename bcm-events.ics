@@ -2462,9 +2462,28 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/405.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-449@local
+DTSTAMP:20261209T150102Z
+LAST-MODIFIED:20261209T150102Z
+DTSTART:20261209T181000Z
+DTEND:20261209T190000Z
+SUMMARY:SOAR Research Grand Rounds: Writing an Effective Research Abstract
+STATUS:CONFIRMED
+LOCATION:Alkek Building or Teams
+DESCRIPTION:Part of SOAR's lecture series walking through the research proc
+ ess from start to finish\; this session on writing an effective research a
+ bstract is presented by Riya Kumar\, MS4. Remaining series session: Presen
+ ting Your Research in January 2027. Attend in the Alkek Building or via Mi
+ crosoft Teams.\nHost: SOAR (Student Opportunities for Advancement in Resea
+ rch)\nRSVP requested\nDetails: https://jerrywang123454321-maker.github.io/
+ bcm-events/event/449.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/449.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-407@local
-DTSTAMP:20261209T132812Z
-LAST-MODIFIED:20261209T132812Z
+DTSTAMP:20261209T150101Z
+LAST-MODIFIED:20261209T150101Z
 DTSTART:20261209T223000Z
 DTEND:20261209T233000Z
 SUMMARY:SCSS: Hematology Review with Dr. Pei
@@ -2475,8 +2494,8 @@ DESCRIPTION:Student Clinical Skills Society faculty-led heme exam review wi
  mmopathy/multiple myeloma. Teams link will be provided\; RSVP form lets yo
  u submit topics/questions. Time changed to 4:30-5:30 PM.\nHost: Student Cl
  inical Skills Society (SCSS)\nRSVP requested: https://forms.gle/TU1GvBvNPg
- eZ1jJp6\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/ev
- ent/407.html
+ eZ1jJp6\nOnline option: link in the group chat.\nDetails: https://jerrywan
+ g123454321-maker.github.io/bcm-events/event/407.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/407.html
 CATEGORIES:Student org
 END:VEVENT
@@ -2574,8 +2593,8 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-413@local
-DTSTAMP:20261209T132812Z
-LAST-MODIFIED:20261209T132812Z
+DTSTAMP:20261209T150100Z
+LAST-MODIFIED:20261209T150100Z
 DTSTART:20261210T000000Z
 DTEND:20261210T010000Z
 SUMMARY:AMC: How to Prepare for a Teaching Session Chalk Talk
@@ -3240,6 +3259,24 @@ DESCRIPTION:The MSS Governing Council is soliciting applications to fill th
  e role.\nHost: AMA-MSS\nDetails: https://jerrywang123454321-maker.github.i
  o/bcm-events/event/392.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/392.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-447@local
+DTSTAMP:20261209T150102Z
+LAST-MODIFIED:20261209T150102Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Houston Global Health Conference: Abstract Submission Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Call for abstracts for the 15th Annual Houston Global Health Co
+ nference\, theme 'One Health\, Global Action: People\, Environment\, and P
+ lanet.' Topics of interest include health equity and innovation\, social d
+ eterminants\, climate and environmental health\, zoonoses\, food systems\,
+  and crisis response. Submit via the QR code on the flyer or at houstonglo
+ balhealth.org.\nHost: Houston Global Health Collaborative\nDetails: https:
+ //jerrywang123454321-maker.github.io/bcm-events/event/447.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/447.html
 CATEGORIES:Deadline
 END:VEVENT
 END:VCALENDAR
