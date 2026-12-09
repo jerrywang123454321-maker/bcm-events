@@ -26,4 +26,23 @@ DESCRIPTION:GOBIG service partnership with Ben Taub Hospital writing letter
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/431.html
 CATEGORIES:Interest group
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-451@local
+DTSTAMP:20261209T210039Z
+LAST-MODIFIED:20261209T210039Z
+DTSTART:20261212T150000Z
+DTEND:20261212T163000Z
+SUMMARY:Walk with a Doc Houston: Year-End Walk with Dr. Vani Potluri
+STATUS:CONFIRMED
+LOCATION:Hermann Park\, 1500 Hermann Drive\, Houston\, TX (meet at Centenni
+ al Gardens/Park at Parking Lot C)
+DESCRIPTION:Last Walk with a Doc event of the year\, featuring guest speake
+ r Dr. Vani Potluri\, an internal medicine physician. Free walking program 
+ at your own pace with health tips from local providers\; all are welcome a
+ nd friends/family can join. Counts as 1.5 SLP points for non-site voluntee
+ ring.\nHost: Walk with a Doc Houston (WWAD)\nDetails: https://jerrywang123
+ 454321-maker.github.io/bcm-events/event/451.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/451.html
+CATEGORIES:Service / volunteering
+END:VEVENT
 END:VCALENDAR
