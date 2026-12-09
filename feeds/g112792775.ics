@@ -186,4 +186,24 @@ DESCRIPTION:Placebo Press\, a national poetry journal for people who work i
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/232.html
 CATEGORIES:Deadline
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-450@local
+DTSTAMP:20261209T190029Z
+LAST-MODIFIED:20261209T190029Z
+DTSTART:20270107T181000Z
+DTEND:20270107T190000Z
+SUMMARY:The Caregiver Project Elective (MEMED 650): First Session
+STATUS:CONFIRMED
+LOCATION:In person at Baylor College of Medicine (Houston and Temple classr
+ ooms connected virtually)
+DESCRIPTION:Term 3 elective for MS1s focused on family caregivers\, meeting
+  Thursdays 12:10–1:00 PM starting January 7\, 2027. Students hear direct
+ ly from family caregivers about their lived experiences and learn how to s
+ upport them as a future physician. 0.5 credits\, lunch provided\; enroll v
+ ia the course listing (QR code on flyer).\nHost: The Caregiver Project (ME
+ MED 650)\nRSVP requested\nDetails: https://jerrywang123454321-maker.github
+ .io/bcm-events/event/450.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/450.html
+CATEGORIES:Academic / curriculum
+END:VEVENT
 END:VCALENDAR
