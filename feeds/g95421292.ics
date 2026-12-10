@@ -10,24 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-301@local
-DTSTAMP:20261109T130128Z
-LAST-MODIFIED:20261109T130128Z
-DTSTART:20261110T003000Z
-DTEND:20261110T013000Z
-SUMMARY:BCM Indoor Volleyball (Monday Pickup)
-STATUS:CONFIRMED
-DESCRIPTION:Weekly Monday indoor pickup volleyball for BCM students. Start 
- time of 6:30 PM is based on how the group's previous weeks have run\; some
-  players plan to arrive closer to 7 PM because BCM LIVE is that evening. A
-  gym membership/badge is needed for entry\, and badge issues have come up 
- before\, so coordinate in the chat to get let in.\nHost: BCM Volleyball (M
- onday pickup group)\nDetails: https://jerrywang123454321-maker.github.io/b
- cm-events/event/301.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/301.html
-CATEGORIES:Wellness
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-337@local
 DTSTAMP:20261117T010052Z
 LAST-MODIFIED:20261117T010052Z

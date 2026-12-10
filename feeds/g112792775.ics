@@ -10,24 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-250@local
-DTSTAMP:20261109T130128Z
-LAST-MODIFIED:20261109T130128Z
-DTSTART:20261110T000000Z
-DTEND:20261110T010000Z
-SUMMARY:PHIG: Annual Virtual Cultural Competency Journal Club
-STATUS:CONFIRMED
-LOCATION:Virtual (Microsoft Teams)
-DESCRIPTION:Public Health Interest Group's annual virtual journal club disc
- ussing the article "What is the key to culturally competent care: Reducing
-  bias or cultural tailoring?" Worth 2 SLP education points\; read the arti
- cle in advance. The Teams link is on the SLP Google Sheet.\nHost: Public H
- ealth Interest Group (PHIG)\nDetails: https://jerrywang123454321-maker.git
- hub.io/bcm-events/event/250.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/250.html
-CATEGORIES:Interest group
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-321@local
 DTSTAMP:20261113T130105Z
 LAST-MODIFIED:20261113T130105Z
@@ -172,8 +154,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-232@local
-DTSTAMP:20261209T132812Z
-LAST-MODIFIED:20261209T132812Z
+DTSTAMP:20261210T130112Z
+LAST-MODIFIED:20261210T130112Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Placebo Press Poetry Journal: Issue 4 Submission Deadline
@@ -188,8 +170,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-450@local
-DTSTAMP:20261209T190029Z
-LAST-MODIFIED:20261209T190029Z
+DTSTAMP:20261210T130112Z
+LAST-MODIFIED:20261210T130112Z
 DTSTART:20270107T181000Z
 DTEND:20270107T190000Z
 SUMMARY:The Caregiver Project Elective (MEMED 650): First Session
