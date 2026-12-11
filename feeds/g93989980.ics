@@ -10,46 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-56@local
-DTSTAMP:20261110T130115Z
-LAST-MODIFIED:20261110T130115Z
-DTSTART:20261110T160000Z
-DTEND:20261110T180000Z
-SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
-STATUS:CONFIRMED
-LOCATION:BPSOS-Houston\, 11360 Bellaire Blvd.\, Ste. 910\, Houston\, TX 770
- 72
-DESCRIPTION:Monthly free health clinic run by Boat People SOS serving the V
- ietnamese immigrant and refugee community. Free services include health sc
- reenings\, flu shots\, behavioral health\, hearing tests\, and insurance e
- nrollment assistance.\nHost: APAMSA / BPSOS-Houston\nRSVP requested: https
- ://www.signupgenius.com/go/10C0F4EAAA723A0FA7-61361761-2026#/\nDetails: ht
- tps://jerrywang123454321-maker.github.io/bcm-events/event/56.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/56.html
-CATEGORIES:Service / volunteering
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-265@local
-DTSTAMP:20261110T170018Z
-LAST-MODIFIED:20261110T170018Z
-DTSTART:20261110T160000Z
-DTEND:20261110T170000Z
-SUMMARY:APAMSA x Medical Mandarin: ESL Health Workshop at the Chinese Commu
- nity Center
-STATUS:CONFIRMED
-LOCATION:Chinese Community Center\, 9800 Town Park Dr\, Houston\, TX 77036
-DESCRIPTION:Volunteer with APAMSA and the Medical Mandarin Language Club to
-  teach and practice English with adult beginner ESL students\, supporting 
- them in navigating English healthcare scenarios. Worth +1 SLP point\; some
-  Chinese fluency is needed since participants are beginner English student
- s. A prep Medical Mandarin club meeting (+1 SLP education point) is set fo
- r Monday\, November 9.\nHost: APAMSA & Medical Mandarin Language Club\nRSV
- P requested: https://forms.gle/LpcqQKmKXZuC6cy16\nDetails: https://jerrywa
- ng123454321-maker.github.io/bcm-events/event/265.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/265.html
-CATEGORIES:Service / volunteering
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-287@local
 DTSTAMP:20261114T130201Z
 LAST-MODIFIED:20261114T130201Z
@@ -223,8 +183,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-308@local
-DTSTAMP:20261210T130112Z
-LAST-MODIFIED:20261210T130112Z
+DTSTAMP:20261211T130544Z
+LAST-MODIFIED:20261211T130544Z
 DTSTART:20261212T023000Z
 DTEND:20261212T033000Z
 SUMMARY:MS1 & MS2 Student Senate × APAMSA: End of Semester Party
@@ -241,8 +201,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-429@local
-DTSTAMP:20261210T130112Z
-LAST-MODIFIED:20261210T130112Z
+DTSTAMP:20261211T130542Z
+LAST-MODIFIED:20261211T130542Z
 DTSTART:20261214T000000Z
 DTEND:20261214T040000Z
 SUMMARY:VAMA Houston Christmas Party at Kim Son
@@ -260,8 +220,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-290@local
-DTSTAMP:20261210T130112Z
-LAST-MODIFIED:20261210T130112Z
+DTSTAMP:20261211T130542Z
+LAST-MODIFIED:20261211T130542Z
 DTSTART:20270112T160000Z
 DTEND:20270112T180000Z
 SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
@@ -281,8 +241,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-182@local
-DTSTAMP:20261210T130112Z
-LAST-MODIFIED:20261210T130112Z
+DTSTAMP:20261211T130542Z
+LAST-MODIFIED:20261211T130542Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:CADAH Scholarship Application Deadline

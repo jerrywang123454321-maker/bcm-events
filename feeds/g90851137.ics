@@ -203,8 +203,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-456@local
-DTSTAMP:20261211T030033Z
-LAST-MODIFIED:20261211T030033Z
+DTSTAMP:20261211T130542Z
+LAST-MODIFIED:20261211T130542Z
 DTSTART:20261212T163000Z
 DTEND:20261212T173000Z
 SUMMARY:IPPNW Extinction Medicine Reading Group: Humanitarian Impacts of Nu
@@ -226,8 +226,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-392@local
-DTSTAMP:20261210T130112Z
-LAST-MODIFIED:20261210T130112Z
+DTSTAMP:20261211T130542Z
+LAST-MODIFIED:20261211T130542Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:AMA-MSS Vice Chair Application Deadline
@@ -238,6 +238,23 @@ DESCRIPTION:The MSS Governing Council is soliciting applications to fill th
  e role.\nHost: AMA-MSS\nDetails: https://jerrywang123454321-maker.github.i
  o/bcm-events/event/392.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/392.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-424@local
+DTSTAMP:20261211T130542Z
+LAST-MODIFIED:20261211T130542Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:AMA Advisory Committee on American Indian/Alaska Native Affairs: St
+ udent Member Application Deadline
+STATUS:CONFIRMED
+DESCRIPTION:The AMA Advisory Committee on American Indian/Alaska Native Aff
+ airs is accepting applications for one medical student to serve on the com
+ mittee for 2027. The position listing and application link are on the comm
+ ittee's AMA webpage.\nHost: AMA-MSS\nDetails: https://jerrywang123454321-m
+ aker.github.io/bcm-events/event/424.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/424.html
 CATEGORIES:Deadline
 END:VEVENT
 END:VCALENDAR
