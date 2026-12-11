@@ -1389,8 +1389,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-391@local
-DTSTAMP:20261210T130112Z
-LAST-MODIFIED:20261210T130112Z
+DTSTAMP:20261211T010041Z
+LAST-MODIFIED:20261211T010041Z
 DTSTART:20261211T000000Z
 DTEND:20261211T010000Z
 SUMMARY:AMC: From Trauma Bay to Discharge Chalk Talk
@@ -1407,8 +1407,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-435@local
-DTSTAMP:20261210T190130Z
-LAST-MODIFIED:20261210T190130Z
+DTSTAMP:20261211T010032Z
+LAST-MODIFIED:20261211T010032Z
 DTSTART:20261211T000000Z
 DTEND:20261211T010000Z
 SUMMARY:Club de Churrasco × Anesthesia Interest Group: BBQ
@@ -1426,18 +1426,18 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-454@local
-DTSTAMP:20261210T190139Z
-LAST-MODIFIED:20261210T190139Z
+DTSTAMP:20261211T010044Z
+LAST-MODIFIED:20261211T010044Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Heme Course Exam (ExamSoft outage contingency)
 STATUS:CONFIRMED
-DESCRIPTION:Exam is still planned for tomorrow as scheduled despite an Exam
- Soft outage\; course directors are arranging access to quiz 2 outside Exam
- Soft and a backup plan\, so the format may differ. Watch for further commu
- nication from the course directors and deans.\nTime not announced yet.\nDe
- tails: https://jerrywang123454321-maker.github.io/bcm-events/event/454.htm
- l
+DESCRIPTION:Course leadership clarified the contingency plan: if the ExamSo
+ ft outage continues\, the exam will be administered through VidaNova. In t
+ hat case students receive answer rationales similar to quizzes between exa
+ ms\, but no information about which specific items they missed. Plan to ta
+ ke the exam as scheduled.\nDetails: https://jerrywang123454321-maker.githu
+ b.io/bcm-events/event/454.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/454.html
 CATEGORIES:Academic / curriculum
 END:VEVENT
