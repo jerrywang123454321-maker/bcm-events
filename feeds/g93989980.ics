@@ -183,21 +183,22 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-308@local
-DTSTAMP:20261211T230540Z
-LAST-MODIFIED:20261211T230540Z
+DTSTAMP:20261212T021908Z
+LAST-MODIFIED:20261212T021908Z
 DTSTART:20261212T023000Z
-DTEND:20261212T053000Z
+DTEND:20261212T051500Z
 SUMMARY:MS1 & MS2 Student Senate × APAMSA: End of Semester Party
 STATUS:CONFIRMED
 LOCATION:4800 West 34th Street\, Suite C53\, Houston\, TX 77092 (next to th
  e Walgreens)
-DESCRIPTION:End-of-semester party for MS1s and MS2s at a rented venue. Door
- s open 8:30 PM\, DJ starts at 9:00 PM\, and it wraps up around 11:30 PM. P
- arking may be limited\, so plan ahead\; ticket prices are higher at the do
- or.\nHost: MS1 & MS2 Student Senate × APAMSA\nRSVP requested by Wed Dec 9
- \, 11:59 PM: https://docs.google.com/forms/d/1ozVbNz6gGsuxEEbQTf1bsvG21Wbx
- U6IYLdfRTR53l2M/edit\nDetails: https://jerrywang123454321-maker.github.io/
- bcm-events/event/308.html
+DESCRIPTION:End-of-semester party with DJ Mo Money. Doors open 8:30 PM\, DJ
+  starts 9:00 PM\; organizers now say the event ends at 11:15 PM (earlier t
+ han the 11:30 estimate) and advise arriving by 9/9:30 PM. Ticket prices go
+  up at the door. A photo of the venue shows it next to the Walgreens in th
+ e shopping center.\nHost: MS1 & MS2 Student Senate × APAMSA\nRSVP request
+ ed by Wed Dec 9\, 11:59 PM: https://docs.google.com/forms/d/1ozVbNz6gGsuxE
+ EbQTf1bsvG21WbxU6IYLdfRTR53l2M/edit\nDetails: https://jerrywang123454321-m
+ aker.github.io/bcm-events/event/308.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/308.html
 CATEGORIES:Student org
 END:VEVENT
