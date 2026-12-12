@@ -204,8 +204,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-429@local
-DTSTAMP:20261211T130542Z
-LAST-MODIFIED:20261211T130542Z
+DTSTAMP:20261212T130722Z
+LAST-MODIFIED:20261212T130722Z
 DTSTART:20261214T000000Z
 DTEND:20261214T040000Z
 SUMMARY:VAMA Houston Christmas Party at Kim Son
@@ -223,8 +223,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-290@local
-DTSTAMP:20261211T130542Z
-LAST-MODIFIED:20261211T130542Z
+DTSTAMP:20261212T130722Z
+LAST-MODIFIED:20261212T130722Z
 DTSTART:20270112T160000Z
 DTEND:20270112T180000Z
 SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
@@ -244,8 +244,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-182@local
-DTSTAMP:20261211T130542Z
-LAST-MODIFIED:20261211T130542Z
+DTSTAMP:20261212T130722Z
+LAST-MODIFIED:20261212T130722Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:CADAH Scholarship Application Deadline
@@ -256,5 +256,26 @@ DESCRIPTION:The CADAH Scholarship application is now open\, with applicatio
  4321-maker.github.io/bcm-events/event/182.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/182.html
 CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-446@local
+DTSTAMP:20261212T130722Z
+LAST-MODIFIED:20261212T130722Z
+DTSTART:20270209T160000Z
+DTEND:20270209T180000Z
+SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
+STATUS:CONFIRMED
+LOCATION:BPSOS-Houston\, 11360 Bellaire Blvd.\, Ste. 910\, Houston\, TX 770
+ 72
+DESCRIPTION:Monthly free health clinic held on the second Tuesday of each m
+ onth by Boat People SOS for the Vietnamese immigrant and refugee community
+ \, offering screenings\, flu shots\, behavioral health\, and insurance enr
+ ollment help. Volunteers sign up through the SignUpGenius link\; organizer
+ s email more info closer to the date.\nHost: APAMSA / BPSOS-Houston\nRSVP 
+ requested: https://www.signupgenius.com/go/10C0F4EAAA723A0FA7-61361761-202
+ 6#/\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/
+ 446.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/446.html
+CATEGORIES:Service / volunteering
 END:VEVENT
 END:VCALENDAR
