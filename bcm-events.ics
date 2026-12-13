@@ -2535,6 +2535,24 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/462.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-463@local
+DTSTAMP:20261213T020056Z
+LAST-MODIFIED:20261213T020056Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Student Senate MS1 Class Feedback Survey: Closes
+STATUS:CONFIRMED
+DESCRIPTION:MS1 class senators are collecting detailed feedback on how Stud
+ ent Senate can better serve the class\; the Google Form takes about 5 minu
+ tes. Five respondents will be randomly chosen to win a free BCM embroidere
+ d bear sweatshirt (color options include cream\, heather gray\, navy\, for
+ est green\, and black).\nHost: BCM Student Senate (MS1 class representativ
+ es)\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/
+ 463.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/463.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-373@local
 DTSTAMP:20261212T130722Z
 LAST-MODIFIED:20261212T130722Z
