@@ -1319,8 +1319,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-373@local
-DTSTAMP:20261213T130043Z
-LAST-MODIFIED:20261213T130043Z
+DTSTAMP:20261213T170036Z
+LAST-MODIFIED:20261213T170036Z
 DTSTART:20261214T190000Z
 DTEND:20261214T200000Z
 SUMMARY:Casa Juan Diego Student-Run Free Clinic: Sign-Up Opens
@@ -1329,8 +1329,8 @@ DESCRIPTION:Sign-ups for the first two clinic dates (Jan 9 and Jan 23) at B
  CM's new student-run free clinic at Casa Juan Diego drop at 1 PM. Interest
  ed students should join the clinic's GroupMe/email list beforehand\; leade
  rship opportunities may be available.\nHost: BCM Student-Run Free Clinic a
- t Casa Juan Diego\nDetails: https://jerrywang123454321-maker.github.io/bcm
- -events/event/373.html
+ t Casa Juan Diego\nRSVP requested\nDetails: https://jerrywang123454321-mak
+ er.github.io/bcm-events/event/373.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/373.html
 CATEGORIES:Clinical / skills
 END:VEVENT

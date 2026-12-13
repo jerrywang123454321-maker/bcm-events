@@ -73,4 +73,20 @@ DESCRIPTION:Weekly Monday indoor volleyball pickup game with the BCM Volley
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/433.html
 CATEGORIES:Wellness
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-464@local
+DTSTAMP:20261213T170037Z
+LAST-MODIFIED:20261213T170037Z
+DTSTART:20261214T233000Z
+DTEND:20261215T003000Z
+SUMMARY:BCM Volleyball: Last Indoor Session of the Semester
+STATUS:CONFIRMED
+DESCRIPTION:Final indoor volleyball session of the semester for the Monday 
+ volleyball group. Organizers need enough players to field a game\, so they
+  ask anyone who plans to attend to indicate it in the chat.\nHost: BCM Vol
+ leyball Monday\nRSVP requested\nDetails: https://jerrywang123454321-maker.
+ github.io/bcm-events/event/464.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/464.html
+CATEGORIES:Wellness
+END:VEVENT
 END:VCALENDAR

@@ -2501,8 +2501,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-373@local
-DTSTAMP:20261213T130043Z
-LAST-MODIFIED:20261213T130043Z
+DTSTAMP:20261213T170036Z
+LAST-MODIFIED:20261213T170036Z
 DTSTART:20261214T190000Z
 DTEND:20261214T200000Z
 SUMMARY:Casa Juan Diego Student-Run Free Clinic: Sign-Up Opens
@@ -2511,8 +2511,8 @@ DESCRIPTION:Sign-ups for the first two clinic dates (Jan 9 and Jan 23) at B
  CM's new student-run free clinic at Casa Juan Diego drop at 1 PM. Interest
  ed students should join the clinic's GroupMe/email list beforehand\; leade
  rship opportunities may be available.\nHost: BCM Student-Run Free Clinic a
- t Casa Juan Diego\nDetails: https://jerrywang123454321-maker.github.io/bcm
- -events/event/373.html
+ t Casa Juan Diego\nRSVP requested\nDetails: https://jerrywang123454321-mak
+ er.github.io/bcm-events/event/373.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/373.html
 CATEGORIES:Clinical / skills
 END:VEVENT
@@ -2568,6 +2568,22 @@ DESCRIPTION:Talk on supporting patients with disabilities and addressing th
  .html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/403.html
 CATEGORIES:Interest group
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-464@local
+DTSTAMP:20261213T170037Z
+LAST-MODIFIED:20261213T170037Z
+DTSTART:20261214T233000Z
+DTEND:20261215T003000Z
+SUMMARY:BCM Volleyball: Last Indoor Session of the Semester
+STATUS:CONFIRMED
+DESCRIPTION:Final indoor volleyball session of the semester for the Monday 
+ volleyball group. Organizers need enough players to field a game\, so they
+  ask anyone who plans to attend to indicate it in the chat.\nHost: BCM Vol
+ leyball Monday\nRSVP requested\nDetails: https://jerrywang123454321-maker.
+ github.io/bcm-events/event/464.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/464.html
+CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-371@local
@@ -2663,8 +2679,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-441@local
-DTSTAMP:20261213T130043Z
-LAST-MODIFIED:20261213T130043Z
+DTSTAMP:20261213T170037Z
+LAST-MODIFIED:20261213T170037Z
 DTSTART:20261215T233000Z
 DTEND:20261216T003000Z
 SUMMARY:MPIG × BPSA × IMIG: Clinical Case in Adolescent Infectious Diseas
@@ -2674,9 +2690,9 @@ LOCATION:M321
 DESCRIPTION:Med/Peds\, Pediatrics (BPSA)\, and Internal Medicine interest g
  roups co-host a clinical case discussion in adolescent infectious disease 
  led by Dr. Weatherhead. Food will be provided\; RSVP via the Google Form.\
- nHost: MPIG\, BPSA\, and IMIG\nRSVP requested: https://forms.gle/yTEsJuVy7
- AatGqyV7\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/e
- vent/441.html
+ nHost: MPIG\, BPSA\, and IMIG\nRSVP requested by Mon Dec 14\, 11:59 PM: ht
+ tps://forms.gle/yTEsJuVy7AatGqyV7\nDetails: https://jerrywang123454321-mak
+ er.github.io/bcm-events/event/441.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/441.html
 CATEGORIES:Interest group
 END:VEVENT
