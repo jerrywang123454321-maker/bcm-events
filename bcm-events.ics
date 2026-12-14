@@ -2604,8 +2604,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-371@local
-DTSTAMP:20261213T130043Z
-LAST-MODIFIED:20261213T130043Z
+DTSTAMP:20261214T030033Z
+LAST-MODIFIED:20261214T030033Z
 DTSTART:20261215T000000Z
 DTEND:20261215T010000Z
 SUMMARY:IMIG × IM Residents: Medical Jeopardy Night
@@ -2992,6 +2992,27 @@ DESCRIPTION:Weekly Tuesday group run at Hermann Park. Start time moved up t
  ils: https://jerrywang123454321-maker.github.io/bcm-events/event/408.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/408.html
 CATEGORIES:Wellness
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-466@local
+DTSTAMP:20261214T030033Z
+LAST-MODIFIED:20261214T030033Z
+DTSTART:20270105T233000Z
+DTEND:20270106T013000Z
+SUMMARY:MEERM-634: Applied Clinical Data Science & Statistical Modeling —
+  First Class
+STATUS:CONFIRMED
+LOCATION:Virtual (Teams link for Houston and Temple)
+DESCRIPTION:New Term 3 preclinical elective that teaches statistics and cod
+ ing from scratch\, covering variables\, Table 1 inference\, multivariate r
+ egression\, non-parametric analysis\, and causal inference using a real NI
+ H Orthopedics dataset. Meets every Tuesday 5:30-7:30 PM virtually starting
+  January 5\; no calculus\, statistics\, or coding background needed. Spots
+  are expected to fill fast\, so register as soon as possible.\nHost: Baylo
+ r College of Medicine (MEERM-634 elective)\nRSVP requested\nDetails: https
+ ://jerrywang123454321-maker.github.io/bcm-events/event/466.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/466.html
+CATEGORIES:Academic / curriculum
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-460@local
