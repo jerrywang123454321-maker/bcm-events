@@ -2831,8 +2831,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-466@local
-DTSTAMP:20261215T130114Z
-LAST-MODIFIED:20261215T130114Z
+DTSTAMP:20261215T190026Z
+LAST-MODIFIED:20261215T190026Z
 DTSTART:20270105T233000Z
 DTEND:20270106T013000Z
 SUMMARY:MEERM-634: Applied Clinical Data Science & Statistical Modeling —
@@ -2957,6 +2957,27 @@ DESCRIPTION:Weekly Tuesday group run at Hermann Park. Start time moved up t
  ils: https://jerrywang123454321-maker.github.io/bcm-events/event/445.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/445.html
 CATEGORIES:Wellness
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-467@local
+DTSTAMP:20261215T190036Z
+LAST-MODIFIED:20261215T190036Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:SEA Social Media and Digital Engagement Fellowship: Application Dea
+ dline
+STATUS:CONFIRMED
+DESCRIPTION:The Society for Education in Anesthesia is recruiting medical s
+ tudents as Social Media and Digital Engagement Fellows to expand its onlin
+ e presence and promote its educational mission. Good fit for students inte
+ rested in medical education\, leadership\, and communications within the n
+ ational anesthesiology education community\; full position description and
+  qualifications are in the linked PDF. Applications are emailed to the SEA
+  national office with the subject line "SEA Social Media and Digital Engag
+ ement Fellowship".\nHost: Society for Education in Anesthesia (SEA)\nDetai
+ ls: https://jerrywang123454321-maker.github.io/bcm-events/event/467.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/467.html
+CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-182@local

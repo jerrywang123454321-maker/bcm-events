@@ -49,4 +49,25 @@ DESCRIPTION:Final virtual open house for the Vanderbilt Anesthesiology Rese
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/417.html
 CATEGORIES:Interest group
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-467@local
+DTSTAMP:20261215T190036Z
+LAST-MODIFIED:20261215T190036Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:SEA Social Media and Digital Engagement Fellowship: Application Dea
+ dline
+STATUS:CONFIRMED
+DESCRIPTION:The Society for Education in Anesthesia is recruiting medical s
+ tudents as Social Media and Digital Engagement Fellows to expand its onlin
+ e presence and promote its educational mission. Good fit for students inte
+ rested in medical education\, leadership\, and communications within the n
+ ational anesthesiology education community\; full position description and
+  qualifications are in the linked PDF. Applications are emailed to the SEA
+  national office with the subject line "SEA Social Media and Digital Engag
+ ement Fellowship".\nHost: Society for Education in Anesthesia (SEA)\nDetai
+ ls: https://jerrywang123454321-maker.github.io/bcm-events/event/467.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/467.html
+CATEGORIES:Deadline
+END:VEVENT
 END:VCALENDAR
