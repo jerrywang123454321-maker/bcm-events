@@ -65,21 +65,19 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-426@local
-DTSTAMP:20261214T131152Z
-LAST-MODIFIED:20261214T131152Z
+DTSTAMP:20261215T010138Z
+LAST-MODIFIED:20261215T010138Z
 DTSTART:20261215T211500Z
 DTEND:20261215T221500Z
 SUMMARY:Dream Outside the Box: Tuesday Volunteering at MacGregor
 STATUS:CONFIRMED
 LOCATION:MacGregor Elementary
-DESCRIPTION:Weekly after-school STEM volunteering session with Dream Outsid
- e the Box. Sign up via the Google Form by Sunday night\; activity details 
- are usually shared in the chat a day or two before. Time and location are 
- the group's usual Tuesday slot (3:15-4:15 PM at MacGregor) and were not re
- stated in this message.\nHost: Dream Outside the Box\nRSVP requested: http
- s://forms.gle/h1cVHLFBJGxKP9RX7\nDetails: https://jerrywang123454321-maker
- .github.io/bcm-events/event/426.html
+DESCRIPTION:Weekly Tuesday volunteering with Dream Outside the Box at MacGr
+ egor Elementary. Sign-up form for this week's session must be completed by
+  noon on the day of the event.\nHost: Dream Outside the Box\nRSVP requeste
+ d by Tue Dec 15\, 12:00 PM: https://forms.gle/cWyDwq3RqH7aKGNGA\nDetails: 
+ https://jerrywang123454321-maker.github.io/bcm-events/event/426.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/426.html
-CATEGORIES:Service / volunteering
+CATEGORIES:Student org
 END:VEVENT
 END:VCALENDAR

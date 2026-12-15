@@ -2431,8 +2431,8 @@ CATEGORIES:Clinical / skills
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-461@local
-DTSTAMP:20261214T150356Z
-LAST-MODIFIED:20261214T150356Z
+DTSTAMP:20261215T010105Z
+LAST-MODIFIED:20261215T010105Z
 DTSTART:20261214T210000Z
 DTEND:20261214T220000Z
 SUMMARY:BCM PRIDE: Cards and Care Package Assembly for Omega House
@@ -2500,25 +2500,9 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/403.html
 CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
-UID:eventscan-464@local
-DTSTAMP:20261214T131152Z
-LAST-MODIFIED:20261214T131152Z
-DTSTART:20261214T233000Z
-DTEND:20261215T003000Z
-SUMMARY:BCM Volleyball: Last Indoor Session of the Semester
-STATUS:CONFIRMED
-DESCRIPTION:Final indoor volleyball session of the semester for the Monday 
- volleyball group. Organizers need enough players to field a game\, so they
-  ask anyone who plans to attend to indicate it in the chat.\nHost: BCM Vol
- leyball Monday\nRSVP requested\nDetails: https://jerrywang123454321-maker.
- github.io/bcm-events/event/464.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/464.html
-CATEGORIES:Wellness
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-371@local
-DTSTAMP:20261214T131152Z
-LAST-MODIFIED:20261214T131152Z
+DTSTAMP:20261215T010113Z
+LAST-MODIFIED:20261215T010113Z
 DTSTART:20261215T000000Z
 DTEND:20261215T010000Z
 SUMMARY:IMIG × IM Residents: Medical Jeopardy Night
@@ -2537,8 +2521,8 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-455@local
-DTSTAMP:20261214T190037Z
-LAST-MODIFIED:20261214T190037Z
+DTSTAMP:20261215T010040Z
+LAST-MODIFIED:20261215T010040Z
 DTSTART:20261215T000000Z
 DTEND:20261215T010000Z
 SUMMARY:Histology Helpers × IMIG: Heme Histo Content Review
@@ -2551,6 +2535,22 @@ DESCRIPTION:Second joint content review covering high-yield clinical and hi
  wang123454321-maker.github.io/bcm-events/event/455.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/455.html
 CATEGORIES:Interest group
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-464@local
+DTSTAMP:20261215T010139Z
+LAST-MODIFIED:20261215T010139Z
+DTSTART:20261215T003000Z
+DTEND:20261215T013000Z
+SUMMARY:BCM Volleyball: Last Indoor Session of the Semester
+STATUS:CONFIRMED
+DESCRIPTION:Final indoor volleyball session of the semester\, pushed back f
+ rom 5:30pm to 6:30pm after the group agreed to the later start. Organizer 
+ asked people to like the message if they can come so there are enough play
+ ers.\nHost: BCM Volleyball\nRSVP requested\nDetails: https://jerrywang1234
+ 54321-maker.github.io/bcm-events/event/464.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/464.html
+CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-234@local
@@ -2575,22 +2575,20 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-426@local
-DTSTAMP:20261214T131152Z
-LAST-MODIFIED:20261214T131152Z
+DTSTAMP:20261215T010138Z
+LAST-MODIFIED:20261215T010138Z
 DTSTART:20261215T211500Z
 DTEND:20261215T221500Z
 SUMMARY:Dream Outside the Box: Tuesday Volunteering at MacGregor
 STATUS:CONFIRMED
 LOCATION:MacGregor Elementary
-DESCRIPTION:Weekly after-school STEM volunteering session with Dream Outsid
- e the Box. Sign up via the Google Form by Sunday night\; activity details 
- are usually shared in the chat a day or two before. Time and location are 
- the group's usual Tuesday slot (3:15-4:15 PM at MacGregor) and were not re
- stated in this message.\nHost: Dream Outside the Box\nRSVP requested: http
- s://forms.gle/h1cVHLFBJGxKP9RX7\nDetails: https://jerrywang123454321-maker
- .github.io/bcm-events/event/426.html
+DESCRIPTION:Weekly Tuesday volunteering with Dream Outside the Box at MacGr
+ egor Elementary. Sign-up form for this week's session must be completed by
+  noon on the day of the event.\nHost: Dream Outside the Box\nRSVP requeste
+ d by Tue Dec 15\, 12:00 PM: https://forms.gle/cWyDwq3RqH7aKGNGA\nDetails: 
+ https://jerrywang123454321-maker.github.io/bcm-events/event/426.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/426.html
-CATEGORIES:Service / volunteering
+CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-318@local
@@ -2609,8 +2607,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-441@local
-DTSTAMP:20261214T131152Z
-LAST-MODIFIED:20261214T131152Z
+DTSTAMP:20261215T010138Z
+LAST-MODIFIED:20261215T010138Z
 DTSTART:20261215T233000Z
 DTEND:20261216T003000Z
 SUMMARY:MPIG × BPSA × IMIG: Clinical Case in Adolescent Infectious Diseas

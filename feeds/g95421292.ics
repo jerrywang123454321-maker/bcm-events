@@ -75,17 +75,17 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-464@local
-DTSTAMP:20261214T131152Z
-LAST-MODIFIED:20261214T131152Z
-DTSTART:20261214T233000Z
-DTEND:20261215T003000Z
+DTSTAMP:20261215T010139Z
+LAST-MODIFIED:20261215T010139Z
+DTSTART:20261215T003000Z
+DTEND:20261215T013000Z
 SUMMARY:BCM Volleyball: Last Indoor Session of the Semester
 STATUS:CONFIRMED
-DESCRIPTION:Final indoor volleyball session of the semester for the Monday 
- volleyball group. Organizers need enough players to field a game\, so they
-  ask anyone who plans to attend to indicate it in the chat.\nHost: BCM Vol
- leyball Monday\nRSVP requested\nDetails: https://jerrywang123454321-maker.
- github.io/bcm-events/event/464.html
+DESCRIPTION:Final indoor volleyball session of the semester\, pushed back f
+ rom 5:30pm to 6:30pm after the group agreed to the later start. Organizer 
+ asked people to like the message if they can come so there are enough play
+ ers.\nHost: BCM Volleyball\nRSVP requested\nDetails: https://jerrywang1234
+ 54321-maker.github.io/bcm-events/event/464.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/464.html
 CATEGORIES:Wellness
 END:VEVENT
