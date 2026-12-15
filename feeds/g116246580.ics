@@ -9,23 +9,4 @@ X-WR-CALDESC:Unofficial\, student-run list of announced events. Confirm det
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
-BEGIN:VEVENT
-UID:eventscan-277@local
-DTSTAMP:20261114T130201Z
-LAST-MODIFIED:20261114T130201Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:BCM Ambassadors: Houston Campus Open House
-STATUS:CONFIRMED
-DESCRIPTION:Next Houston campus open house for prospective students\, staff
- ed by BCM Ambassadors. Add your name to the open house sign-up sheet to vo
- lunteer or be a backup\, remove your name if you can no longer attend\, an
- d include any dietary restrictions. No start time was given in the chat.\n
- Host: BCM Ambassadors\nRSVP requested by Wed Nov 4\, 11:59 PM: https://doc
- s.google.com/spreadsheets/d/1HXDCvOjqp0jh01i2Y0HGvWx9GbRo4n_1sux4Ef_7eRY/e
- dit?gid=1879049215#gid=1879049215\nDetails: https://jerrywang123454321-mak
- er.github.io/bcm-events/event/277.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/277.html
-CATEGORIES:Student org
-END:VEVENT
 END:VCALENDAR
