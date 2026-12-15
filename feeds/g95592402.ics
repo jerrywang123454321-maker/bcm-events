@@ -65,12 +65,12 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-426@local
-DTSTAMP:20261215T130114Z
-LAST-MODIFIED:20261215T130114Z
+DTSTAMP:20261215T210047Z
+LAST-MODIFIED:20261215T210047Z
 DTSTART:20261215T211500Z
 DTEND:20261215T221500Z
-SUMMARY:Dream Outside the Box: Tuesday Volunteering at MacGregor
-STATUS:CONFIRMED
+SUMMARY:Cancelled: Dream Outside the Box: Tuesday Volunteering at MacGregor
+STATUS:CANCELLED
 LOCATION:MacGregor Elementary
 DESCRIPTION:Weekly Tuesday volunteering with Dream Outside the Box at MacGr
  egor Elementary. Sign-up form for this week's session must be completed by

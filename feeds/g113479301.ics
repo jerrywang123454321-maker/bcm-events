@@ -1331,8 +1331,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-318@local
-DTSTAMP:20261215T130114Z
-LAST-MODIFIED:20261215T130114Z
+DTSTAMP:20261215T210038Z
+LAST-MODIFIED:20261215T210038Z
 DTSTART:20261215T230000Z
 DTEND:20261216T000000Z
 SUMMARY:BCM Run Club
@@ -1364,6 +1364,22 @@ DESCRIPTION:Dr. Rachel Davis\, founder of the nation's only Global Surgery
  er.github.io/bcm-events/event/443.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/443.html
 CATEGORIES:Interest group
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-468@local
+DTSTAMP:20261215T210048Z
+LAST-MODIFIED:20261215T210048Z
+DTSTART:20261216T230000Z
+DTEND:20261217T000000Z
+SUMMARY:Pharm Phriends: Heme Pharm Review — Pharmacology of Bleeding and 
+ Thrombosis
+STATUS:CONFIRMED
+LOCATION:McMillian (Houston)
+DESCRIPTION:Final heme pharmacology review before the exam\, covering the p
+ harmacology of bleeding and thrombosis. Snacks and treats provided.\nDetai
+ ls: https://jerrywang123454321-maker.github.io/bcm-events/event/468.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/468.html
+CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-440@local
@@ -1427,8 +1443,8 @@ CATEGORIES:Interest group
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-459@local
-DTSTAMP:20261215T130114Z
-LAST-MODIFIED:20261215T130114Z
+DTSTAMP:20261215T210031Z
+LAST-MODIFIED:20261215T210031Z
 DTSTART:20261217T000000Z
 DTEND:20261217T010000Z
 SUMMARY:Baylor Student Surgical Society: General Surgery Subspecialty Atten
