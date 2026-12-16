@@ -155,8 +155,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-450@local
-DTSTAMP:20261216T130124Z
-LAST-MODIFIED:20261216T130124Z
+DTSTAMP:20261216T170033Z
+LAST-MODIFIED:20261216T170033Z
 DTSTART:20270107T181000Z
 DTEND:20270107T190000Z
 SUMMARY:The Caregiver Project Elective (MEMED 650): First Session
@@ -168,8 +168,8 @@ DESCRIPTION:Term 3 elective for MS1s focused on family caregivers\, meeting
  ly from family caregivers about their lived experiences and learn how to s
  upport them as a future physician. 0.5 credits\, lunch provided\; enroll v
  ia the course listing (QR code on flyer).\nHost: The Caregiver Project (ME
- MED 650)\nRSVP requested\nDetails: https://jerrywang123454321-maker.github
- .io/bcm-events/event/450.html
+ MED 650)\nRSVP requested: https://forms.cloud.microsoft/r/Vd5CJ2iTgn\nDeta
+ ils: https://jerrywang123454321-maker.github.io/bcm-events/event/450.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/450.html
 CATEGORIES:Academic / curriculum
 END:VEVENT
