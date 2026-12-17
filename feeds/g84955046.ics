@@ -42,4 +42,25 @@ DESCRIPTION:Open run with McGovern's running group at their usual 5pm Herma
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/406.html
 CATEGORIES:Wellness
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-474@local
+DTSTAMP:20261217T190025Z
+LAST-MODIFIED:20261217T190025Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Houston Marathon: Course Marshal Volunteering
+STATUS:CONFIRMED
+LOCATION:Near the Texas Medical Center (Course Marshal: Sector 3\, Main Sou
+ th/University Blvd EAST)
+DESCRIPTION:The 2027 Houston Marathon needs student volunteers to serve as 
+ course marshals near the medical center. Sign up through the volunteer lin
+ k\; organizers note it is more fun to sign up with friends. No shift time 
+ was given in the chat.\nHost: BCM Running Club (volunteering for the Houst
+ on Marathon Committee)\nRSVP requested: https://houstonmarathoncommittee.v
+ olunteerlocal.com/volunteer/?id=114375&job_name=Course%20Marshal%3A%20Sect
+ or%203%2C%20Main%20South%2FUniversity%20Blvd%20EAST\nDetails: https://jerr
+ ywang123454321-maker.github.io/bcm-events/event/474.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/474.html
+CATEGORIES:Service / volunteering
+END:VEVENT
 END:VCALENDAR
