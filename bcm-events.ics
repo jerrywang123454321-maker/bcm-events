@@ -10,159 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-329@local
-DTSTAMP:20261117T130103Z
-LAST-MODIFIED:20261117T130103Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:CCC Volunteering (Non-Site SLP Hours)
-STATUS:CONFIRMED
-LOCATION:Chinese Community Center (CCC)
-DESCRIPTION:Volunteer as an ESL tutor at the Chinese Community Center\, whi
- ch is approved as a site for non-site SLP volunteer hours. Open any Tuesda
- y or Thursday morning for the rest of the year: add your name to the sign-
- up spreadsheet about a week before the date you want and show up. Exact mo
- rning start time is not stated in the chat.\nTime not announced yet.\nHost
- : APAMSA\nRSVP requested by Tue Nov 10\, 11:59 PM: http://docs.google.com/
- spreadsheets/d/1ah1YrXt0LUHXNcLMd8uHvD71TaKigiLaiN6hHG8GARo/edit?usp=shari
- ng\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/3
- 29.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/329.html
-CATEGORIES:Service / volunteering
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-316@local
-DTSTAMP:20261117T190018Z
-LAST-MODIFIED:20261117T190018Z
-DTSTART:20261117T180000Z
-DTEND:20261117T190000Z
-SUMMARY:Moments with Moms: Car Seat Safety and Injury Prevention with Dr. M
- elissa Kwan
-STATUS:CONFIRMED
-LOCATION:Virtual (Microsoft Teams)
-DESCRIPTION:Second seminar of the year from Moments with Moms\, featuring M
- cGovern faculty Dr. Melissa Kwan\, co-chair of the Injury Free Coalition f
- or Kids/Committee on Injury Prevention\, on car seat safety and childhood 
- injury prevention. Relevant for volunteers and for peds/OB-GYN rotations\;
-  worth 1 SLP/Bluebook point. Held live over MS Teams at lunch.\nHost: Mome
- nts with Moms\nOnline option: link in the group chat.\nDetails: https://je
- rrywang123454321-maker.github.io/bcm-events/event/316.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/316.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-327@local
-DTSTAMP:20261204T214419Z
-LAST-MODIFIED:20261204T214419Z
-DTSTART:20261117T211500Z
-DTEND:20261117T221500Z
-SUMMARY:Dream Outside the Box: Volunteering at MacGregor
-STATUS:CONFIRMED
-LOCATION:MacGregor (elementary school site)
-DESCRIPTION:Weekly Dream Outside the Box volunteering session running scien
- ce/enrichment activities with elementary students\, with volunteers groupe
- d by classroom/grade. Sign up through the Google Form\; signups close Sund
- ay night.\nHost: Dream Outside the Box\nRSVP requested by Sun Nov 15\, 11:
- 59 PM: https://forms.gle/1uMfBMqsY1FJwvUy8\nDetails: https://jerrywang1234
- 54321-maker.github.io/bcm-events/event/327.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/327.html
-CATEGORIES:Service / volunteering
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-193@local
-DTSTAMP:20261117T230046Z
-LAST-MODIFIED:20261117T230046Z
-DTSTART:20261117T230000Z
-DTEND:20261118T000000Z
-SUMMARY:BCM Run Club
-STATUS:CONFIRMED
-LOCATION:Hermann Park (near Hermann Park Golf Course)
-DESCRIPTION:Weekly Tuesday run club at Hermann Park\, now starting at 5pm i
- nstead of 6pm after the daylight saving time change.\nHost: BCM Running Cl
- ub\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/1
- 93.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/193.html
-CATEGORIES:Wellness
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-328@local
-DTSTAMP:20261117T150022Z
-LAST-MODIFIED:20261117T150022Z
-DTSTART:20261117T230000Z
-DTEND:20261118T003000Z
-SUMMARY:Siempre Unidos x LMSA: Bridging the Language Gap — Interpreter Us
- e in Patient Care Panel
-STATUS:CONFIRMED
-LOCATION:Room M423
-DESCRIPTION:Panel on multilingual and multi-specialty perspectives on using
-  interpreters in patient care\, with Dr. Robert Buxton (Ben Taub internist
- )\, Dr. Juan Vitelio Rodriguez (TCH transfusion medicine)\, and Lorenzo Ru
- iz (certified medical interpreter). Worth 1.5 SLP education points\; food 
- provided. Can be attended in person or via the Teams link.\nHost: Siempre 
- Unidos x LMSA\nRSVP requested: https://forms.gle/iKx2q85Vf52fHciSA\nOnline
-  option: link in the group chat.\nDetails: https://jerrywang123454321-make
- r.github.io/bcm-events/event/328.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/328.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-333@local
-DTSTAMP:20261117T130103Z
-LAST-MODIFIED:20261117T130103Z
-DTSTART:20261117T231500Z
-DTEND:20261118T001500Z
-SUMMARY:Student Surgical Society: Surgical Research Talk
-STATUS:CONFIRMED
-LOCATION:Room N311\, Albert B. Alkek Building
-DESCRIPTION:Room change: now Room N311 in the Alkek Building (previously M3
- 13\, DeBakey). Drs. Kevin Huang\, Abbas Rana\, and Anh Tuan Nguyen of the 
- BCM Department of Surgery discuss types of surgical research and how stude
- nts can get involved\, with a chance to meet faculty and find projects lea
- ding to abstracts and publications. Dinner provided.\nHost: Student Surgic
- al Society\nRSVP requested: https://form.jotform.com/263168295975070\nDeta
- ils: https://jerrywang123454321-maker.github.io/bcm-events/event/333.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/333.html
-CATEGORIES:Interest group
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-345@local
-DTSTAMP:20261118T010326Z
-LAST-MODIFIED:20261118T010326Z
-DTSTART:20261118T003000Z
-DTEND:20261118T013000Z
-SUMMARY:Children's Medicaid and CHIP Eligibility Info Session
-STATUS:CONFIRMED
-LOCATION:Virtual (Microsoft Teams)
-DESCRIPTION:Virtual talk on Children's Medicaid and CHIP eligibility and ho
- w to use that information to help future patients. Counts as 1 SLP educati
- on point. Pre- and post-surveys are part of the session for a BCM study\; 
- participation is optional and does not affect your academic record.\nOnlin
- e option: link in the group chat.\nDetails: https://jerrywang123454321-mak
- er.github.io/bcm-events/event/345.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/345.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-255@local
-DTSTAMP:20261117T130103Z
-LAST-MODIFIED:20261117T130103Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:RMSD Program: Registration Deadline
-STATUS:CONFIRMED
-DESCRIPTION:Deadline to register via REDCap for the Research Mentorship and
-  Scholarly Development (RMSD) Program\, open to MS1–MS4 students at the 
- Houston and Temple campuses. Program includes three 15-minute self-paced e
- Learning modules\, three 90-minute case-based Microsoft Teams workshops\, 
- near-peer mentorship with RMSD Student Fellows\, and a reflection tool\; c
- ompleting all components earns a SOAR Completion Letter that can be listed
-  on a CV/residency application.\nHost: SOAR Office\, Baylor College of Med
- icine\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/even
- t/255.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/255.html
-CATEGORIES:Deadline
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-191@local
 DTSTAMP:20261118T130110Z
 LAST-MODIFIED:20261118T130110Z
@@ -2581,8 +2428,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-476@local
-DTSTAMP:20261218T030038Z
-LAST-MODIFIED:20261218T030038Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20261218T183000Z
 DTEND:20261218T194500Z
 SUMMARY:Patagonia Jacket Distribution
@@ -2597,8 +2444,8 @@ CATEGORIES:Other
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-475@local
-DTSTAMP:20261218T030037Z
-LAST-MODIFIED:20261218T030037Z
+DTSTAMP:20261218T130050Z
+LAST-MODIFIED:20261218T130050Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:AMA Advocacy Alert: Contact Senators on HR 11321 (Health Care Exten
@@ -2616,8 +2463,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-410@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Anatomy Buddies MS1 Representative Application Deadline
@@ -2632,8 +2479,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-346@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20261222T230000Z
 DTEND:20261223T000000Z
 SUMMARY:Cancelled: BCM Run Club
@@ -2647,8 +2494,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-358@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20261224T033000Z
 DTEND:20261224T043000Z
 SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
@@ -2663,8 +2510,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-372@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20261229T230000Z
 DTEND:20261230T000000Z
 SUMMARY:Cancelled: BCM Run Club
@@ -2678,8 +2525,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-378@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20261231T033000Z
 DTEND:20261231T043000Z
 SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
@@ -2694,8 +2541,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-232@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Placebo Press Poetry Journal: Issue 4 Submission Deadline
@@ -2710,8 +2557,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-270@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:BCM Medical Student Review: Spring 2027 Issue Submission Deadline
@@ -2729,8 +2576,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-473@local
-DTSTAMP:20261217T130041Z
-LAST-MODIFIED:20261217T130041Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:APAMSA Fall Research Scholarship Application Deadline
@@ -2745,8 +2592,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-408@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270105T230000Z
 DTEND:20270106T000000Z
 SUMMARY:BCM Run Club
@@ -2760,8 +2607,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-466@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270105T233000Z
 DTEND:20270106T013000Z
 SUMMARY:MEERM-634: Applied Clinical Data Science & Statistical Modeling —
@@ -2781,8 +2628,8 @@ CATEGORIES:Academic / curriculum
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-460@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270107T033000Z
 DTEND:20270107T043000Z
 SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
@@ -2797,8 +2644,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-450@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270107T181000Z
 DTEND:20270107T190000Z
 SUMMARY:The Caregiver Project Elective (MEMED 650): First Session
@@ -2817,8 +2664,8 @@ CATEGORIES:Academic / curriculum
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-399@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Association of Women Surgeons Southwest Regional Conference: Abstra
@@ -2835,8 +2682,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-374@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270109T140000Z
 DTEND:20270109T180000Z
 SUMMARY:Casa Juan Diego Student-Run Free Clinic: Clinic Day
@@ -2853,8 +2700,8 @@ CATEGORIES:Clinical / skills
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-290@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270112T160000Z
 DTEND:20270112T180000Z
 SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
@@ -2874,8 +2721,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-445@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270112T230000Z
 DTEND:20270113T000000Z
 SUMMARY:BCM Run Club
@@ -2889,8 +2736,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-469@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270114T033000Z
 DTEND:20270114T043000Z
 SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
@@ -2905,8 +2752,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-467@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:SEA Social Media and Digital Engagement Fellowship: Application Dea
@@ -2926,8 +2773,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-182@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:CADAH Scholarship Application Deadline
@@ -2941,8 +2788,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-474@local
-DTSTAMP:20261217T190025Z
-LAST-MODIFIED:20261217T190025Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Houston Marathon: Course Marshal Volunteering
@@ -2962,8 +2809,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-471@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270119T230000Z
 DTEND:20270120T000000Z
 SUMMARY:BCM Run Club
@@ -2977,8 +2824,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-470@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270121T033000Z
 DTEND:20270121T043000Z
 SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
@@ -2993,8 +2840,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-375@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270123T140000Z
 DTEND:20270123T180000Z
 SUMMARY:Casa Juan Diego Student-Run Free Clinic: Clinic Day
@@ -3010,8 +2857,8 @@ CATEGORIES:Clinical / skills
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-392@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:AMA-MSS Vice Chair Application Deadline
@@ -3026,8 +2873,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-447@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Houston Global Health Conference: Abstract Submission Deadline
@@ -3044,8 +2891,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-424@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:AMA Advisory Committee on American Indian/Alaska Native Affairs: St
@@ -3061,8 +2908,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-446@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270209T160000Z
 DTEND:20270209T180000Z
 SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering

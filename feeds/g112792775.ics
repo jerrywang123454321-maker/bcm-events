@@ -10,26 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-255@local
-DTSTAMP:20261117T130103Z
-LAST-MODIFIED:20261117T130103Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:RMSD Program: Registration Deadline
-STATUS:CONFIRMED
-DESCRIPTION:Deadline to register via REDCap for the Research Mentorship and
-  Scholarly Development (RMSD) Program\, open to MS1–MS4 students at the 
- Houston and Temple campuses. Program includes three 15-minute self-paced e
- Learning modules\, three 90-minute case-based Microsoft Teams workshops\, 
- near-peer mentorship with RMSD Student Fellows\, and a reflection tool\; c
- ompleting all components earns a SOAR Completion Letter that can be listed
-  on a CV/residency application.\nHost: SOAR Office\, Baylor College of Med
- icine\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/even
- t/255.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/255.html
-CATEGORIES:Deadline
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-309@local
 DTSTAMP:20261125T130108Z
 LAST-MODIFIED:20261125T130108Z
@@ -139,8 +119,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-232@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Placebo Press Poetry Journal: Issue 4 Submission Deadline
@@ -155,8 +135,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-450@local
-DTSTAMP:20261217T130040Z
-LAST-MODIFIED:20261217T130040Z
+DTSTAMP:20261218T130048Z
+LAST-MODIFIED:20261218T130048Z
 DTSTART:20270107T181000Z
 DTEND:20270107T190000Z
 SUMMARY:The Caregiver Project Elective (MEMED 650): First Session
