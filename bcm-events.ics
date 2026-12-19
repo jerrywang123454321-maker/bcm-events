@@ -10,154 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-191@local
-DTSTAMP:20261118T130110Z
-LAST-MODIFIED:20261118T130110Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:AWSIM Fall Symposium: Weight-Inclusive Medicine
-STATUS:CONFIRMED
-DESCRIPTION:Fall Symposium of the Association for Weight and Size Inclusive
-  Medicine (AWSIM)\, an opportunity to learn more about weight-inclusive me
- dicine. Free for medical students and residents\; details and registration
-  are on the AWSIM symposium page. No start time\, format\, or venue was gi
- ven in the message.\nHost: Association for Weight and Size Inclusive Medic
- ine (AWSIM)\nRSVP requested: https://awsim.org/awsim-fall-symposium-2026/\
- nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/191.
- html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/191.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-342@local
-DTSTAMP:20261118T130110Z
-LAST-MODIFIED:20261118T130110Z
-DTSTART:20261118T230000Z
-DTEND:20261119T000000Z
-SUMMARY:Pharm Phriends: CRR Pharm Review — Heart Failure Management & Kid
- ney Pharmacology
-STATUS:CONFIRMED
-LOCATION:MacMillan Auditorium (Houston campus)
-DESCRIPTION:Pharm Phriends returns for a CRR pharmacology review covering m
- anagement of heart failure and kidney pharmacology\, held during the last 
- week of the CRR block.\nDetails: https://jerrywang123454321-maker.github.i
- o/bcm-events/event/342.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/342.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-320@local
-DTSTAMP:20261118T130110Z
-LAST-MODIFIED:20261118T130110Z
-DTSTART:20261119T000000Z
-DTEND:20261119T010000Z
-SUMMARY:Speaker Series: High-Yield Anatomy Pearls from Patient Cases and Pr
- ocedures
-STATUS:CONFIRMED
-LOCATION:N317
-DESCRIPTION:Last anatomy clinical talk of the year\, with Dr. Mirza Umair K
- halid (Cardiology) and Dr. Jean Paul Osula (General Surgery resident). The
- y will walk through patient cases with procedural videos while weaving in 
- high-yield anatomy concepts useful for the upcoming anatomy practical\, pl
- us perspective on general surgery and cardiology. Food will be provided.\n
- RSVP requested: https://docs.google.com/forms/d/e/1FAIpQLSfTMgrLm-MUQZp-tY
- WRZTQJcVQXRv3aUK4LJZSGrF4WioRvsw/viewform?usp=header\nDetails: https://jer
- rywang123454321-maker.github.io/bcm-events/event/320.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/320.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-322@local
-DTSTAMP:20261119T130108Z
-LAST-MODIFIED:20261119T130108Z
-DTSTART:20261119T000000Z
-DTEND:20261119T010000Z
-SUMMARY:AMC: Physician-Educators — Advancing Your Skills in Medical Educa
- tion
-STATUS:CONFIRMED
-LOCATION:M321 Classroom
-DESCRIPTION:Q&A-style panel with three faculty from varying specialties (Dr
- . Chinedu Otu\, Dr. Miriah Gillespie-Taylor\, Dr. Benjamin Silva) who purs
- ued higher education degrees or fellowships in medical education\, discuss
- ing how those programs shaped their teaching of students\, residents\, and
-  fellows. Attendees can submit questions in advance through the RSVP form\
- ; food provided for those who RSVP.\nHost: BCM Academic Medicine Collabora
- tive (AMC)\nRSVP requested by Tue Nov 17\, 11:59 PM: https://docs.google.c
- om/forms/d/e/1FAIpQLSfMtOTuXpJaPLJ-XvsZigXo2fxYm8dfIP4eCuCkjm4J4DiVJA/view
- form?usp=header\nDetails: https://jerrywang123454321-maker.github.io/bcm-e
- vents/event/322.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/322.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-338@local
-DTSTAMP:20261118T130110Z
-LAST-MODIFIED:20261118T130110Z
-DTSTART:20261119T000000Z
-DTEND:20261119T013000Z
-SUMMARY:BPSA: Cardiac Anatomy Workshop with Dr. Darryl Kinnear
-STATUS:CONFIRMED
-LOCATION:TCH Abercrombie Building\, Level B1
-DESCRIPTION:Hands-on pediatric cardiology workshop led by Dr. Darryl Kinnea
- r: view real heart specimens with congenital heart defects and review norm
- al cardiac anatomy in preparation for the MS1 anatomy exam.\nHost: BPSA\nR
- SVP requested: https://docs.google.com/forms/d/e/1FAIpQLScq3zR-X_McG98_iDA
- _YwHmupKe6tVZRGAmD-rAMArje2HEFw/viewform\nDetails: https://jerrywang123454
- 321-maker.github.io/bcm-events/event/338.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/338.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-350@local
-DTSTAMP:20261119T010029Z
-LAST-MODIFIED:20261119T010029Z
-DTSTART:20261119T013000Z
-DTEND:20261119T023000Z
-SUMMARY:Group Climbing Meetup
-STATUS:CONFIRMED
-DESCRIPTION:Informal climbing meetup organized in the class climbing chat\;
-  a classmate announced she would be climbing at 7:30 PM and others typical
- ly join. No gym named in the message.\nHost: BCM COAG 25-26 climbing group
-  chat\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/even
- t/350.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/350.html
-CATEGORIES:Wellness
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-312@local
-DTSTAMP:20261118T130110Z
-LAST-MODIFIED:20261118T130110Z
-DTSTART:20261119T033000Z
-DTEND:20261119T043000Z
-SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
-STATUS:CONFIRMED
-LOCATION:Cattleman's (the Heights\, Houston)
-DESCRIPTION:Drop-in line dancing with free lessons starting at 9:30 pm. Ope
- n to all skill levels\; no partner or experience needed.\nHost: BCM Line D
- ancing Club\nDetails: https://jerrywang123454321-maker.github.io/bcm-event
- s/event/312.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/312.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-306@local
-DTSTAMP:20261119T050024Z
-LAST-MODIFIED:20261119T050024Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:MS1 Class Fundraiser: Embroidered BCM Sweatshirt Order Deadline
-STATUS:CONFIRMED
-DESCRIPTION:Final update on the MS1 class sweatshirt fundraiser: two more c
- olors (cream/sand and navy) have been added to the embroidered BCM sweatsh
- irt order form. Orders go in through the Google Form\; message the class o
- rganizer to change a color on an existing order.\nHost: MS1 Class (class f
- undraiser)\nRSVP requested by Wed Nov 18\, 10:00 PM: https://forms.gle/siK
- ZCrhrHTw1tJD99\nDetails: https://jerrywang123454321-maker.github.io/bcm-ev
- ents/event/306.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/306.html
-CATEGORIES:Deadline
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-238@local
 DTSTAMP:20261119T130107Z
 LAST-MODIFIED:20261119T130107Z
@@ -2463,8 +2315,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-410@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Anatomy Buddies MS1 Representative Application Deadline
@@ -2479,8 +2331,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-346@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20261222T230000Z
 DTEND:20261223T000000Z
 SUMMARY:Cancelled: BCM Run Club
@@ -2494,8 +2346,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-358@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20261224T033000Z
 DTEND:20261224T043000Z
 SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
@@ -2510,8 +2362,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-372@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20261229T230000Z
 DTEND:20261230T000000Z
 SUMMARY:Cancelled: BCM Run Club
@@ -2525,8 +2377,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-378@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20261231T033000Z
 DTEND:20261231T043000Z
 SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
@@ -2541,8 +2393,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-232@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Placebo Press Poetry Journal: Issue 4 Submission Deadline
@@ -2557,8 +2409,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-270@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:BCM Medical Student Review: Spring 2027 Issue Submission Deadline
@@ -2576,8 +2428,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-473@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:APAMSA Fall Research Scholarship Application Deadline
@@ -2592,8 +2444,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-408@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270105T230000Z
 DTEND:20270106T000000Z
 SUMMARY:BCM Run Club
@@ -2607,8 +2459,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-466@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270105T233000Z
 DTEND:20270106T013000Z
 SUMMARY:MEERM-634: Applied Clinical Data Science & Statistical Modeling —
@@ -2628,8 +2480,8 @@ CATEGORIES:Academic / curriculum
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-460@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270107T033000Z
 DTEND:20270107T043000Z
 SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
@@ -2644,8 +2496,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-450@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270107T181000Z
 DTEND:20270107T190000Z
 SUMMARY:The Caregiver Project Elective (MEMED 650): First Session
@@ -2664,8 +2516,8 @@ CATEGORIES:Academic / curriculum
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-399@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Association of Women Surgeons Southwest Regional Conference: Abstra
@@ -2682,8 +2534,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-374@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270109T140000Z
 DTEND:20270109T180000Z
 SUMMARY:Casa Juan Diego Student-Run Free Clinic: Clinic Day
@@ -2700,8 +2552,8 @@ CATEGORIES:Clinical / skills
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-290@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270112T160000Z
 DTEND:20270112T180000Z
 SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
@@ -2721,8 +2573,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-445@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270112T230000Z
 DTEND:20270113T000000Z
 SUMMARY:BCM Run Club
@@ -2736,8 +2588,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-469@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270114T033000Z
 DTEND:20270114T043000Z
 SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
@@ -2752,8 +2604,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-467@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:SEA Social Media and Digital Engagement Fellowship: Application Dea
@@ -2773,8 +2625,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-182@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:CADAH Scholarship Application Deadline
@@ -2788,8 +2640,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-474@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Houston Marathon: Course Marshal Volunteering
@@ -2809,8 +2661,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-471@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270119T230000Z
 DTEND:20270120T000000Z
 SUMMARY:BCM Run Club
@@ -2824,8 +2676,8 @@ CATEGORIES:Wellness
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-470@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270121T033000Z
 DTEND:20270121T043000Z
 SUMMARY:BCM Line Dancing Club: Weekly Lessons at Cattleman's
@@ -2840,8 +2692,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-375@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270123T140000Z
 DTEND:20270123T180000Z
 SUMMARY:Casa Juan Diego Student-Run Free Clinic: Clinic Day
@@ -2857,8 +2709,8 @@ CATEGORIES:Clinical / skills
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-392@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:AMA-MSS Vice Chair Application Deadline
@@ -2873,8 +2725,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-447@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Houston Global Health Conference: Abstract Submission Deadline
@@ -2891,8 +2743,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-424@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:AMA Advisory Committee on American Indian/Alaska Native Affairs: St
@@ -2908,8 +2760,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-446@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART:20270209T160000Z
 DTEND:20270209T180000Z
 SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
@@ -2926,5 +2778,20 @@ DESCRIPTION:Monthly free health clinic held on the second Tuesday of each m
  446.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/446.html
 CATEGORIES:Service / volunteering
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-472@local
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:AMA Medical Student Advocacy Conference: Registration Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Last day to register for the AMA Medical Student Advocacy Confe
+ rence (March 4-5\, 2027\, Washington\, D.C.) through the AMA events page.\
+ nHost: AMA-MSS\nDetails: https://jerrywang123454321-maker.github.io/bcm-ev
+ ents/event/472.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/472.html
+CATEGORIES:Deadline
 END:VEVENT
 END:VCALENDAR

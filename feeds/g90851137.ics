@@ -10,25 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-191@local
-DTSTAMP:20261118T130110Z
-LAST-MODIFIED:20261118T130110Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:AWSIM Fall Symposium: Weight-Inclusive Medicine
-STATUS:CONFIRMED
-DESCRIPTION:Fall Symposium of the Association for Weight and Size Inclusive
-  Medicine (AWSIM)\, an opportunity to learn more about weight-inclusive me
- dicine. Free for medical students and residents\; details and registration
-  are on the AWSIM symposium page. No start time\, format\, or venue was gi
- ven in the message.\nHost: Association for Weight and Size Inclusive Medic
- ine (AWSIM)\nRSVP requested: https://awsim.org/awsim-fall-symposium-2026/\
- nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/191.
- html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/191.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-303@local
 DTSTAMP:20261119T130107Z
 LAST-MODIFIED:20261119T130107Z
@@ -245,8 +226,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-392@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:AMA-MSS Vice Chair Application Deadline
@@ -261,8 +242,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-424@local
-DTSTAMP:20261218T130048Z
-LAST-MODIFIED:20261218T130048Z
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:AMA Advisory Committee on American Indian/Alaska Native Affairs: St
@@ -274,6 +255,21 @@ DESCRIPTION:The AMA Advisory Committee on American Indian/Alaska Native Aff
  ittee's AMA webpage.\nHost: AMA-MSS\nDetails: https://jerrywang123454321-m
  aker.github.io/bcm-events/event/424.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/424.html
+CATEGORIES:Deadline
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-472@local
+DTSTAMP:20261219T130028Z
+LAST-MODIFIED:20261219T130028Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:AMA Medical Student Advocacy Conference: Registration Deadline
+STATUS:CONFIRMED
+DESCRIPTION:Last day to register for the AMA Medical Student Advocacy Confe
+ rence (March 4-5\, 2027\, Washington\, D.C.) through the AMA events page.\
+ nHost: AMA-MSS\nDetails: https://jerrywang123454321-maker.github.io/bcm-ev
+ ents/event/472.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/472.html
 CATEGORIES:Deadline
 END:VEVENT
 END:VCALENDAR
