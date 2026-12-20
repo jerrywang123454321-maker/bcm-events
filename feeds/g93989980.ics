@@ -10,27 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-330@local
-DTSTAMP:20261119T130107Z
-LAST-MODIFIED:20261119T130107Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:CCC Volunteering (Non-Site SLP Hours)
-STATUS:CONFIRMED
-LOCATION:Chinese Community Center (CCC)
-DESCRIPTION:Volunteer as an ESL tutor at the Chinese Community Center\, whi
- ch is approved as a site for non-site SLP volunteer hours. Open any Tuesda
- y or Thursday morning for the rest of the year: add your name to the sign-
- up spreadsheet about a week before the date you want and show up. Exact mo
- rning start time is not stated in the chat.\nTime not announced yet.\nHost
- : APAMSA\nRSVP requested by Thu Nov 12\, 11:59 PM: http://docs.google.com/
- spreadsheets/d/1ah1YrXt0LUHXNcLMd8uHvD71TaKigiLaiN6hHG8GARo/edit?usp=shari
- ng\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/3
- 30.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/330.html
-CATEGORIES:Service / volunteering
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-331@local
 DTSTAMP:20261124T130111Z
 LAST-MODIFIED:20261124T130111Z

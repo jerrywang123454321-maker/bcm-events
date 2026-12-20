@@ -10,58 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-351@local
-DTSTAMP:20261119T130107Z
-LAST-MODIFIED:20261119T130107Z
-DTSTART:20261119T233000Z
-DTEND:20261120T003000Z
-SUMMARY:Free HIIT Class at Fit Elevation
-STATUS:CONFIRMED
-LOCATION:Fit Elevation\, 2002 Oakdale St\, Houston\, TX 77004
-DESCRIPTION:Free high-intensity interval training session taught by a class
- mate who is a personal trainer and group fitness instructor. All fitness l
- evels welcome\; a few minutes from campus. Bring workout clothes and water
- .\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/35
- 1.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/351.html
-CATEGORIES:Wellness
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-360@local
-DTSTAMP:20261120T190035Z
-LAST-MODIFIED:20261120T190035Z
-DTSTART:20261120T180000Z
-DTEND:20261120T190000Z
-SUMMARY:Simulation Society: Chicken Enchilada Plate & Praline Fundraiser
-STATUS:CONFIRMED
-LOCATION:Squad rooms (originally third floor of BCM\, by the vending machin
- es)
-DESCRIPTION:Homemade chicken enchilada plates (enchiladas\, Spanish rice\, 
- beans) and pralines sold to support Simulation Society. A classmate report
- s the food is now being served in the squad rooms rather than by the third
- -floor vending machines.\nHost: Simulation Society\nDetails: https://jerry
- wang123454321-maker.github.io/bcm-events/event/360.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/360.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-343@local
-DTSTAMP:20261120T211352Z
-LAST-MODIFIED:20261120T211352Z
-DTSTART:20261121T030000Z
-DTEND:20261121T040000Z
-SUMMARY:End of CRR Party
-STATUS:CONFIRMED
-LOCATION:A member's home (address in the group chat)
-DESCRIPTION:Post-exam celebration for the end of the CRR block\, hosted at 
- a classmate's townhome. RSVP through the Partiful invite.\nHost: MS1 Class
- \nRSVP requested by Fri Nov 20\, 9:00 PM: https://partiful.com/e/FTEabRDxo
- OlelLSKaDSb?c=FPm163nb\nDetails: https://jerrywang123454321-maker.github.i
- o/bcm-events/event/343.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/343.html
-CATEGORIES:Social
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-352@local
 DTSTAMP:20261121T130751Z
 LAST-MODIFIED:20261121T130751Z
