@@ -10,42 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-353@local
-DTSTAMP:20261122T130041Z
-LAST-MODIFIED:20261122T130041Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Street Medicine Sunday Outreach: Open Volunteer Spots
-STATUS:CONFIRMED
-DESCRIPTION:A few open volunteer spots remain for the Street Medicine Stude
- nt Coalition's Sunday outreach run. Sign up through the SignUpGenius link.
-  Organizers ask volunteers not to cancel late\, since late drop-outs have 
- made planning difficult\; drivers are often needed.\nTime not announced ye
- t.\nHost: Street Medicine Student Coalition\nRSVP requested: https://m.sig
- nupgenius.com/#!/showSignUp/10C054BAAA92CABFFCE9-66261804-street/186680867
- ?useFullSite=false\nDetails: https://jerrywang123454321-maker.github.io/bc
- m-events/event/353.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/353.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-349@local
-DTSTAMP:20261122T130041Z
-LAST-MODIFIED:20261122T130041Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Running Club Mileage Challenge: $10 Sign-Up Fee Payment Deadline
-STATUS:CONFIRMED
-DESCRIPTION:Everyone who participated in the two-week intermedical-school m
- ileage challenge owes the $10 sign-up fee\, sent by [payment handle remove
- d] the organizer listed in the chat. Proceeds go to Achilles Houston\, a c
- harity helping people with disabilities reach their fitness goals. BCM fin
- ished 3rd with 1117.88 miles.\nHost: BCM Running Club\nDetails: https://je
- rrywang123454321-maker.github.io/bcm-events/event/349.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/349.html
-CATEGORIES:Deadline
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-364@local
 DTSTAMP:20261123T130043Z
 LAST-MODIFIED:20261123T130043Z
