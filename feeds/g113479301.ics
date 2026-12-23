@@ -10,26 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-361@local
-DTSTAMP:20261123T190032Z
-LAST-MODIFIED:20261123T190032Z
-DTSTART:20261124T010000Z
-DTEND:20261124T020000Z
-SUMMARY:Cancelled: Dermatology Interest Group: Dermatology Among Patients w
- ith Disabilities
-STATUS:CANCELLED
-LOCATION:Room N311
-DESCRIPTION:Talk on caring for patients with disabilities and addressing th
- eir dermatologic needs related to vision\, hearing\, mobility\, and more. 
- Dessert/sweet treats provided\; counts for 1 SLP education point. RSVP via
-  the Google Form for food.\nHost: Dermatology Interest Group (DIG)\nRSVP r
- equested: https://docs.google.com/forms/d/e/1FAIpQLSd6o-DIbrOzOc81SBzivgJt
- vEsAA5wDP4B5J-kNZ0wG5U8rWA/viewform\nDetails: https://jerrywang123454321-m
- aker.github.io/bcm-events/event/361.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/361.html
-CATEGORIES:Interest group
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-236@local
 DTSTAMP:20261124T130111Z
 LAST-MODIFIED:20261124T130111Z

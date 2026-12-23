@@ -10,23 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-339@local
-DTSTAMP:20261123T130040Z
-LAST-MODIFIED:20261123T130040Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Society of Hospital Medicine Annual Abstract Competition: Abstract 
- Submission Deadline
-STATUS:CONFIRMED
-DESCRIPTION:Abstracts are due November 23 for the Society of Hospital Medic
- ine Annual Abstract Competition\, where students can present their researc
- h at the December 12 competition. Opportunity shared with IMIG by Dr. Step
- hanie Sherman.\nHost: Society of Hospital Medicine\nDetails: https://jerry
- wang123454321-maker.github.io/bcm-events/event/339.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/339.html
-CATEGORIES:Deadline
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-401@local
 DTSTAMP:20261202T130105Z
 LAST-MODIFIED:20261202T130105Z

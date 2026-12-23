@@ -10,23 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-364@local
-DTSTAMP:20261123T130043Z
-LAST-MODIFIED:20261123T130043Z
-DTSTART:20261123T223000Z
-DTEND:20261123T233000Z
-SUMMARY:Baylor Soccer Pick-Up Game at Helix Park
-STATUS:CONFIRMED
-LOCATION:Helix Park (the isolated field)
-DESCRIPTION:Casual pick-up soccer on the isolated field at Helix Park. Orga
- nizers are considering an earlier 4:00 PM start if enough people show up\;
-  otherwise it stays at 4:30 PM\, so plan to arrive by 4:00 if you want the
-  extra playing time.\nHost: Baylor Soccer\nDetails: https://jerrywang12345
- 4321-maker.github.io/bcm-events/event/364.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/364.html
-CATEGORIES:Wellness
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-389@local
 DTSTAMP:20261130T130100Z
 LAST-MODIFIED:20261130T130100Z
