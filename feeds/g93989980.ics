@@ -10,27 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-332@local
-DTSTAMP:20261126T130107Z
-LAST-MODIFIED:20261126T130107Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:CCC Volunteering (Non-Site SLP Hours)
-STATUS:CONFIRMED
-LOCATION:Chinese Community Center (CCC)
-DESCRIPTION:Volunteer as an ESL tutor at the Chinese Community Center\, whi
- ch is approved as a site for non-site SLP volunteer hours. Open any Tuesda
- y or Thursday morning for the rest of the year: add your name to the sign-
- up spreadsheet about a week before the date you want and show up. Note thi
- s date falls on Thanksgiving\, and no message says whether the site is ope
- n.\nTime not announced yet.\nHost: APAMSA\nRSVP requested by Thu Nov 19\, 
- 11:59 PM: http://docs.google.com/spreadsheets/d/1ah1YrXt0LUHXNcLMd8uHvD71T
- aKigiLaiN6hHG8GARo/edit?usp=sharing\nDetails: https://jerrywang123454321-m
- aker.github.io/bcm-events/event/332.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/332.html
-CATEGORIES:Service / volunteering
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-368@local
 DTSTAMP:20261204T010039Z
 LAST-MODIFIED:20261204T010039Z
@@ -144,8 +123,8 @@ CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-473@local
-DTSTAMP:20261226T210046Z
-LAST-MODIFIED:20261226T210046Z
+DTSTAMP:20261227T130115Z
+LAST-MODIFIED:20261227T130115Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:APAMSA Fall Research Scholarship Application Deadline
@@ -160,8 +139,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-290@local
-DTSTAMP:20261226T210046Z
-LAST-MODIFIED:20261226T210046Z
+DTSTAMP:20261227T130115Z
+LAST-MODIFIED:20261227T130115Z
 DTSTART:20270112T160000Z
 DTEND:20270112T180000Z
 SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
@@ -181,8 +160,8 @@ CATEGORIES:Service / volunteering
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-182@local
-DTSTAMP:20261226T210046Z
-LAST-MODIFIED:20261226T210046Z
+DTSTAMP:20261227T130115Z
+LAST-MODIFIED:20261227T130115Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:CADAH Scholarship Application Deadline
@@ -196,8 +175,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-446@local
-DTSTAMP:20261226T210046Z
-LAST-MODIFIED:20261226T210046Z
+DTSTAMP:20261227T130115Z
+LAST-MODIFIED:20261227T130115Z
 DTSTART:20270209T160000Z
 DTEND:20270209T180000Z
 SUMMARY:BPSOS-Houston 2nd Tuesday Health Clinic: Volunteering
