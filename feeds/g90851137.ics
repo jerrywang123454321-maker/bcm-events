@@ -167,9 +167,27 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/475.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-480@local
+DTSTAMP:20261228T130100Z
+LAST-MODIFIED:20261228T130100Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Informal Discussion: The Global AI Race and the Future of Medicine
+STATUS:CONFIRMED
+DESCRIPTION:Student-led informal discussion on the global AI race and what 
+ it means for the future of medicine\, and what role organized medicine sho
+ uld play. Hosted as a collaboration between IPPNW and the Extinction Medic
+ ine Reading Group\; all are welcome.\nTime not announced yet.\nHost: Inter
+ national Physicians for the Prevention of Nuclear War (IPPNW) / Extinction
+  Medicine Reading Group\nDetails: https://jerrywang123454321-maker.github.
+ io/bcm-events/event/480.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/480.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-392@local
-DTSTAMP:20261227T210050Z
-LAST-MODIFIED:20261227T210050Z
+DTSTAMP:20261228T130057Z
+LAST-MODIFIED:20261228T130057Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:AMA-MSS Vice Chair Application Deadline
@@ -184,8 +202,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-424@local
-DTSTAMP:20261227T210050Z
-LAST-MODIFIED:20261227T210050Z
+DTSTAMP:20261228T130057Z
+LAST-MODIFIED:20261228T130057Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:AMA Advisory Committee on American Indian/Alaska Native Affairs: St
@@ -201,8 +219,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-472@local
-DTSTAMP:20261227T210050Z
-LAST-MODIFIED:20261227T210050Z
+DTSTAMP:20261228T130057Z
+LAST-MODIFIED:20261228T130057Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:AMA Medical Student Advocacy Conference: Registration Deadline
