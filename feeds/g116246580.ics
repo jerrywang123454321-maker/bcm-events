@@ -9,4 +9,21 @@ X-WR-CALDESC:Unofficial\, student-run list of announced events. Confirm det
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
+BEGIN:VEVENT
+UID:eventscan-482@local
+DTSTAMP:20261229T130140Z
+LAST-MODIFIED:20261229T130140Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BCM Ambassadors: Houston Open House Volunteering
+STATUS:CONFIRMED
+LOCATION:New BCM campus (Houston)
+DESCRIPTION:For Houston ambassadors signed up to volunteer at the January 9
+  open house at the new BCM campus. Volunteers should register their car in
+  advance to get free weekend parking\; the registration email was sent 12/
+ 16/26 by Student Affairs.\nHost: BCM Ambassadors\nDetails: https://jerrywa
+ ng123454321-maker.github.io/bcm-events/event/482.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/482.html
+CATEGORIES:Student org
+END:VEVENT
 END:VCALENDAR
