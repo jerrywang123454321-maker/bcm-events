@@ -168,8 +168,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-480@local
-DTSTAMP:20261229T170118Z
-LAST-MODIFIED:20261229T170118Z
+DTSTAMP:20261229T210111Z
+LAST-MODIFIED:20261229T210111Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Informal Discussion: The Global AI Race and the Future of Medicine
@@ -177,17 +177,17 @@ STATUS:CONFIRMED
 DESCRIPTION:Student-led informal discussion on the global AI race and what 
  it means for the future of medicine\, and what role organized medicine sho
  uld play. Hosted as a collaboration between IPPNW and the Extinction Medic
- ine Reading Group\; all are welcome.\nTime not announced yet.\nHost: Inter
- national Physicians for the Prevention of Nuclear War (IPPNW) / Extinction
-  Medicine Reading Group\nDetails: https://jerrywang123454321-maker.github.
- io/bcm-events/event/480.html
+ ine Reading Group\; all are welcome.\nHost: International Physicians for t
+ he Prevention of Nuclear War (IPPNW) / Extinction Medicine Reading Group\n
+ RSVP requested: https://www.when2meet.com/?40442790-xw12f\nDetails: https:
+ //jerrywang123454321-maker.github.io/bcm-events/event/480.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/480.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-392@local
-DTSTAMP:20261229T170118Z
-LAST-MODIFIED:20261229T170118Z
+DTSTAMP:20261229T210108Z
+LAST-MODIFIED:20261229T210108Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:AMA-MSS Vice Chair Application Deadline
@@ -202,8 +202,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-424@local
-DTSTAMP:20261229T170118Z
-LAST-MODIFIED:20261229T170118Z
+DTSTAMP:20261229T210108Z
+LAST-MODIFIED:20261229T210108Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:AMA Advisory Committee on American Indian/Alaska Native Affairs: St
@@ -219,8 +219,8 @@ CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-472@local
-DTSTAMP:20261229T170118Z
-LAST-MODIFIED:20261229T170118Z
+DTSTAMP:20261229T210108Z
+LAST-MODIFIED:20261229T210108Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:AMA Medical Student Advocacy Conference: Registration Deadline
