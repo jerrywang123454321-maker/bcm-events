@@ -1920,24 +1920,6 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/358.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
-UID:eventscan-480@local
-DTSTAMP:20261229T210111Z
-LAST-MODIFIED:20261229T210111Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Informal Discussion: The Global AI Race and the Future of Medicine
-STATUS:CONFIRMED
-DESCRIPTION:Student-led informal discussion on the global AI race and what 
- it means for the future of medicine\, and what role organized medicine sho
- uld play. Hosted as a collaboration between IPPNW and the Extinction Medic
- ine Reading Group\; all are welcome.\nHost: International Physicians for t
- he Prevention of Nuclear War (IPPNW) / Extinction Medicine Reading Group\n
- RSVP requested: https://www.when2meet.com/?40442790-xw12f\nDetails: https:
- //jerrywang123454321-maker.github.io/bcm-events/event/480.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/480.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-372@local
 DTSTAMP:20261229T210108Z
 LAST-MODIFIED:20261229T210108Z
@@ -1951,6 +1933,25 @@ DESCRIPTION:Weekly Tuesday group run at Hermann Park. Start time moved up t
  ils: https://jerrywang123454321-maker.github.io/bcm-events/event/372.html
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/372.html
 CATEGORIES:Wellness
+END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-480@local
+DTSTAMP:20261229T220018Z
+LAST-MODIFIED:20261229T220018Z
+DTSTART:20261229T233000Z
+DTEND:20261230T003000Z
+SUMMARY:AI and the Future of Medicine: Informal Discussion
+STATUS:CONFIRMED
+DESCRIPTION:Informal\, open discussion on the global AI race and what it me
+ ans for the future of medicine\, hosted by the Extinction Medicine Reading
+  Group and U.S. IPPNW students. 6:30 PM Eastern (5:30 PM Central). All are
+  welcome regardless of prior familiarity with AI\; dial-in by phone is als
+ o available.\nHost: Extinction Medicine Reading Group / U.S. IPPNW Student
+ s\nRSVP requested: https://www.when2meet.com/?40442790-xw12f\nOnline optio
+ n: link in the group chat.\nDetails: https://jerrywang123454321-maker.gith
+ ub.io/bcm-events/event/480.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/480.html
+CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
 UID:eventscan-378@local
