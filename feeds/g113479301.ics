@@ -1210,6 +1210,25 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/270.html
 CATEGORIES:Deadline
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-484@local
+DTSTAMP:20261230T220025Z
+LAST-MODIFIED:20261230T220025Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:BCM MSTP x CoFACS MCAT Materials Drive
+STATUS:CONFIRMED
+LOCATION:Donation bins: Old Baylor 2nd floor student lounge\; New Baylor Sq
+ uad Rooms
+DESCRIPTION:Donate old MCAT prep materials (Kaplan\, TPR\, other physical p
+ rep books) and well-made student notes. Bins are up from Jan 4 through Jan
+  29\; CoFACS and Saturday Morning Science distribute the materials to SMS 
+ grads and other local undergraduates.\nHost: BCM MSTP CoFACS (with Saturda
+ y Morning Science)\nDetails: https://jerrywang123454321-maker.github.io/bc
+ m-events/event/484.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/484.html
+CATEGORIES:Service / volunteering
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-408@local
 DTSTAMP:20261230T120035Z
 LAST-MODIFIED:20261230T120035Z
