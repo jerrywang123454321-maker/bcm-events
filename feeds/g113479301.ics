@@ -1457,4 +1457,22 @@ DESCRIPTION:Call for abstracts for the 15th Annual Houston Global Health Co
 URL:https://jerrywang123454321-maker.github.io/bcm-events/event/447.html
 CATEGORIES:Deadline
 END:VEVENT
+BEGIN:VEVENT
+UID:eventscan-400@local
+DTSTAMP:20261201T002021Z
+LAST-MODIFIED:20261201T002021Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Association of Women Surgeons Southwest Regional Conference
+STATUS:CONFIRMED
+LOCATION:South Padre Island\, TX
+DESCRIPTION:Regional conference for medical students and surgeons with rese
+ arch presentations\, networking\, and feedback on submitted work. Abstract
+  submissions accepted November 30\, 2026 – January 7\, 2027\; research d
+ oes not have to be surgery-related.\nHost: Association of Women Surgeons (
+ AWS)\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event
+ /400.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/400.html
+CATEGORIES:Student org
+END:VEVENT
 END:VCALENDAR
