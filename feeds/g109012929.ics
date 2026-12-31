@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-389@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
-DTSTART:20261130T223000Z
-DTEND:20261130T233000Z
-SUMMARY:Baylor Soccer: Pickup Game
-STATUS:CONFIRMED
-LOCATION:Helix Park (same field as usual)
-DESCRIPTION:Casual pickup soccer with the Baylor Soccer group at the usual 
- Helix Park field. Open to anyone who wants to drop in.\nHost: Baylor Socce
- r\nDetails: https://jerrywang123454321-maker.github.io/bcm-events/event/38
- 9.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/389.html
-CATEGORIES:Wellness
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-436@local
 DTSTAMP:20261208T010025Z
 LAST-MODIFIED:20261208T010025Z

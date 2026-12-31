@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-387@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
-DTSTART:20261201T000000Z
-DTEND:20261201T010000Z
-SUMMARY:BCM Volleyball: Indoor Pickup Game
-STATUS:CONFIRMED
-DESCRIPTION:Weekly Monday indoor pickup volleyball with BCM classmates. Org
- anizer asks people to 'like' the announcement message in the group chat if
-  they plan to come.\nHost: BCM Volleyball\nRSVP requested\nDetails: https:
- //jerrywang123454321-maker.github.io/bcm-events/event/387.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/387.html
-CATEGORIES:Wellness
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-433@local
 DTSTAMP:20261207T130720Z
 LAST-MODIFIED:20261207T130720Z

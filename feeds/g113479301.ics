@@ -10,46 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-347@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
-DTSTART:20261130T180000Z
-DTEND:20261130T190000Z
-SUMMARY:BSAC: An Introduction to Radiation Oncology with Dr. Alexander Hana
- nia
-STATUS:CONFIRMED
-LOCATION:Room M323
-DESCRIPTION:Dr. Alexander Hanania\, Clinical Director of Radiation Oncology
-  at Baylor\, discusses clinical applications of radiation therapy\, its ro
- le in cancer treatment\, interesting cases from practice\, and what a care
- er in radiation oncology looks like. Part of BSAC's Organ Block Cancer Ser
- ies\; lunch provided.\nHost: Baylor Students Against Cancer (BSAC)\nRSVP r
- equested: https://docs.google.com/forms/d/e/1FAIpQLScwK5bqqmqBnBZBcEh-YG5J
- 9ZxztwN89KepdRyVrm76VDnikA/viewform?usp=header\nDetails: https://jerrywang
- 123454321-maker.github.io/bcm-events/event/347.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/347.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
-UID:eventscan-344@local
-DTSTAMP:20261130T130100Z
-LAST-MODIFIED:20261130T130100Z
-DTSTART:20261130T233000Z
-DTEND:20261201T003000Z
-SUMMARY:IHI: Cost of Care Conversations Workshop
-STATUS:CONFIRMED
-LOCATION:M321/323
-DESCRIPTION:In-person workshop on identifying and navigating the 3 types of
-  cost of care conversations and addressing financial barriers in healthcar
- e contexts. Offers +1 SLP education point and +1 Dean's Distinction in HVC
-  didactics credit\; catered food. Houston campus only.\nHost: Institute fo
- r Healthcare Improvement (IHI) at BCM\nRSVP requested: https://forms.gle/S
- pBzQjkg2ERjUjV59\nDetails: https://jerrywang123454321-maker.github.io/bcm-
- events/event/344.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/344.html
-CATEGORIES:Student org
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-367@local
 DTSTAMP:20261202T130106Z
 LAST-MODIFIED:20261202T130106Z
