@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-406@local
-DTSTAMP:20261201T210706Z
-LAST-MODIFIED:20261201T210706Z
-DTSTART:20261201T230000Z
-DTEND:20261202T000000Z
-SUMMARY:McGovern Run Club Run
-STATUS:CONFIRMED
-LOCATION:Hermann Park
-DESCRIPTION:Open run with McGovern's running group at their usual 5pm Herma
- nn Park meetup\, suggested as an alternative since BCM run club is cancell
- ed this week.\nHost: McGovern Medical School Run Club\nDetails: https://je
- rrywang123454321-maker.github.io/bcm-events/event/406.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/406.html
-CATEGORIES:Wellness
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-474@local
 DTSTAMP:20261231T120039Z
 LAST-MODIFIED:20261231T120039Z

@@ -10,23 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-395@local
-DTSTAMP:20261204T214419Z
-LAST-MODIFIED:20261204T214419Z
-DTSTART:20261201T211500Z
-DTEND:20261201T221500Z
-SUMMARY:Dream Outside the Box: Tuesday Volunteering Session
-STATUS:CONFIRMED
-DESCRIPTION:Weekly volunteering session with Dream Outside the Box (past Tu
- esday sessions have run 3:15-4:15 PM at MacGregor). Sign up via the Google
-  Form\; details about the activity will be shared shortly before the sessi
- on.\nHost: Dream Outside the Box\nRSVP requested by Tue Dec 1\, 5:00 PM: h
- ttps://forms.gle/xduh5kdqX3hEZWMK8\nDetails: https://jerrywang123454321-ma
- ker.github.io/bcm-events/event/395.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/395.html
-CATEGORIES:Service / volunteering
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-425@local
 DTSTAMP:20261208T190112Z
 LAST-MODIFIED:20261208T190112Z
