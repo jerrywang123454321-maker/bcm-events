@@ -168,6 +168,23 @@ URL:https://jerrywang123454321-maker.github.io/bcm-events/event/480.html
 CATEGORIES:Student org
 END:VEVENT
 BEGIN:VEVENT
+UID:eventscan-486@local
+DTSTAMP:20270101T220021Z
+LAST-MODIFIED:20270101T220021Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:AMA-MSS Open Forum Opens for A-27 Policy Cycle
+STATUS:CONFIRMED
+DESCRIPTION:Open Forum for the A-27 policy cycle opens\, kicking off the ne
+ w national resolution cycle for the AMA Medical Student Section. Section D
+ elegates shared a Google Sheet tracker alongside the announcement\; a nati
+ onal resolution-writing workshop and continued SD office hours were teased
+  but not yet dated.\nHost: AMA-MSS\nDetails: https://jerrywang123454321-ma
+ ker.github.io/bcm-events/event/486.html
+URL:https://jerrywang123454321-maker.github.io/bcm-events/event/486.html
+CATEGORIES:Student org
+END:VEVENT
+BEGIN:VEVENT
 UID:eventscan-392@local
 DTSTAMP:20270101T120035Z
 LAST-MODIFIED:20270101T120035Z
