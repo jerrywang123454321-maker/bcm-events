@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT2H
 X-PUBLISHED-TTL:PT2H
 BEGIN:VEVENT
-UID:eventscan-384@local
-DTSTAMP:20261202T190430Z
-LAST-MODIFIED:20261202T190430Z
-DTSTART:20261202T180000Z
-DTEND:20261202T190000Z
-SUMMARY:Cookies and Conversations with LC Advisors
-STATUS:CONFIRMED
-LOCATION:Squad Rooms
-DESCRIPTION:Informal cookies-and-chat event with deans/LC advisors\, happen
- ing now. Doubling as a classmate's birthday celebration. Cookies provided.
- \nHost: Learning Communities (LC) Advisors\nDetails: https://jerrywang1234
- 54321-maker.github.io/bcm-events/event/384.html
-URL:https://jerrywang123454321-maker.github.io/bcm-events/event/384.html
-CATEGORIES:Social
-END:VEVENT
-BEGIN:VEVENT
 UID:eventscan-422@local
 DTSTAMP:20261204T170046Z
 LAST-MODIFIED:20261204T170046Z
